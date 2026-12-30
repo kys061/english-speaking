@@ -1,0 +1,864 @@
+[
+ {
+  "no": 1,
+  "t": 53,
+  "ko": "물가가 많이 올라서, 나는 정말 필요한 것만 사려고 해요.",
+  "en": [
+   "Prices have gone up a lot,",
+   "so I try to buy",
+   "only what I really need."
+  ],
+  "kc": [
+   "물가가 많이 올라서",
+   "나는 사려고 해요",
+   "정말 필요한 것만"
+  ],
+  "ov": {
+   "0": {
+    "0": "물가가 많이 올랐어요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "have gone up",
+    "go up",
+    "오르다",
+    1,
+    [
+     "have risen",
+     "have increased",
+     "went up"
+    ]
+   ],
+   [
+    "what I really need",
+    "what + 주어 + 동사",
+    "~한 것. what I really need는 '내가 정말 필요한 것'",
+    0,
+    [
+     "what I actually need",
+     "what I truly need",
+     "the things I really need"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 134,
+  "ko": "그녀는 신선한 채소와 과일을 포함한 많은 식료품을 샀어요.",
+  "en": [
+   "She bought",
+   "a lot of groceries,",
+   "including fresh vegetables and fruit."
+  ],
+  "kc": [
+   "그녀는 샀어요",
+   "많은 식료품을",
+   "신선한 채소와 과일을 포함한"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "a lot of groceries",
+    "groceries",
+    "식료품, 장 본 것. 이 뜻으로는 보통 복수로 쓴다",
+    0,
+    [
+     "lots of groceries",
+     "plenty of groceries"
+    ]
+   ],
+   [
+    "including fresh vegetables",
+    "including",
+    "~을 포함하여",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 210,
+  "ko": "명절이 다가오고 있어서, 부모님께 드릴 선물을 좀 사야 해요.",
+  "en": [
+   "The holiday is coming up,",
+   "so I need to buy some gifts",
+   "for my parents."
+  ],
+  "kc": [
+   "명절이 다가오고 있어서",
+   "선물을 좀 사야 해요",
+   "부모님께 드릴"
+  ],
+  "ov": {
+   "0": {
+    "0": "명절이 다가오고 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "is coming up",
+    "come up",
+    "나오다, 생기다, 다가오다. 이 문장에서는 '다가오다'",
+    1,
+    [
+     "is approaching",
+     "is coming",
+     "is around the corner"
+    ]
+   ],
+   [
+    "buy some gifts",
+    "buy A for B",
+    "B에게 줄 A를 사다",
+    0,
+    [
+     "get some gifts",
+     "buy some presents",
+     "get some presents"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 290,
+  "ko": "공항에 도착하자마자, 나는 바로 부모님께 전화를 했어요.",
+  "en": [
+   "As soon as I arrived",
+   "at the airport,",
+   "I called my parents",
+   "right away."
+  ],
+  "kc": [
+   "도착하자마자",
+   "공항에",
+   "나는 부모님께 전화를 했어요",
+   "바로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As soon as",
+    "as soon as",
+    "~하자마자",
+    1,
+    [
+     "The moment",
+     "The minute"
+    ]
+   ],
+   [
+    "arrived at",
+    "arrive at",
+    "~에 도착하다. 공항·역 같은 장소에는 at을 쓴다",
+    0,
+    [
+     "got to",
+     "reached"
+    ]
+   ],
+   [
+    "right away",
+    "right away",
+    "바로, 즉시",
+    0,
+    [
+     "immediately",
+     "straight away",
+     "at once"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 379,
+  "ko": "뉴욕에 사는 내 남동생이 다음 주에 방문할 예정이에요.",
+  "en": [
+   "My brother,",
+   "who lives in New York,",
+   "is coming to visit",
+   "next week."
+  ],
+  "kc": [
+   "내 남동생이",
+   "뉴욕에 사는",
+   "방문할 예정이에요",
+   "다음 주에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "who lives in",
+    ", who ~,",
+    "쉼표 사이에 넣어 앞사람에 대한 설명을 덧붙인다",
+    0,
+    []
+   ],
+   [
+    "is coming to visit",
+    "be coming to + 동사원형",
+    "~하러 올 예정이다. 현재진행형으로 이미 정해진 가까운 미래를 나타낸다",
+    0,
+    [
+     "is going to visit",
+     "will come to visit",
+     "is visiting",
+     "will visit"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 464,
+  "ko": "만 18세 이상이면, 이 프로그램에 신청할 자격이 있어요.",
+  "en": [
+   "If you are over eighteen,",
+   "you are eligible to apply",
+   "for this program."
+  ],
+  "kc": [
+   "만 18세 이상이면",
+   "신청할 자격이 있어요",
+   "이 프로그램에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "are eligible to",
+    "be eligible to ~",
+    "~할 자격이 있다",
+    1,
+    [
+     "are qualified to",
+     "are entitled to"
+    ]
+   ],
+   [
+    "apply for",
+    "apply for",
+    "~에 신청하다",
+    1,
+    [
+     "sign up for",
+     "apply to",
+     "register for"
+    ]
+   ]
+  ],
+  "note": "over eighteen은 엄밀히 말하면 '18세를 넘은'이라 18세가 빠집니다. '만 18세 이상'은 If you are eighteen or older라고 하면 정확합니다.",
+  "alt": [
+   "If you are eighteen or older, you are eligible to apply for this program."
+  ]
+ },
+ {
+  "no": 7,
+  "t": 544,
+  "ko": "그들은 소셜 미디어에서 개인 정보를 공유하는 것을 꺼려했어요.",
+  "en": [
+   "They were reluctant",
+   "to share their personal information",
+   "on social media."
+  ],
+  "kc": [
+   "그들은 꺼려했어요",
+   "개인 정보를 공유하는 것을",
+   "소셜 미디어에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "were reluctant to",
+    "be reluctant to",
+    "~하기를 꺼리다",
+    1,
+    [
+     "were hesitant to",
+     "were unwilling to",
+     "hesitated to"
+    ]
+   ],
+   [
+    "personal information",
+    "personal information",
+    "개인 정보. information은 셀 수 없는 명사라 -s를 붙이지 않는다",
+    0,
+    [
+     "personal details",
+     "personal data",
+     "private information"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 621,
+  "ko": "안타깝게도, 시간이 지날수록 상황은 더욱 복잡해졌어요.",
+  "en": [
+   "Unfortunately,",
+   "the situation became more complicated",
+   "as time went on."
+  ],
+  "kc": [
+   "안타깝게도",
+   "상황은 더욱 복잡해졌어요",
+   "시간이 지날수록"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "became more complicated",
+    "become + 비교급",
+    "더 ~해지다",
+    0,
+    [
+     "got more complicated",
+     "grew more complicated",
+     "became more complex",
+     "became even more complicated",
+     "got even more complicated"
+    ]
+   ],
+   [
+    "as time went on",
+    "as time goes on",
+    "시간이 지나면서",
+    1,
+    [
+     "as time passed",
+     "as time went by",
+     "over time"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 703,
+  "ko": "그녀는 주변에서 무슨 일이 일어나고 있는지 이해하기엔 너무 어렸어요.",
+  "en": [
+   "She was too young",
+   "to understand",
+   "what was happening",
+   "around her."
+  ],
+  "kc": [
+   "그녀는 너무 어렸어요",
+   "이해하기엔",
+   "무슨 일이 일어나고 있는지",
+   "주변에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "too young to understand",
+    "too ~ to",
+    "너무 ~해서 ~할 수 없다",
+    1,
+    [
+     "too little to understand",
+     "so young that she couldn't understand",
+     "so young she couldn't understand"
+    ]
+   ],
+   [
+    "what was happening",
+    "what is happening",
+    "무슨 일이 일어나고 있는지. what이 주어라서 바로 뒤에 동사가 온다",
+    0,
+    [
+     "what was going on"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 787,
+  "ko": "그 프로젝트에 관련된 모든 사람은 내일 회의에 참석해야 해요.",
+  "en": [
+   "Everyone",
+   "involved in the project",
+   "needs to attend",
+   "the meeting tomorrow."
+  ],
+  "kc": [
+   "모든 사람은",
+   "그 프로젝트에 관련된",
+   "참석해야 해요",
+   "내일 회의에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "involved in",
+    "involved in ~",
+    "~에 관련된 / 참여한",
+    1,
+    [
+     "who is involved in",
+     "taking part in",
+     "participating in"
+    ]
+   ],
+   [
+    "needs to attend",
+    "attend",
+    "~에 참석하다. 뒤에 to를 붙이지 않고 바로 목적어를 쓴다. everyone은 단수라 needs",
+    0,
+    [
+     "has to attend",
+     "must attend",
+     "should attend"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 871,
+  "ko": "나는 이 동네로 이사 온 이후로 좋은 카페를 찾고 있었어요.",
+  "en": [
+   "I've been looking for a good cafe",
+   "since I moved",
+   "to this neighborhood."
+  ],
+  "kc": [
+   "나는 좋은 카페를 찾고 있었어요",
+   "이사 온 이후로",
+   "이 동네로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I've been looking for",
+    "look for",
+    "~을 찾다. have been looking for는 '(그때부터 지금까지) 계속 찾고 있다'",
+    1,
+    [
+     "I have been looking for",
+     "I've been searching for",
+     "I've been trying to find"
+    ]
+   ],
+   [
+    "since I moved",
+    "since + 주어 + 과거형",
+    "~한 이후로",
+    0,
+    [
+     "ever since I moved"
+    ]
+   ],
+   [
+    "this neighborhood",
+    "neighborhood",
+    "동네, 지역, 이웃",
+    1,
+    [
+     "this area"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 950,
+  "ko": "아들이 8시부터 3시까지 학교에 가서, 저는 일할 시간이 있어요.",
+  "en": [
+   "My son goes to school",
+   "from eight to three,",
+   "so I have time to work."
+  ],
+  "kc": [
+   "아들이 학교에 가서",
+   "8시부터 3시까지",
+   "나는 일할 시간이 있어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "아들이 학교에 가요."
+   },
+   "1": {
+    "0": "아들이 학교에 가요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "from eight to three",
+    "from A to B",
+    "A에서 B까지",
+    1,
+    [
+     "from eight until three",
+     "from eight till three"
+    ]
+   ],
+   [
+    "have time to work",
+    "have time to + 동사원형",
+    "~할 시간이 있다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1029,
+  "ko": "그 회사는 새 제품을 출시했는데, 그것은 매우 인기를 끌었어요.",
+  "en": [
+   "The company launched",
+   "a new product,",
+   "which became very popular."
+  ],
+  "kc": [
+   "그 회사는 출시했는데",
+   "새 제품을",
+   "그것은 매우 인기를 끌었어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그 회사는 출시했어요."
+   },
+   "1": {
+    "0": "그 회사는 출시했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "launched a new product",
+    "launch",
+    "출시하다, 시작하다",
+    1,
+    [
+     "released a new product",
+     "introduced a new product"
+    ]
+   ],
+   [
+    "which became very popular",
+    ", which ~",
+    "그런데 그것은 ~. 쉼표 뒤에 붙여 앞의 것에 설명을 덧붙인다",
+    0,
+    [
+     "and it became very popular",
+     "which became really popular",
+     "which was very popular"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1104,
+  "ko": "유명한 건축가에 의해 설계된 그 건물은 비싼 가격에 팔렸어요.",
+  "en": [
+   "The building,",
+   "designed by a famous architect,",
+   "was sold for a high price."
+  ],
+  "kc": [
+   "그 건물은",
+   "유명한 건축가에 의해 설계된",
+   "비싼 가격에 팔렸어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "designed by",
+    "p.p. + by ~",
+    "~에 의해 …된. 앞의 명사를 꾸민다",
+    0,
+    [
+     "which was designed by"
+    ]
+   ],
+   [
+    "a famous architect",
+    "architect",
+    "건축가",
+    1,
+    [
+     "a well-known architect",
+     "a renowned architect"
+    ]
+   ],
+   [
+    "for a high price",
+    "for + 가격",
+    "~의 가격에. 사고판 값은 for로 나타낸다",
+    0,
+    [
+     "at a high price"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1187,
+  "ko": "나는 그가 집을 팔기 직전에 갑자기 마음을 바꾼 이유를 모르겠어요.",
+  "en": [
+   "I don't know",
+   "why he suddenly changed his mind",
+   "right before selling his house."
+  ],
+  "kc": [
+   "모르겠어요",
+   "왜 그가 갑자기 마음을 바꿨는지",
+   "집을 팔기 직전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "changed his mind",
+    "change one's mind",
+    "마음을 바꾸다, 생각을 바꾸다",
+    0,
+    [
+     "had a change of heart"
+    ]
+   ],
+   [
+    "right before selling",
+    "right before -ing",
+    "~하기 직전에",
+    0,
+    [
+     "just before selling",
+     "right before he sold",
+     "just before he sold"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1268,
+  "ko": "내가 그녀의 이름을 두 번이나 불렀는데도, 그녀는 못 들은 척했어요.",
+  "en": [
+   "She pretended not to hear me,",
+   "even though I called",
+   "her name twice."
+  ],
+  "kc": [
+   "그녀는 못 들은 척했어요",
+   "내가 불렀는데도",
+   "그녀의 이름을 두 번이나"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "pretended not to hear",
+    "pretend not to + 동사",
+    "~하지 않는 척하다 (pretend : ~인 척하다)",
+    1,
+    [
+     "pretended she didn't hear",
+     "pretended that she didn't hear",
+     "pretended she hadn't heard",
+     "pretended not to have heard"
+    ]
+   ],
+   [
+    "even though",
+    "even though",
+    "~인데도, 비록 ~이지만. 사실인 일에 쓰고, 가정하는 일에는 even if를 쓴다",
+    0,
+    [
+     "although",
+     "though"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1348,
+  "ko": "예상했던 대로, 시험은 학급의 모든 사람들에게 정말 어려웠어요.",
+  "en": [
+   "As expected,",
+   "the test was really difficult",
+   "for everyone in the class."
+  ],
+  "kc": [
+   "예상했던 대로",
+   "시험은 정말 어려웠어요",
+   "학급의 모든 사람들에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As expected",
+    "as expected",
+    "예상했던 대로",
+    0,
+    [
+     "As I expected",
+     "Just as expected",
+     "As anticipated"
+    ]
+   ],
+   [
+    "really difficult for",
+    "difficult for + 사람",
+    "~에게 어려운",
+    0,
+    [
+     "really hard for",
+     "very difficult for",
+     "really tough for",
+     "very hard for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1428,
+  "ko": "의심할 여지 없이, 이것은 내가 본 최고의 공연 중 하나입니다.",
+  "en": [
+   "Without a doubt,",
+   "this is one of the best performances",
+   "I have ever seen."
+  ],
+  "kc": [
+   "의심할 여지 없이",
+   "이것은 최고의 공연 중 하나입니다",
+   "내가 본"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Without a doubt",
+    "doubt",
+    "의심하다, 의심. without a doubt는 '의심할 여지 없이'",
+    1,
+    [
+     "Without doubt",
+     "Undoubtedly",
+     "No doubt"
+    ]
+   ],
+   [
+    "one of the best performances",
+    "one of the + 최상급 + 복수 명사",
+    "가장 ~한 것 중 하나. 뒤의 명사는 복수로 쓴다",
+    0,
+    [
+     "one of the greatest performances",
+     "one of the finest performances",
+     "one of the best shows"
+    ]
+   ],
+   [
+    "I have ever seen",
+    "최상급 + I have ever p.p.",
+    "내가 지금까지 ~한 것 중 가장 …한",
+    0,
+    [
+     "I've ever seen",
+     "that I have ever seen"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1508,
+  "ko": "나는 졸업 후에 의사가 되는 것이 꿈인 학생을 만났어요.",
+  "en": [
+   "I met a student",
+   "whose dream is to become a doctor",
+   "after he graduates."
+  ],
+  "kc": [
+   "나는 학생을 만났어요",
+   "그의 꿈이 의사가 되는 것인",
+   "졸업 후에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose dream is to",
+    "whose + 명사",
+    "(그 사람)의 ~가 …인. whose dream is to ~는 '꿈이 ~하는 것인'",
+    0,
+    []
+   ],
+   [
+    "after he graduates",
+    "graduate",
+    "졸업하다 / 졸업생. after 뒤에서는 앞으로의 일도 현재형으로 쓴다",
+    1,
+    [
+     "after graduation",
+     "after graduating"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1588,
+  "ko": "진로를 선택하는 데 있어서는, 자신의 열정을 따르는 게 좋아요.",
+  "en": [
+   "When it comes to choosing a career,",
+   "it's better",
+   "to follow your passion."
+  ],
+  "kc": [
+   "진로를 선택하는 데 있어서는",
+   "좋아요",
+   "자신의 열정을 따르는 것이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When it comes to choosing",
+    "when it comes to",
+    "~에 관해서는, ~에 있어서는. to 뒤에 동사가 오면 -ing로 쓴다",
+    1,
+    [
+     "When choosing",
+     "When you choose"
+    ]
+   ],
+   [
+    "follow your passion",
+    "follow one's passion",
+    "자신의 열정을 따르다, 좋아하는 일을 좇다",
+    0,
+    [
+     "pursue your passion"
+    ]
+   ]
+  ]
+ }
+]

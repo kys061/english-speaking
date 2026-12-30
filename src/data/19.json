@@ -1,0 +1,819 @@
+[
+ {
+  "no": 1,
+  "t": 72,
+  "ko": "내일 회의에 참석 가능하신지 확인하려고 전화드렸어요.",
+  "en": [
+   "I'm calling to check",
+   "if you're available",
+   "for tomorrow's meeting."
+  ],
+  "kc": [
+   "확인하려고 전화드렸어요",
+   "참석 가능하신지",
+   "내일 회의에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "calling to check",
+    "call to check",
+    "확인하려고 전화하다. 뒤에 if를 쓰면 '~인지 확인하려고'",
+    0,
+    [
+     "calling to see",
+     "calling to confirm"
+    ]
+   ],
+   [
+    "if you're available",
+    "available",
+    "이용 가능한, 구할 수 있는. 사람에게 쓰면 '시간이 되는'",
+    1,
+    [
+     "if you're free",
+     "whether you're available",
+     "whether you're free"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 144,
+  "ko": "진행 상황을 확인하고 내일 아침까지 다시 전화드릴게요.",
+  "en": [
+   "I'll check the progress",
+   "and call you back",
+   "by tomorrow morning."
+  ],
+  "kc": [
+   "진행 상황을 확인하고",
+   "다시 전화드릴게요",
+   "내일 아침까지"
+  ],
+  "ov": {
+   "0": {
+    "0": "진행 상황을 확인할게요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "call you back",
+    "call ~ back",
+    "다시 전화하다. 대명사는 call과 back 사이에 넣는다",
+    0,
+    [
+     "give you a call back",
+     "call you again"
+    ]
+   ],
+   [
+    "by tomorrow morning",
+    "by + 시점",
+    "~까지(늦어도 그때까지는). '그때까지 계속'이라는 뜻의 until과 구별한다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 216,
+  "ko": "선생님은 학생들이 수업 중에 스마트폰을 사용하는 것을 허락하지 않았어요.",
+  "en": [
+   "The teacher did not allow",
+   "students to use smartphones",
+   "during class."
+  ],
+  "kc": [
+   "선생님은 허락하지 않았어요",
+   "학생들이 스마트폰을 사용하는 것을",
+   "수업 중에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "allow students to use",
+    "allow A to B",
+    "A가 B하도록 허락하다",
+    1,
+    [
+     "permit students to use",
+     "let students use",
+     "allow the students to use"
+    ]
+   ],
+   [
+    "during class",
+    "during class",
+    "수업 중에. during 뒤에는 명사가 온다",
+    0,
+    [
+     "in class"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 296,
+  "ko": "휴대폰이 한동안 계속 울리고 있는데, 꺼주실 수 있나요?",
+  "en": [
+   "Your phone has been ringing",
+   "for a while,",
+   "so could you turn it off?"
+  ],
+  "kc": [
+   "휴대폰이 울리고 있는데",
+   "한동안 계속",
+   "꺼주실 수 있나요?"
+  ],
+  "ov": {
+   "0": {
+    "0": "휴대폰이 울리고 있어요"
+   },
+   "1": {
+    "0": "휴대폰이 울리고 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "has been ringing",
+    "have been -ing",
+    "(과거에 시작해 지금까지) 계속 ~하고 있다",
+    0,
+    []
+   ],
+   [
+    "turn it off",
+    "turn off",
+    "끄다. 목적어가 대명사이면 turn과 off 사이에 넣는다",
+    1,
+    [
+     "switch it off",
+     "shut it off"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 371,
+  "ko": "잠자리에 들기 직전에는 휴대폰 사용을 피하는 것이 더 좋아요.",
+  "en": [
+   "It's better to avoid",
+   "using your phone",
+   "right before bed."
+  ],
+  "kc": [
+   "피하는 것이 더 좋아요",
+   "휴대폰을 사용하는 것을",
+   "잠자리에 들기 바로 전에."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "avoid using",
+    "avoid ~ing",
+    "~하는 것을 피하다",
+    1,
+    []
+   ],
+   [
+    "right before bed",
+    "right before ~",
+    "~하기 바로 전에. right가 '바로'라는 뜻을 더한다",
+    0,
+    [
+     "just before bed",
+     "right before bedtime",
+     "right before going to bed",
+     "right before you go to bed",
+     "just before going to bed"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 444,
+  "ko": "당신이 아이와 잘 지내기를 원한다면, 할 수 있을 때마다 아이와 대화를 해야 해요.",
+  "en": [
+   "If you want",
+   "to get along with your child,",
+   "you should talk to him",
+   "whenever you can."
+  ],
+  "kc": [
+   "당신이 원한다면",
+   "아이와 잘 지내기를",
+   "아이와 대화를 해야 해요",
+   "당신이 할 수 있을 때마다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get along with",
+    "get along with",
+    "~와 잘 지내다",
+    1,
+    [
+     "get along well with",
+     "get on with",
+     "get on well with"
+    ]
+   ],
+   [
+    "whenever you can",
+    "whenever you can",
+    "할 수 있을 때마다",
+    0,
+    [
+     "every time you can",
+     "anytime you can",
+     "whenever possible"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 538,
+  "ko": "이게 어제 당신이 쇼핑몰에서 사고 싶어했던 그 재킷이에요?",
+  "en": [
+   "Is this the jacket",
+   "that you wanted to buy",
+   "at the mall yesterday?"
+  ],
+  "kc": [
+   "이게 그 재킷이에요?",
+   "당신이 사고 싶어했던",
+   "어제 쇼핑몰에서"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "that you wanted to buy",
+    "명사 + that + 주어 + 동사",
+    "'~가 …한 (명사)'. 여기서 that은 생략할 수 있다",
+    0,
+    [
+     "you wanted to buy",
+     "which you wanted to buy"
+    ]
+   ],
+   [
+    "at the mall",
+    "at the mall",
+    "쇼핑몰에서",
+    0,
+    [
+     "at the shopping mall",
+     "in the mall",
+     "in the shopping mall"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 612,
+  "ko": "오늘 아침에 우리가 인터뷰했던 지원자에 대해 어떻게 생각하세요?",
+  "en": [
+   "What do you think",
+   "about the applicant",
+   "we interviewed this morning?"
+  ],
+  "kc": [
+   "어떻게 생각하세요?",
+   "지원자에 대해",
+   "우리가 오늘 아침에 인터뷰했던"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "What do you think about",
+    "What do you think about ~?",
+    "~에 대해 어떻게 생각하세요? 우리말은 '어떻게'이지만 how가 아니라 what을 쓴다",
+    0,
+    [
+     "What do you think of",
+     "How do you feel about"
+    ]
+   ],
+   [
+    "the applicant",
+    "applicant",
+    "지원자, 신청자",
+    1,
+    [
+     "the candidate",
+     "the job applicant"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 682,
+  "ko": "그는 그 직책과 관련된 경험이 많지 않아서, 조금 걱정됩니다.",
+  "en": [
+   "He doesn't have much experience",
+   "related to the position,",
+   "so I'm a little concerned."
+  ],
+  "kc": [
+   "그는 경험이 많지 않아요",
+   "그 직책과 관련된",
+   "그래서 나는 조금 걱정됩니다."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "related to",
+    "related to",
+    "~와 관련된",
+    1,
+    [
+     "relevant to",
+     "relating to"
+    ]
+   ],
+   [
+    "a little concerned",
+    "concerned",
+    "걱정하는. a little은 '조금'",
+    0,
+    [
+     "a bit concerned",
+     "slightly concerned",
+     "a little worried",
+     "a bit worried"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 769,
+  "ko": "이 직업은 보수도 좋고 근무 시간도 유연해서 매우 인기가 있어요.",
+  "en": [
+   "This job is not only well-paid",
+   "but also offers flexible working hours,",
+   "so it's very popular."
+  ],
+  "kc": [
+   "이 직업은 급여가 좋을 뿐만 아니라",
+   "유연한 근무 시간을 제공해서",
+   "매우 인기가 좋아요."
+  ],
+  "ov": {
+   "1": {
+    "1": "유연한 근무 시간을 제공해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "not only well-paid but also",
+    "not only A but also B",
+    "A뿐만 아니라 B도",
+    1,
+    [
+     "not only well-paid, but it also"
+    ]
+   ],
+   [
+    "flexible working hours",
+    "flexible working hours",
+    "유연한 근무 시간",
+    0,
+    [
+     "flexible hours",
+     "flexible work hours"
+    ]
+   ]
+  ],
+  "note": "not only A but also B에서는 A와 B의 모양을 맞추는데, 여기서는 형용사 well-paid와 동사 offers가 짝이 되어 어긋납니다. This job not only pays well but also offers flexible working hours라고 하면 맞습니다.",
+  "alt": [
+   "This job not only pays well but also offers flexible working hours, so it's very popular."
+  ]
+ },
+ {
+  "no": 11,
+  "t": 874,
+  "ko": "최종 결과는 다음 주 초에 웹사이트에 발표될 예정입니다.",
+  "en": [
+   "The final results will be announced",
+   "on the website",
+   "early next week."
+  ],
+  "kc": [
+   "최종 결과는 발표될 예정입니다",
+   "웹사이트에",
+   "다음 주 초에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "will be announced",
+    "announce",
+    "발표하다, 알리다. will be announced는 '발표될 것이다'",
+    1,
+    [
+     "are going to be announced",
+     "will be released"
+    ]
+   ],
+   [
+    "early next week",
+    "early next week",
+    "다음 주 초에. '다음 주 후반에'는 late next week",
+    0,
+    [
+     "at the beginning of next week",
+     "at the start of next week"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 953,
+  "ko": "모든 서류는 직접 제출해야 하니 신분증을 가지고 오세요.",
+  "en": [
+   "All documents must be submitted",
+   "in person,",
+   "so please bring your ID with you."
+  ],
+  "kc": [
+   "모든 서류는 제출되어야 합니다",
+   "직접",
+   "그러니 신분증을 가지고 오세요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "must be submitted",
+    "submit",
+    "제출하다. must be submitted는 '제출되어야 한다'",
+    1,
+    [
+     "have to be submitted",
+     "need to be submitted",
+     "must be turned in",
+     "must be handed in"
+    ]
+   ],
+   [
+    "in person",
+    "in person",
+    "직접, 본인이 직접",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1038,
+  "ko": "연습을 많이 할수록, 영어 말하기에 더 자신감 있게 될 거예요.",
+  "en": [
+   "The more you practice,",
+   "the more confident you will become",
+   "in speaking English."
+  ],
+  "kc": [
+   "연습을 많이 할수록",
+   "더 자신감 있게 될 거예요",
+   "영어 말하기에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "The more you practice",
+    "The more ~, the more ~",
+    "~할수록 더 ~하다",
+    1,
+    []
+   ],
+   [
+    "the more confident",
+    "the + 비교급",
+    "두 번째 the more 뒤에 형용사 confident를 바로 붙이고, 그다음에 주어와 동사를 쓴다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1120,
+  "ko": "나는 다양한 배경을 가진 사람들과 소통하기 위해 영어를 배우고 있어요.",
+  "en": [
+   "I am learning English",
+   "to communicate with people",
+   "from various backgrounds."
+  ],
+  "kc": [
+   "나는 영어를 배우고 있어요",
+   "사람들과 소통하기 위해",
+   "다양한 배경을 가진"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "to communicate with",
+    "communicate with ~",
+    "~와 소통하다. 앞의 to는 '~하기 위해'",
+    0,
+    [
+     "in order to communicate with",
+     "so that I can communicate with",
+     "so I can communicate with"
+    ]
+   ],
+   [
+    "from various backgrounds",
+    "from various backgrounds",
+    "다양한 배경을 가진, 다양한 배경 출신의",
+    0,
+    [
+     "from different backgrounds",
+     "from diverse backgrounds",
+     "with various backgrounds",
+     "with different backgrounds",
+     "with diverse backgrounds"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1199,
+  "ko": "나는 영어 자막이 있는 만화와 영화를 보면서 영어를 연습해요.",
+  "en": [
+   "I practice English",
+   "by watching cartoons and movies",
+   "with English subtitles."
+  ],
+  "kc": [
+   "나는 영어를 연습해요",
+   "만화와 영화를 보면서",
+   "영어 자막이 있는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "by watching",
+    "by ~ing",
+    "~함으로써",
+    1,
+    [
+     "while watching"
+    ]
+   ],
+   [
+    "with English subtitles",
+    "with subtitles",
+    "자막이 있는. subtitle은 '자막'",
+    0,
+    [
+     "that have English subtitles",
+     "with subtitles in English"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1282,
+  "ko": "그녀의 따뜻한 말은 내가 포기하고 싶을 때 계속하도록 격려했어요.",
+  "en": [
+   "Her kind words encouraged me",
+   "to keep going",
+   "when I wanted to give up."
+  ],
+  "kc": [
+   "그녀의 따뜻한 말은 나를 격려했어요",
+   "계속 나아가도록",
+   "내가 포기하고 싶었을 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "encouraged me",
+    "encourage",
+    "격려하다, 용기를 주다. encourage + 사람 + to ~는 '…가 ~하도록 격려하다'",
+    1,
+    []
+   ],
+   [
+    "keep going",
+    "keep going",
+    "계속하다",
+    1,
+    [
+     "carry on",
+     "go on",
+     "continue"
+    ]
+   ],
+   [
+    "give up",
+    "give up",
+    "포기하다",
+    0,
+    [
+     "quit"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1364,
+  "ko": "지금 내가 필요한 건 조언이 아니라 나에 대한 약간의 공감이에요.",
+  "en": [
+   "What I need now",
+   "is not advice,",
+   "but a little empathy for me."
+  ],
+  "kc": [
+   "지금 내가 필요한 건",
+   "조언이 아니라",
+   "나에 대한 약간의 공감이에요."
+  ],
+  "ov": {
+   "1": {
+    "1": "조언이 아니에요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "not advice, but",
+    "not A, but B",
+    "A가 아니라 B",
+    1,
+    []
+   ],
+   [
+    "a little empathy",
+    "empathy",
+    "공감",
+    1,
+    [
+     "some empathy",
+     "a bit of empathy"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1442,
+  "ko": "그녀는 아무 일도 없던 것처럼 행동했는데, 그게 오히려 나를 더 화나게 만들었어요.",
+  "en": [
+   "She acted",
+   "as if nothing had happened,",
+   "which made me even more upset."
+  ],
+  "kc": [
+   "그녀는 행동했는데",
+   "아무 일도 없던 것처럼",
+   "그게 오히려 나를 더 화나게 만들었어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 행동했어요"
+   },
+   "1": {
+    "0": "그녀는 행동했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "as if nothing had happened",
+    "as if",
+    "마치 ~인 것처럼. 행동한 때보다 먼저 있었던 일이라 had happened로 썼다",
+    1,
+    [
+     "as though nothing had happened",
+     "like nothing happened",
+     "as if nothing happened",
+     "like nothing had happened"
+    ]
+   ],
+   [
+    "which made me",
+    ", which ~",
+    "앞 문장 전체를 받아 '그것이 ~'",
+    0,
+    [
+     "and that made me",
+     "and it made me"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1522,
+  "ko": "개인적인 사정이 생겼어요. 죄송하지만, 우리 미팅을 미뤄야 할 것 같아요.",
+  "en": [
+   "I have a personal situation.",
+   "I'm sorry, but we need to delay",
+   "our meeting."
+  ],
+  "kc": [
+   "개인적인 사정이 생겼어요.",
+   "죄송하지만, 미뤄야 할 것 같아요",
+   "우리 미팅을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "a personal situation",
+    "have a personal situation",
+    "개인적인 사정이 있다",
+    0,
+    [
+     "a personal matter",
+     "a personal issue",
+     "a personal problem"
+    ]
+   ],
+   [
+    "need to delay",
+    "delay",
+    "미루다, 연기하다",
+    0,
+    [
+     "need to postpone",
+     "need to push back",
+     "have to delay",
+     "have to postpone"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1608,
+  "ko": "이 날짜에 일정을 조정하는 것이 매우 어렵다는 것을 충분히 이해해요.",
+  "en": [
+   "I fully understand",
+   "that it is very difficult",
+   "to adjust the schedule",
+   "on this date."
+  ],
+  "kc": [
+   "충분히 이해해요",
+   "매우 어렵다는 것을",
+   "일정을 조정하는 것이",
+   "이 날짜에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "fully understand",
+    "fully understand",
+    "충분히 이해하다",
+    0,
+    [
+     "completely understand",
+     "totally understand"
+    ]
+   ],
+   [
+    "adjust the schedule",
+    "adjust",
+    "조절하다, 조정하다",
+    1,
+    [
+     "change the schedule"
+    ]
+   ]
+  ]
+ }
+]

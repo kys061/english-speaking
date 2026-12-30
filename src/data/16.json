@@ -1,0 +1,867 @@
+[
+ {
+  "no": 1,
+  "t": 66,
+  "ko": "일기 예보에 따르면, 다음주부터 날씨가 좋아질 것이라고 합니다.",
+  "en": [
+   "According to the weather forecast,",
+   "the weather will improve",
+   "starting next week."
+  ],
+  "kc": [
+   "일기 예보에 따르면",
+   "날씨가 좋아질 것이라고 합니다",
+   "다음주부터"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "According to",
+    "according to",
+    "~에 따르면",
+    1,
+    []
+   ],
+   [
+    "starting next week",
+    "starting + 때",
+    "~부터",
+    0,
+    [
+     "from next week",
+     "beginning next week",
+     "starting from next week"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 148,
+  "ko": "줄을 서 있는 사람들이 많아서 나는 다음 버스를 기다리기로 했어요.",
+  "en": [
+   "There were many people",
+   "standing in line,",
+   "so I decided to wait",
+   "for the next bus."
+  ],
+  "kc": [
+   "사람들이 많아서",
+   "줄을 서 있는",
+   "나는 기다리기로 했어요",
+   "다음 버스를"
+  ],
+  "ov": {
+   "0": {
+    "0": "사람들이 많았어요"
+   },
+   "1": {
+    "0": "사람들이 많았어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "standing in line",
+    "stand in line",
+    "줄을 서다. 여기서는 -ing 모양으로 앞의 people을 꾸민다",
+    0,
+    [
+     "waiting in line",
+     "lined up",
+     "in line"
+    ]
+   ],
+   [
+    "decided to wait",
+    "decide to + 동사원형",
+    "~하기로 하다, ~하기로 결정하다",
+    0,
+    [
+     "chose to wait"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 242,
+  "ko": "그녀는 너무 피곤해서 옷을 갈아입지도 않고 잠이 들었어요.",
+  "en": [
+   "She was so tired",
+   "that she fell asleep",
+   "without even changing her clothes."
+  ],
+  "kc": [
+   "그녀는 너무 피곤해서",
+   "잠이 들었어요",
+   "옷을 갈아입지도 않고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "so tired that",
+    "so ~ that",
+    "너무 ~해서 …하다",
+    0,
+    [
+     "so exhausted that",
+     "so tired"
+    ]
+   ],
+   [
+    "fell asleep",
+    "fall asleep",
+    "잠들다",
+    1,
+    [
+     "went to sleep"
+    ]
+   ],
+   [
+    "without even changing",
+    "without even -ing",
+    "~하지도 않고",
+    0,
+    [
+     "without even changing out of"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 326,
+  "ko": "듣기 실력을 향상시키기 위해, 나는 매일 영어 영화를 보면서 연습해요.",
+  "en": [
+   "To improve my listening skills,",
+   "I practice",
+   "by watching English movies daily."
+  ],
+  "kc": [
+   "듣기 실력을 향상시키기 위해",
+   "나는 연습해요",
+   "매일 영어 영화를 보면서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To improve my listening skills",
+    "improve one's skills",
+    "실력을 향상시키다. 문장 앞의 To ~는 '~하기 위해'",
+    0,
+    [
+     "In order to improve my listening skills",
+     "To develop my listening skills",
+     "To improve my listening",
+     "To improve my listening ability"
+    ]
+   ],
+   [
+    "by watching",
+    "by -ing",
+    "~해서, ~함으로써. 방법을 나타낸다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 410,
+  "ko": "길 건너편에 사는 개는 누군가 지나갈 때마다 크게 짖어요.",
+  "en": [
+   "The dog",
+   "that lives across the street",
+   "barks loudly",
+   "whenever someone walks by."
+  ],
+  "kc": [
+   "그 개는",
+   "길 건너편에 사는",
+   "크게 짖어요",
+   "누군가 지나갈 때마다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "across the street",
+    "across the street",
+    "길 건너편에",
+    0,
+    [
+     "across the road",
+     "on the other side of the street"
+    ]
+   ],
+   [
+    "barks loudly",
+    "bark",
+    "짖다",
+    1,
+    []
+   ],
+   [
+    "walks by",
+    "walk by",
+    "지나가다 (= walk past)",
+    1,
+    [
+     "walks past",
+     "passes by",
+     "goes by"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 501,
+  "ko": "다른 지원자들과 비교했을 때, 그는 그 분야에서 더 많은 경험이 있어요.",
+  "en": [
+   "Compared to other candidates,",
+   "he has more experience",
+   "in the field."
+  ],
+  "kc": [
+   "다른 지원자들과 비교했을 때",
+   "그는 더 많은 경험이 있어요",
+   "그 분야에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Compared to",
+    "compared to",
+    "~와 비교하면",
+    1,
+    [
+     "Compared with",
+     "In comparison to",
+     "In comparison with"
+    ]
+   ],
+   [
+    "other candidates",
+    "candidate",
+    "후보자, 지원자",
+    1,
+    [
+     "the other candidates",
+     "other applicants",
+     "the other applicants"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 582,
+  "ko": "많은 사람들이 그를 기술 업계의 천재로 여깁니다.",
+  "en": [
+   "Many people regard him",
+   "as a genius",
+   "in the tech industry."
+  ],
+  "kc": [
+   "많은 사람들이 그를 여깁니다",
+   "천재로",
+   "기술 업계의"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "regard him as",
+    "regard A as B",
+    "A를 B로 여기다",
+    1,
+    [
+     "see him as",
+     "view him as",
+     "consider him",
+     "think of him as"
+    ]
+   ],
+   [
+    "in the tech industry",
+    "in the ~ industry",
+    "~ 업계에서. tech는 technology를 줄인 말",
+    0,
+    [
+     "in the technology industry",
+     "in the tech field",
+     "in the tech sector"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 656,
+  "ko": "그는 지쳤음에도 불구하고, 결승선에 도달할 때까지 계속 달렸어요.",
+  "en": [
+   "Although he was exhausted,",
+   "he continued running",
+   "until he reached the finish line."
+  ],
+  "kc": [
+   "그는 지쳤음에도 불구하고",
+   "계속 달렸어요",
+   "결승선에 도달할 때까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Although he was exhausted",
+    "although + 주어 + 동사",
+    "~임에도 불구하고, 비록 ~이지만",
+    0,
+    [
+     "Though he was exhausted",
+     "Even though he was exhausted",
+     "Despite being exhausted",
+     "Although he was tired"
+    ]
+   ],
+   [
+    "continued running",
+    "continue -ing",
+    "계속 ~하다. continue to run이라고 해도 뜻이 같다",
+    0,
+    [
+     "continued to run",
+     "kept running",
+     "kept on running"
+    ]
+   ],
+   [
+    "reached the finish line",
+    "reach",
+    "~에 도달하다. 뒤에 to나 at을 붙이지 않는다",
+    0,
+    [
+     "got to the finish line",
+     "crossed the finish line",
+     "arrived at the finish line"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 743,
+  "ko": "우리가 그 경험에서 배운 것은 평생 동안 우리에게 도움이 될 거예요.",
+  "en": [
+   "What we learned",
+   "from that experience",
+   "will help us",
+   "throughout our lives."
+  ],
+  "kc": [
+   "우리가 배운 것은",
+   "그 경험에서",
+   "우리에게 도움이 될 거예요",
+   "평생 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "What we learned",
+    "what + 주어 + 동사",
+    "~한 것. 여기서는 문장의 주어로 쓰였다",
+    0,
+    [
+     "What we've learned",
+     "What we have learned",
+     "The things we learned"
+    ]
+   ],
+   [
+    "throughout our lives",
+    "throughout one's life",
+    "평생 동안",
+    0,
+    [
+     "for the rest of our lives",
+     "all our lives",
+     "our whole lives",
+     "our entire lives"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 831,
+  "ko": "그는 마치 모든 것을 아는 것처럼 행동했지만, 사실은 아무것도 몰랐어요.",
+  "en": [
+   "He acted",
+   "as if he knew everything,",
+   "but actually,",
+   "he didn't know anything."
+  ],
+  "kc": [
+   "그는 행동했어요",
+   "마치 모든 것을 아는 것처럼",
+   "그러나 사실은",
+   "그는 아무것도 몰랐어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "as if he knew",
+    "as if",
+    "마치 ~인 것처럼",
+    1,
+    [
+     "as though he knew",
+     "like he knew"
+    ]
+   ],
+   [
+    "didn't know anything",
+    "not ~ anything",
+    "아무것도 ~않다",
+    0,
+    [
+     "did not know anything",
+     "knew nothing"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 926,
+  "ko": "이 영화는 내가 예상했던 것보다 훨씬 좋아요, 특히 결말이요.",
+  "en": [
+   "This movie is much better",
+   "than I expected,",
+   "especially the ending."
+  ],
+  "kc": [
+   "이 영화는 훨씬 좋아요",
+   "내가 예상했던 것보다",
+   "특히 결말이요"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "much better than",
+    "much + 비교급",
+    "훨씬 더 ~한. 비교급을 강조할 때는 very가 아니라 much를 쓴다",
+    0,
+    [
+     "far better than",
+     "way better than",
+     "a lot better than",
+     "so much better than"
+    ]
+   ],
+   [
+    "especially the ending",
+    "especially",
+    "특히",
+    1,
+    [
+     "particularly the ending"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 1007,
+  "ko": "우리는 작은 호텔에 머물렀는데, 그것은 해변 근처에 위치해 있었어요.",
+  "en": [
+   "We stayed at a small hotel,",
+   "which was located",
+   "near the beach."
+  ],
+  "kc": [
+   "우리는 작은 호텔에 머물렀는데",
+   "그것은 위치해 있었어요",
+   "해변 근처에"
+  ],
+  "ov": {
+   "0": {
+    "0": "우리는 작은 호텔에 머물렀어요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "stayed at",
+    "stay at",
+    "~에 머무르다, 묵다",
+    0,
+    [
+     "stayed in"
+    ]
+   ],
+   [
+    "which was located",
+    ", which",
+    "~인데, 그것은 (앞의 내용을 부연 설명). be located는 '위치해 있다'",
+    1,
+    [
+     "which was situated",
+     "which was",
+     "and it was located"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1089,
+  "ko": "의사는 나에게 건강을 위해 빵과 단 것을 적게 먹으라고 조언했어요.",
+  "en": [
+   "My doctor advised me",
+   "to eat less bread and sweets",
+   "for health care."
+  ],
+  "kc": [
+   "의사는 나에게 조언했어요",
+   "빵과 단 것을 적게 먹으라고",
+   "건강을 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "advised me to eat",
+    "advise + 사람 + to ~",
+    "~에게 ~하라고 조언하다",
+    1,
+    [
+     "recommended that I eat",
+     "suggested that I eat"
+    ]
+   ],
+   [
+    "less bread",
+    "less + 셀 수 없는 명사",
+    "더 적은 (양의) ~. less는 little의 비교급이다",
+    0,
+    []
+   ]
+  ],
+  "note": "health care는 '의료'라는 뜻이라 '건강을 위해'는 for my health라고 합니다. sweets는 셀 수 있는 명사라 fewer를 써서 My doctor advised me to eat less bread and fewer sweets for my health.라고 하면 됩니다.",
+  "alt": [
+   "My doctor advised me to eat less bread and fewer sweets for my health.",
+   "My doctor advised me to eat less bread and sweets for my health."
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1170,
+  "ko": "패스트푸드는 아이들이 어린 나이에 비만이 되는 주요 이유 중 하나입니다.",
+  "en": [
+   "Fast food is one of the main reasons",
+   "children become obese",
+   "at an early age."
+  ],
+  "kc": [
+   "패스트푸드는 주요 이유 중 하나입니다",
+   "아이들이 비만이 되는",
+   "어린 나이에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "one of the main reasons",
+    "one of the + 복수 명사",
+    "~ 중 하나. 뒤의 명사는 복수로 쓴다",
+    0,
+    [
+     "one of the major reasons",
+     "one of the primary reasons",
+     "one of the main reasons why",
+     "one of the main reasons that"
+    ]
+   ],
+   [
+    "become obese",
+    "obese",
+    "비만인, 비만의",
+    1,
+    [
+     "get obese"
+    ]
+   ],
+   [
+    "at an early age",
+    "at an early age",
+    "어린 나이에",
+    0,
+    [
+     "at a young age",
+     "early in life"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1260,
+  "ko": "의사는 그에게 하루에 세 번 약을 먹으라고 말했어요.",
+  "en": [
+   "The doctor told him",
+   "to take the medicine",
+   "three times a day."
+  ],
+  "kc": [
+   "의사는 그에게 말했어요",
+   "약을 먹으라고",
+   "하루에 세 번"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "take the medicine",
+    "take the medicine",
+    "약을 먹다, 복용하다. eat이 아니라 take를 쓴다",
+    1,
+    [
+     "take the medication",
+     "take his medicine",
+     "take medicine",
+     "take his medication"
+    ]
+   ],
+   [
+    "three times a day",
+    "횟수 + a day",
+    "하루에 ~번. a day는 '하루에'",
+    0,
+    [
+     "three times per day",
+     "three times daily"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1334,
+  "ko": "약을 너무 많이 먹는 것은 당신의 건강에 해로울 수도 있어요.",
+  "en": [
+   "Taking too much medicine",
+   "may be harmful",
+   "to your health."
+  ],
+  "kc": [
+   "약을 너무 많이 먹는 것은",
+   "해로울 수도 있어요",
+   "당신의 건강에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "too much medicine",
+    "too much + 셀 수 없는 명사",
+    "너무 많은 ~. 셀 수 있는 명사의 복수형 앞에는 too many를 쓴다",
+    0,
+    [
+     "too much medication"
+    ]
+   ],
+   [
+    "may be harmful to",
+    "harmful",
+    "해로운. be harmful to는 '~에 해롭다'",
+    1,
+    [
+     "might be harmful to",
+     "could be harmful to",
+     "can be harmful to",
+     "may be bad for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1408,
+  "ko": "식료품을 사러 가게로 걸어가던 중, 나는 오랜 친구를 우연히 만났어요.",
+  "en": [
+   "While walking to the store",
+   "to buy some groceries,",
+   "I ran into an old friend."
+  ],
+  "kc": [
+   "가게로 걸어가던 중",
+   "식료품을 사러",
+   "나는 오랜 친구를 우연히 만났어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "While walking",
+    "while -ing",
+    "~하던 중에, ~하면서",
+    0,
+    [
+     "While I was walking",
+     "As I was walking",
+     "When I was walking"
+    ]
+   ],
+   [
+    "ran into",
+    "run into",
+    "우연히 만나다",
+    1,
+    [
+     "bumped into",
+     "came across",
+     "happened to meet"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1488,
+  "ko": "모든 과제는 예외 없이 내일 오전까지 제출해야 합니다.",
+  "en": [
+   "All assignments must be submitted",
+   "by tomorrow morning",
+   "without exception."
+  ],
+  "kc": [
+   "모든 과제는 제출되어야 합니다",
+   "내일 오전까지",
+   "예외 없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "must be submitted",
+    "submit",
+    "제출하다, 내다. must be submitted는 '제출되어야 한다'",
+    1,
+    [
+     "must be turned in",
+     "must be handed in",
+     "have to be submitted",
+     "need to be submitted"
+    ]
+   ],
+   [
+    "by tomorrow morning",
+    "by + 때",
+    "~까지. 그때까지 끝내야 하는 마감을 나타낸다",
+    0,
+    []
+   ],
+   [
+    "without exception",
+    "exception",
+    "예외. without exception은 '예외 없이'",
+    1,
+    [
+     "with no exceptions",
+     "without any exceptions"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1570,
+  "ko": "그는 늦은 것에 대해 사과했고, 시간을 더 잘 지키겠다고 약속했어요.",
+  "en": [
+   "He apologized",
+   "for being late",
+   "and promised",
+   "to be more punctual."
+  ],
+  "kc": [
+   "그는 사과했어요",
+   "늦은 것에 대해",
+   "그리고 약속했어요",
+   "시간을 더 잘 지키겠다고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "apologized for being late",
+    "apologize for -ing",
+    "~한 것에 대해 사과하다",
+    0,
+    [
+     "said sorry for being late",
+     "said he was sorry for being late"
+    ]
+   ],
+   [
+    "be more punctual",
+    "be punctual",
+    "시간을 잘 지키다 (punctual : 시간을 잘 지키는)",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1657,
+  "ko": "그는 그 직무에 지원했지만 회사에서 답변을 받지 못했어요.",
+  "en": [
+   "He applied for the position",
+   "but didn't hear back",
+   "from the company."
+  ],
+  "kc": [
+   "그는 그 직무에 지원했지만",
+   "답변을 받지 못했어요",
+   "회사에서"
+  ],
+  "ov": {
+   "0": {
+    "0": "그는 그 직무에 지원했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "applied for",
+    "apply for",
+    "~에 지원하다, 신청하다",
+    1,
+    []
+   ],
+   [
+    "hear back from",
+    "hear back from",
+    "~에게서 답변을 받다",
+    0,
+    [
+     "get a reply from",
+     "get a response from",
+     "receive a response from",
+     "hear from",
+     "get an answer from"
+    ]
+   ]
+  ]
+ }
+]

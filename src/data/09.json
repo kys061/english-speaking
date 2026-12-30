@@ -1,0 +1,1281 @@
+[
+ {
+  "no": 1,
+  "t": 21,
+  "ko": "이 소포를 한국에 있는 부모님께 보내고 싶어요. 얼마나 걸릴까요?",
+  "en": [
+   "I want to send this package",
+   "to my parents",
+   "in Korea.",
+   "How long will it take?"
+  ],
+  "kc": [
+   "이 소포를 보내고 싶어요",
+   "부모님께",
+   "한국에 있는",
+   "얼마나 걸릴까요?"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "send this package to",
+    "send A to B",
+    "A를 B에게 보내다",
+    0,
+    [
+     "mail this package to",
+     "ship this package to",
+     "send this parcel to"
+    ]
+   ],
+   [
+    "How long will it take",
+    "How long will it take?",
+    "(시간이) 얼마나 걸릴까요?",
+    0,
+    [
+     "How long does it take",
+     "How long is it going to take",
+     "How long would it take"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 116,
+  "ko": "일주일 정도 소요됩니다. 추가 요금을 지불하시면, 더 빨리 도착할 거예요.",
+  "en": [
+   "It will take about a week.",
+   "If you pay an extra fee,",
+   "it will arrive faster."
+  ],
+  "kc": [
+   "일주일 정도 소요됩니다.",
+   "추가 요금을 지불하시면",
+   "더 빨리 도착할 거예요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "take about a week",
+    "take + 시간",
+    "(시간이) ~ 걸리다. 여기의 about은 '약, 정도'",
+    0,
+    [
+     "take around a week",
+     "take roughly a week",
+     "take about one week"
+    ]
+   ],
+   [
+    "pay an extra fee",
+    "an extra fee",
+    "추가 요금",
+    0,
+    [
+     "pay an additional fee",
+     "pay extra",
+     "pay an extra charge"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 198,
+  "ko": "추가 비용을 지불할 테니, 제시간에 도착하도록 해 주세요.",
+  "en": [
+   "I'll pay extra,",
+   "please make sure to arrive",
+   "on time."
+  ],
+  "kc": [
+   "추가 비용을 지불할 테니",
+   "도착하도록 해 주세요",
+   "제시간에"
+  ],
+  "ov": {
+   "0": {
+    "0": "추가 요금을 지불할게요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "pay extra",
+    "pay extra",
+    "추가 비용을 내다",
+    0,
+    [
+     "pay an extra fee",
+     "pay an additional fee"
+    ]
+   ],
+   [
+    "make sure to arrive",
+    "make sure to ~",
+    "꼭 ~하도록 하다",
+    0,
+    [
+     "make sure it arrives",
+     "make sure that it arrives",
+     "make sure it gets there"
+    ]
+   ],
+   [
+    "on time",
+    "on time",
+    "제시간에. in time은 '(늦지 않게) 때맞춰'",
+    0,
+    []
+   ]
+  ],
+  "note": "make sure to arrive는 듣는 사람에게 도착하라고 하는 말입니다. 소포가 도착하는 것이라면 please make sure it arrives on time이 맞습니다.",
+  "alt": [
+   "I'll pay extra, please make sure it arrives on time.",
+   "I'll pay extra, so please make sure it arrives on time."
+  ]
+ },
+ {
+  "no": 4,
+  "t": 268,
+  "ko": "소포가 예상보다 일찍 우리집으로 배달되었어요.",
+  "en": [
+   "The package was delivered",
+   "to my house",
+   "earlier than expected."
+  ],
+  "kc": [
+   "소포가 배달되었어요",
+   "우리집으로",
+   "예상보다 일찍"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "was delivered to",
+    "be delivered to ~",
+    "~로 배달되다",
+    0,
+    []
+   ],
+   [
+    "earlier than expected",
+    "비교급 + than expected",
+    "예상보다 더 ~하게",
+    0,
+    [
+     "sooner than expected",
+     "earlier than I expected",
+     "sooner than I expected"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 338,
+  "ko": "나는 새 휴대폰을 샀는데, 그것은 내 예전 것보다 카메라가 훨씬 좋아요.",
+  "en": [
+   "I bought a new phone,",
+   "which has a much better camera",
+   "than my old one."
+  ],
+  "kc": [
+   "나는 새 휴대폰을 샀는데",
+   "그것은 카메라가 훨씬 좋아요",
+   "예전 휴대폰보다"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 새 휴대폰을 샀어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "which has",
+    "쉼표 + which",
+    "그런데 그것은 ~. 앞에 나온 a new phone에 설명을 덧붙인다",
+    0,
+    [
+     "and it has"
+    ]
+   ],
+   [
+    "much better",
+    "much + 비교급",
+    "훨씬 더 ~한",
+    0,
+    [
+     "far better",
+     "way better"
+    ]
+   ],
+   [
+    "my old one",
+    "one",
+    "앞에 나온 명사를 되풀이하지 않으려고 쓰는 말. 여기서는 phone",
+    0,
+    [
+     "my old phone",
+     "my previous one",
+     "my previous phone"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 420,
+  "ko": "일기 예보에 따르면, 내일 아침에 눈이 많이 내릴 예정입니다.",
+  "en": [
+   "The weather forecast says",
+   "that it's going to snow heavily",
+   "tomorrow morning."
+  ],
+  "kc": [
+   "일기 예보에 따르면",
+   "눈이 많이 내릴 예정입니다",
+   "내일 아침에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "The weather forecast says",
+    "The weather forecast says (that) ~",
+    "일기 예보에 따르면 ~라고 한다",
+    0,
+    [
+     "The forecast says",
+     "The weather report says"
+    ]
+   ],
+   [
+    "snow heavily",
+    "snow heavily",
+    "눈이 많이 내리다. '비가 많이 내리다'는 rain heavily",
+    0,
+    [
+     "snow a lot",
+     "snow hard"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 500,
+  "ko": "내가 오늘 몸이 안 좋아서, 우리 여행을 다음 주로 미룰 수 있을까요?",
+  "en": [
+   "I'm not feeling well today,",
+   "so can we postpone our trip",
+   "to next week?"
+  ],
+  "kc": [
+   "내가 오늘 몸이 안 좋아서",
+   "우리 여행을 미룰 수 있을까요?",
+   "다음 주로"
+  ],
+  "ov": {
+   "0": {
+    "0": "내가 오늘 몸이 안 좋아요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "not feeling well",
+    "not feel well",
+    "몸이 안 좋다",
+    0,
+    [
+     "not feeling good",
+     "feeling sick",
+     "feeling unwell"
+    ]
+   ],
+   [
+    "postpone our trip",
+    "postpone",
+    "미루다, 연기하다",
+    0,
+    [
+     "put off our trip",
+     "push back our trip",
+     "push our trip back",
+     "move our trip",
+     "reschedule our trip"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 582,
+  "ko": "당신도 알다시피, 나는 당신이 개최한 전시회에 관한 기사를 쓰고 있어요.",
+  "en": [
+   "As you know,",
+   "I'm writing an article",
+   "about the exhibition",
+   "that you held."
+  ],
+  "kc": [
+   "당신도 알다시피",
+   "나는 기사를 쓰고 있어요",
+   "전시회에 관한",
+   "당신이 개최한"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As you know",
+    "as you know",
+    "알다시피, 아시다시피",
+    0,
+    []
+   ],
+   [
+    "writing an article about",
+    "write an article about ~",
+    "~에 관한 기사를 쓰다",
+    0,
+    [
+     "writing an article on"
+    ]
+   ],
+   [
+    "that you held",
+    "hold",
+    "(행사를) 열다, 개최하다. 과거형은 held",
+    0,
+    [
+     "you held",
+     "which you held",
+     "that you hosted",
+     "you hosted"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 673,
+  "ko": "나는 전시회에서 기사에 넣기 위해 사진을 몇 장 찍었어요.",
+  "en": [
+   "I took some pictures",
+   "to put in an article",
+   "at the exhibition."
+  ],
+  "kc": [
+   "나는 사진을 몇 장 찍었어요",
+   "기사에 넣기 위해서",
+   "전시회에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "took some pictures",
+    "take a picture",
+    "사진을 찍다",
+    0,
+    [
+     "took some photos",
+     "took a few pictures",
+     "took a few photos",
+     "took several pictures"
+    ]
+   ],
+   [
+    "to put in",
+    "to + 동사원형 / put A in B",
+    "~하기 위해 / A를 B에 넣다",
+    0,
+    [
+     "to include in",
+     "to use in"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 750,
+  "ko": "오늘은 매우 춥고 바람도 많이 불어요. 밖에서 너무 오래 걸으면 감기에 걸릴 수도 있어요.",
+  "en": [
+   "It's very cold and windy today.",
+   "We might catch a cold",
+   "if we walk outside",
+   "for too long."
+  ],
+  "kc": [
+   "오늘은 매우 춥고 바람도 많이 불어요",
+   "감기에 걸릴 수도 있어요",
+   "밖에서 걸으면",
+   "너무 오래"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "might catch a cold",
+    "might ~ / catch a cold",
+    "~할 수도 있다 / 감기에 걸리다",
+    0,
+    [
+     "may catch a cold",
+     "could catch a cold",
+     "might get a cold",
+     "may get a cold"
+    ]
+   ],
+   [
+    "for too long",
+    "for too long",
+    "너무 오래",
+    0,
+    [
+     "too long"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 860,
+  "ko": "다음 주에 예정된 면접 볼 준비되셨나요?",
+  "en": [
+   "Are you ready",
+   "for the interview",
+   "scheduled for next week?"
+  ],
+  "kc": [
+   "준비되셨나요?",
+   "면접 볼",
+   "다음 주에 예정된"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "ready for",
+    "be ready for ~",
+    "~할 준비가 되다",
+    0,
+    [
+     "prepared for"
+    ]
+   ],
+   [
+    "scheduled for",
+    "scheduled for ~",
+    "(날짜·시각)로 예정된",
+    0,
+    [
+     "that is scheduled for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 924,
+  "ko": "확실하지 않아요. 이번이 첫 취업 면접이라서 꽤 긴장돼요.",
+  "en": [
+   "I'm not sure.",
+   "This is my first job interview,",
+   "so I'm quite nervous."
+  ],
+  "kc": [
+   "확실하지 않아요.",
+   "이번이 첫 취업 면접이라서",
+   "꽤 긴장돼요."
+  ],
+  "ov": {
+   "1": {
+    "1": "이번이 첫 취업 면접이에요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "job interview",
+    "job interview",
+    "취업 면접",
+    0,
+    []
+   ],
+   [
+    "quite nervous",
+    "quite + 형용사 / nervous",
+    "꽤 ~한 / 긴장한",
+    0,
+    [
+     "pretty nervous",
+     "rather nervous"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1004,
+  "ko": "면접 질문에 대답하는 연습을 미리 해보셨나요?",
+  "en": [
+   "Have you practiced",
+   "answering any interview questions",
+   "in advance?"
+  ],
+  "kc": [
+   "연습을 해보셨나요?",
+   "면접 질문에 대답하는 것을",
+   "미리"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "practiced answering",
+    "practice -ing",
+    "~하는 연습을 하다. practice 뒤에는 to가 아니라 -ing",
+    0,
+    []
+   ],
+   [
+    "in advance",
+    "in advance",
+    "미리",
+    0,
+    [
+     "beforehand",
+     "ahead of time"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1077,
+  "ko": "나는 회사에서 면접을 보는 동안 긴장했지만 결국 취직하게 됐어요.",
+  "en": [
+   "I was nervous",
+   "during the interview",
+   "at the company,",
+   "but I ended up getting the job."
+  ],
+  "kc": [
+   "나는 긴장했지만",
+   "면접을 보는 동안",
+   "회사에서",
+   "결국 취직하게 됐어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 긴장했어요"
+   },
+   "1": {
+    "0": "나는 긴장했어요"
+   },
+   "2": {
+    "0": "나는 긴장했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "during the interview",
+    "during + 명사",
+    "~ 동안. 뒤에 문장이 오면 during이 아니라 while을 쓴다",
+    0,
+    [
+     "in the interview",
+     "during my interview"
+    ]
+   ],
+   [
+    "ended up getting the job",
+    "end up -ing / get the job",
+    "결국 ~하게 되다 / 취직하다, 일자리를 얻다",
+    0,
+    [
+     "got the job in the end",
+     "eventually got the job",
+     "finally got the job",
+     "ended up getting hired"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1167,
+  "ko": "지원자는 면접에 신분증을 가져와야 합니다.",
+  "en": [
+   "Applicants must bring",
+   "their identification cards",
+   "to the interview."
+  ],
+  "kc": [
+   "지원자는 가져와야 합니다",
+   "신분증을",
+   "면접에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "must bring",
+    "must ~",
+    "(반드시) ~해야 하다. 규정이나 안내에 자주 쓴다",
+    0,
+    [
+     "have to bring",
+     "need to bring",
+     "are required to bring"
+    ]
+   ],
+   [
+    "identification cards",
+    "identification card",
+    "신분증. 줄여서 ID 또는 ID card라고 한다",
+    0,
+    [
+     "ID cards",
+     "IDs",
+     "ID",
+     "identification"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1240,
+  "ko": "이 회사에 처음 오셨나요? 나는 여기서 전에 당신을 본 적이 없어요.",
+  "en": [
+   "Are you new to this company?",
+   "I've never seen you",
+   "here before."
+  ],
+  "kc": [
+   "이 회사에 처음 오셨나요?",
+   "나는 당신을 본 적이 없어요.",
+   "여기서 전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "new to",
+    "be new to ~",
+    "~에 처음이다, ~에 온 지 얼마 안 되다",
+    0,
+    [
+     "new at"
+    ]
+   ],
+   [
+    "I've never seen",
+    "have never p.p.",
+    "~한 적이 한 번도 없다",
+    0,
+    [
+     "I haven't seen"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1316,
+  "ko": "나는 이 일을 찾기 전에 그곳에서 3년 동안 일해왔어요.",
+  "en": [
+   "I had been working there",
+   "for three years",
+   "before I found this job."
+  ],
+  "kc": [
+   "나는 그곳에서 일해왔어요",
+   "3년 동안",
+   "이 일을 찾기 전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "had been working",
+    "had been -ing",
+    "(과거의 어느 때까지) 계속 ~해 왔다. 이 일을 찾은 때보다 앞서 이어진 일이라 had를 쓴다",
+    0,
+    [
+     "had worked",
+     "worked"
+    ]
+   ],
+   [
+    "before I found",
+    "before + 주어 + 동사",
+    "~하기 전에",
+    0,
+    [
+     "before finding"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1390,
+  "ko": "그 회사는 수백 명의 직원을 해고할 것이라고 발표했습니다.",
+  "en": [
+   "The company announced",
+   "that they will lay off",
+   "hundreds of employees."
+  ],
+  "kc": [
+   "그 회사는 발표했습니다",
+   "해고할 것이라고",
+   "수백 명의 직원을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "lay off",
+    "lay off",
+    "(회사 사정으로) 해고하다, 정리해고하다",
+    0,
+    [
+     "dismiss",
+     "fire"
+    ]
+   ],
+   [
+    "hundreds of",
+    "hundreds of ~",
+    "수백 ~의. 정확한 수가 아닐 때 hundred에 s를 붙인다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1464,
+  "ko": "이것은 적은 비용으로 당신의 사업을 운영할 수 있는 좋은 기회입니다.",
+  "en": [
+   "This is a great chance",
+   "to run your own business",
+   "at a low cost."
+  ],
+  "kc": [
+   "이것은 좋은 기회입니다",
+   "당신의 사업을 운영할 수 있는",
+   "적은 비용으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "great chance",
+    "a great chance to ~",
+    "~할 좋은 기회",
+    0,
+    [
+     "great opportunity",
+     "good chance",
+     "good opportunity"
+    ]
+   ],
+   [
+    "run your own business",
+    "run a business",
+    "사업을 운영하다",
+    0,
+    [
+     "operate your own business",
+     "manage your own business",
+     "run your business"
+    ]
+   ],
+   [
+    "at a low cost",
+    "at a low cost",
+    "적은 비용으로",
+    0,
+    [
+     "at low cost"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1542,
+  "ko": "회계사를 고용하면, 비용이 많이 들지만 시간을 절약할 수 있어요.",
+  "en": [
+   "If we hire an accountant,",
+   "it costs a lot of money,",
+   "but we can save time."
+  ],
+  "kc": [
+   "회계사를 고용하면",
+   "돈은 많이 들지만",
+   "시간을 절약할 수 있어요."
+  ],
+  "ov": {
+   "1": {
+    "1": "비용이 많이 들어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "hire an accountant",
+    "hire / accountant",
+    "고용하다 / 회계사",
+    0,
+    [
+     "employ an accountant"
+    ]
+   ],
+   [
+    "costs a lot of money",
+    "cost + 금액",
+    "(비용이) ~ 들다. 앞으로 한 번 있을 일이면 it will cost ~라고 한다",
+    0,
+    [
+     "costs a lot",
+     "will cost a lot of money",
+     "will cost a lot",
+     "is expensive"
+    ]
+   ],
+   [
+    "save time",
+    "save time",
+    "시간을 절약하다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1623,
+  "ko": "지금 이 회사에 투자하는 것이 좋은 생각인지 궁금해요.",
+  "en": [
+   "I'm wondering",
+   "whether it's a good idea",
+   "to invest in this company",
+   "right now."
+  ],
+  "kc": [
+   "궁금해요",
+   "좋은 생각인지",
+   "이 회사에 투자하는 것이",
+   "지금"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm wondering whether",
+    "I'm wondering whether ~",
+    "~인지 궁금하다. whether 대신 if도 쓴다",
+    0,
+    [
+     "I'm wondering if",
+     "I wonder whether",
+     "I wonder if"
+    ]
+   ],
+   [
+    "invest in",
+    "invest in ~",
+    "~에 투자하다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1710,
+  "ko": "이 가방은 내가 작년에 산 것보다 두 배 더 비싸요.",
+  "en": [
+   "This bag is twice as expensive",
+   "as the one I bought",
+   "last year."
+  ],
+  "kc": [
+   "이 가방은 두 배 더 비싸요",
+   "내가 산 것보다",
+   "작년에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "twice as expensive as",
+    "twice as ~ as …",
+    "…보다 두 배 ~한",
+    0,
+    [
+     "two times as expensive as",
+     "two times more expensive than",
+     "twice the price of"
+    ]
+   ],
+   [
+    "the one I bought",
+    "the one (that) + 주어 + 동사",
+    "~가 …한 것. one은 앞에 나온 bag을 대신한다",
+    0,
+    [
+     "the one that I bought",
+     "the one which I bought",
+     "the bag I bought"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1788,
+  "ko": "우리는 날씨가 좋지 않아서 오랫동안 계획했던 소풍을 갈 수 없었어요.",
+  "en": [
+   "We couldn't go on a picnic",
+   "we had planned",
+   "for a long time",
+   "due to the bad weather."
+  ],
+  "kc": [
+   "우리는 소풍을 가지 못했어요",
+   "우리가 계획했던",
+   "오랫동안",
+   "날씨가 좋지 않아서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "go on a picnic",
+    "go on a picnic",
+    "소풍을 가다",
+    0,
+    [
+     "go for a picnic",
+     "go on the picnic",
+     "have the picnic"
+    ]
+   ],
+   [
+    "had planned",
+    "had p.p.",
+    "(그보다 앞서) ~했었다. 소풍을 못 간 때보다 먼저 계획한 일이라 had를 쓴다",
+    0,
+    [
+     "had been planning"
+    ]
+   ],
+   [
+    "due to",
+    "due to + 명사",
+    "~ 때문에",
+    0,
+    [
+     "because of"
+    ]
+   ]
+  ],
+  "note": "오래 계획해 온 정해진 소풍이므로 a가 아니라 the를 씁니다. We couldn't go on the picnic we had planned for a long time …이 맞습니다.",
+  "alt": [
+   "We couldn't go on the picnic we had planned for a long time due to the bad weather."
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1884,
+  "ko": "마침내 산 정상에 도달하는 데 거의 여섯 시간이 걸렸어요.",
+  "en": [
+   "It took nearly six hours",
+   "to finally reach",
+   "the top of the mountain."
+  ],
+  "kc": [
+   "거의 여섯 시간이 걸렸어요",
+   "마침내 도달하는 데",
+   "산 정상에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It took nearly six hours",
+    "It takes + 시간 + to ~",
+    "~하는 데 시간이 … 걸리다. nearly는 '거의'",
+    0,
+    [
+     "It took almost six hours",
+     "It took us nearly six hours",
+     "It took us almost six hours"
+    ]
+   ],
+   [
+    "reach the top",
+    "reach + 장소",
+    "~에 도달하다. 동사 reach 뒤에는 to를 쓰지 않는다",
+    0,
+    [
+     "get to the top",
+     "arrive at the top",
+     "reach the summit"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 1962,
+  "ko": "우리의 최선의 노력에도 불구하고, 아무도 그 산에서 구조될 수 없었어요.",
+  "en": [
+   "Despite our best efforts,",
+   "no one could be rescued",
+   "from the mountain."
+  ],
+  "kc": [
+   "우리의 최선의 노력에도 불구하고",
+   "아무도 구조될 수 없었어요",
+   "그 산에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Despite our best efforts",
+    "despite one's best efforts",
+    "최선을 다했는데도. despite 뒤에는 명사가 온다",
+    0,
+    [
+     "In spite of our best efforts"
+    ]
+   ],
+   [
+    "no one could be rescued",
+    "could be p.p. / rescue",
+    "~될 수 있었다 / 구조하다. 주어가 no one이라 '아무도 구조될 수 없었다'",
+    0,
+    [
+     "nobody could be rescued",
+     "no one could be saved"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2044,
+  "ko": "의료 센터는 소방서에서 걸어서 갈 수 있는 거리에 위치해 있습니다.",
+  "en": [
+   "The medical center is located",
+   "within walking distance",
+   "of the fire station."
+  ],
+  "kc": [
+   "의료 센터는 위치해 있습니다",
+   "걸어서 갈 수 있는 거리에",
+   "소방서에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is located",
+    "be located",
+    "위치해 있다",
+    0,
+    [
+     "is situated",
+     "is"
+    ]
+   ],
+   [
+    "within walking distance of",
+    "within walking distance of ~",
+    "~에서 걸어서 갈 수 있는 거리에",
+    0,
+    [
+     "within walking distance from"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2126,
+  "ko": "길을 걷다가, 고등학교 때 옛 친구를 만났어요.",
+  "en": [
+   "While walking down the street,",
+   "I ran into an old friend",
+   "from high school."
+  ],
+  "kc": [
+   "길을 걷다가",
+   "나는 옛 친구를 만났어요",
+   "고등학교 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "While walking down",
+    "while -ing",
+    "~하다가, ~하는 동안",
+    0,
+    [
+     "While I was walking down",
+     "While walking along",
+     "As I was walking down",
+     "Walking down"
+    ]
+   ],
+   [
+    "ran into",
+    "run into ~",
+    "~와 우연히 마주치다",
+    0,
+    [
+     "bumped into",
+     "came across",
+     "met"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2204,
+  "ko": "다음 달에 전시회가 어디에서 열리는지 아세요?",
+  "en": [
+   "Do you know",
+   "where the exhibition will be held",
+   "next month?"
+  ],
+  "kc": [
+   "아세요?",
+   "전시회가 어디에서 열리는지",
+   "다음 달에"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "Do you know where",
+    "Do you know where + 주어 + 동사?",
+    "어디에서 ~하는지 아세요? where 뒤가 '주어 + 동사' 순서가 된다",
+    0,
+    []
+   ],
+   [
+    "will be held",
+    "be held",
+    "(행사가) 열리다, 개최되다",
+    0,
+    [
+     "will take place",
+     "is going to be held",
+     "is being held"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2270,
+  "ko": "그 소식을 들은 후, 그들은 즉시 가족에게 전화를 걸었어요.",
+  "en": [
+   "After hearing the news,",
+   "they immediately called",
+   "their family."
+  ],
+  "kc": [
+   "그 소식을 들은 후",
+   "그들은 즉시 전화를 걸었어요",
+   "가족에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "After hearing",
+    "after -ing",
+    "~한 후에",
+    0,
+    [
+     "After they heard"
+    ]
+   ],
+   [
+    "immediately called",
+    "immediately / call + 사람",
+    "즉시 / ~에게 전화하다. 이때 call 뒤에는 to를 쓰지 않는다",
+    0,
+    [
+     "immediately phoned"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2342,
+  "ko": "그는 피트니스에 관심을 가지게 되어 규칙적으로 헬스장에 다니기 시작했어요.",
+  "en": [
+   "He became interested in fitness",
+   "and started going to the gym",
+   "regularly."
+  ],
+  "kc": [
+   "그는 피트니스에 관심을 가지게 되어",
+   "헬스장에 다니기 시작했어요",
+   "규칙적으로"
+  ],
+  "ov": {
+   "0": {
+    "0": "그는 피트니스에 관심을 가지게 되었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "became interested in",
+    "become interested in ~",
+    "~에 관심을 가지게 되다",
+    0,
+    [
+     "got interested in",
+     "developed an interest in"
+    ]
+   ],
+   [
+    "started going to",
+    "start -ing",
+    "~하기 시작하다. go to the gym은 '헬스장에 다니다'",
+    0,
+    [
+     "started to go to",
+     "began going to",
+     "began to go to"
+    ]
+   ]
+  ]
+ }
+]

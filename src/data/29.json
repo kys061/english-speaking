@@ -1,0 +1,761 @@
+[
+ {
+  "no": 1,
+  "t": 66,
+  "ko": "길 건너편에 좋은 식당이 있다고 들었는데, 같이 갈래요?",
+  "en": [
+   "I heard",
+   "that there is a good restaurant",
+   "across the street,",
+   "so would you like to go with me?"
+  ],
+  "kc": [
+   "나는 들었어요",
+   "좋은 식당이 있다고",
+   "길 건너편에",
+   "같이 갈래요?"
+  ],
+  "ov": {
+   "3": {
+    "0": "나는 들었는데"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "across the street",
+    "across the street",
+    "길 건너편에",
+    0,
+    [
+     "across the road"
+    ]
+   ],
+   [
+    "would you like to",
+    "Would you like to ~?",
+    "~할래요? Do you want to ~?보다 공손하게 권하는 말",
+    0,
+    [
+     "do you want to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 158,
+  "ko": "어제 틀어 준 노래가 머릿속에서 떠나지 않아요. 계속 흥얼거리게 돼요.",
+  "en": [
+   "The song",
+   "that you played yesterday",
+   "is stuck in my head.",
+   "I keep humming it."
+  ],
+  "kc": [
+   "노래가",
+   "당신이 어제 틀어 준",
+   "머릿속에서 떠나지 않아요",
+   "계속 흥얼거리게 돼요"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is stuck in my head",
+    "be stuck in one's head",
+    "머릿속에서 떠나지 않다",
+    1,
+    [
+     "keeps playing in my head",
+     "won't get out of my head"
+    ]
+   ],
+   [
+    "keep humming",
+    "keep -ing",
+    "계속 ~하다. keep 뒤에는 to가 아니라 -ing",
+    0,
+    [
+     "can't stop humming"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 249,
+  "ko": "코트를 살 계획은 없었지만, 이건 그냥 지나치기엔 너무 좋아요.",
+  "en": [
+   "I wasn't planning",
+   "to buy a coat,",
+   "but this one is too nice",
+   "to pass up."
+  ],
+  "kc": [
+   "계획은 없었어요",
+   "코트를 살",
+   "하지만 이 코트는 너무 좋아요",
+   "그냥 지나치기에는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "planning to buy",
+    "be planning to ~",
+    "~할 계획이다",
+    0,
+    [
+     "planning on buying",
+     "going to buy"
+    ]
+   ],
+   [
+    "too nice to pass up",
+    "too ~ to … / pass up",
+    "너무 ~해서 …할 수 없다 / (기회 등을) 놓치다, 그냥 지나치다",
+    1,
+    [
+     "too good to pass up"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 342,
+  "ko": "쇼핑몰은 크리스마스 전에 선물을 찾는 사람들로 가득해요.",
+  "en": [
+   "The shopping mall is filled with people",
+   "looking for gifts",
+   "before Christmas."
+  ],
+  "kc": [
+   "쇼핑몰은 사람들로 가득해요",
+   "선물을 찾는",
+   "크리스마스 전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is filled with",
+    "be filled with",
+    "~로 가득 차 있다",
+    1,
+    [
+     "is full of",
+     "is packed with",
+     "is crowded with"
+    ]
+   ],
+   [
+    "looking for",
+    "look for",
+    "~을 찾다. people looking for gifts는 '선물을 찾는 사람들'",
+    1,
+    [
+     "searching for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 424,
+  "ko": "나이가 들면서, 혼자 시간을 보내는 것이 더 편해졌어요.",
+  "en": [
+   "As I got older,",
+   "I became more comfortable",
+   "spending time",
+   "by myself."
+  ],
+  "kc": [
+   "나이가 들면서",
+   "더 편안해졌어요",
+   "시간을 보내는 것이",
+   "혼자서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "comfortable spending",
+    "comfortable -ing",
+    "~하는 것이 편한. 뒤에 -ing가 온다",
+    0,
+    []
+   ],
+   [
+    "by myself",
+    "by oneself",
+    "혼자서",
+    1,
+    [
+     "on my own",
+     "alone"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 514,
+  "ko": "요리와 청소 같은 집안일은 많은 시간을 차지해요.",
+  "en": [
+   "Household chores,",
+   "such as cooking and cleaning,",
+   "take up a lot of time."
+  ],
+  "kc": [
+   "집안일은",
+   "요리와 청소 같은",
+   "많은 시간을 차지해요"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "such as",
+    "such as",
+    "~와 같은, 예를 들면",
+    1,
+    [
+     "like"
+    ]
+   ],
+   [
+    "take up",
+    "take up",
+    "(시간이나 공간을) 차지하다. 주어가 chores(복수)라서 takes가 아니다",
+    1,
+    [
+     "take"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 592,
+  "ko": "그는 저보다 두 배 많은 돈을 벌지만, 훨씬 적게 써요.",
+  "en": [
+   "He earns",
+   "twice as much money",
+   "as I do,",
+   "but he spends much less."
+  ],
+  "kc": [
+   "그는 벌어요",
+   "두 배나 많은 돈을",
+   "저보다",
+   "하지만 훨씬 적게 써요"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "twice as much money as",
+    "배수 + as ~ as …",
+    "…보다 몇 배 더 ~한. as I do의 do는 earn을 대신한다",
+    1,
+    [
+     "twice as much as"
+    ]
+   ],
+   [
+    "much less",
+    "much + 비교급",
+    "비교급 앞의 much는 '훨씬'. much less는 '훨씬 적게'",
+    0,
+    [
+     "far less",
+     "way less",
+     "a lot less"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 679,
+  "ko": "매일 30분씩 운동하는 것이 아무것도 하지 않는 것보다 나아요.",
+  "en": [
+   "Exercising for 30 minutes every day",
+   "is better",
+   "than doing nothing at all."
+  ],
+  "kc": [
+   "매일 30분씩 운동하는 것이",
+   "더 나아요",
+   "아무것도 하지 않는 것보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "every day",
+    "every day",
+    "매일. everyday로 붙여 쓰면 '일상적인'이라는 다른 말",
+    0,
+    [
+     "a day",
+     "each day"
+    ]
+   ],
+   [
+    "better than doing",
+    "better than -ing",
+    "~하는 것보다 나은. 주어 Exercising과 짝을 맞춰 doing",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 766,
+  "ko": "건강에 관해서는, 사람들은 사실을 확인하지 않고 유행을 따르는 경향이 있어요.",
+  "en": [
+   "When it comes to health,",
+   "people tend to follow trends",
+   "without checking the facts."
+  ],
+  "kc": [
+   "건강에 관해서는",
+   "사람들은 유행을 따르는 경향이 있어요",
+   "사실을 확인하지 않고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When it comes to",
+    "when it comes to ~",
+    "~에 관해서는",
+    1,
+    []
+   ],
+   [
+    "tend to",
+    "tend to ~",
+    "~하는 경향이 있다",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 851,
+  "ko": "정기 검진은 건강 문제를 초기 단계에 발견하는 데 도움이 될 수 있어요.",
+  "en": [
+   "Regular check-ups can help",
+   "you detect health problems",
+   "at an early stage."
+  ],
+  "kc": [
+   "정기 검진은 도움이 될 수 있어요",
+   "당신이 건강 문제를 발견하도록",
+   "초기 단계에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "help you detect",
+    "help + 사람 + 동사원형",
+    "…가 ~하도록 돕다",
+    0,
+    [
+     "help to detect",
+     "help you to detect",
+     "help you find",
+     "help us detect",
+     "help detect"
+    ]
+   ],
+   [
+    "at an early stage",
+    "at an early stage",
+    "초기 단계에",
+    0,
+    [
+     "in the early stages"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 939,
+  "ko": "담당 의사는 몸에 아무런 이상이 없어도 정기 검진을 받으라고 권했어요.",
+  "en": [
+   "My doctor advised me",
+   "to get regular check-ups",
+   "even if I feel perfectly fine."
+  ],
+  "kc": [
+   "담당 의사는 저에게 권했어요",
+   "정기 검진을 받으라고",
+   "몸에 아무런 이상이 없어도"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "advised me to get",
+    "advise + 사람 + to ~",
+    "…에게 ~하라고 권하다",
+    0,
+    [
+     "advised me to have",
+     "recommended that I get"
+    ]
+   ],
+   [
+    "even if",
+    "even if ~",
+    "비록 ~하더라도. 실제로 그런 상황을 말할 때는 even though(~인데도)",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 1025,
+  "ko": "의사는 환자의 상태에 따라 치료 계획을 조정할 수 있어요.",
+  "en": [
+   "The doctor may adjust",
+   "the treatment plan",
+   "depending on the patient's condition."
+  ],
+  "kc": [
+   "의사는 조정할 수 있어요",
+   "치료 계획을",
+   "환자의 상태에 따라"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "may adjust",
+    "may + 동사원형",
+    "~할 수도 있다. adjust는 '조정하다'",
+    0,
+    [
+     "can adjust",
+     "might adjust"
+    ]
+   ],
+   [
+    "depending on",
+    "depending on ~",
+    "~에 따라",
+    1,
+    [
+     "based on",
+     "according to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1106,
+  "ko": "이 일에 정말 지원하고 싶지만, 내가 충분히 자격이 있는지 잘 모르겠어요.",
+  "en": [
+   "I really want to apply for this job,",
+   "but I'm not sure",
+   "if I'm qualified enough."
+  ],
+  "kc": [
+   "나는 이 일에 정말 지원하고 싶지만",
+   "잘 모르겠어요",
+   "내가 충분히 자격이 있는지"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 이 일에 정말 지원하고 싶어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "apply for",
+    "apply for ~",
+    "~에 지원하다, 신청하다",
+    1,
+    []
+   ],
+   [
+    "not sure if",
+    "I'm not sure if ~",
+    "~인지 잘 모르겠다. 여기서 if는 '~인지'이고 whether로 바꿔도 된다",
+    0,
+    [
+     "not sure whether"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1195,
+  "ko": "남편이 새 직장을 구했기 때문에, 우리는 다음 주에 토론토로 이사해야 해요.",
+  "en": [
+   "Since my husband got a new job,",
+   "we have to move to Toronto",
+   "next week."
+  ],
+  "kc": [
+   "남편이 새 직장을 구했기 때문에",
+   "우리는 토론토로 이사해야 해요",
+   "다음 주에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Since",
+    "since ~",
+    "~하기 때문에. 듣는 사람도 알 만한 이유를 말할 때 자주 쓴다",
+    0,
+    [
+     "Because",
+     "As"
+    ]
+   ],
+   [
+    "have to move to",
+    "have to ~ / move to ~",
+    "~해야 한다 / ~로 이사하다",
+    0,
+    [
+     "need to move to",
+     "must move to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1283,
+  "ko": "직장에서 더 멀리 떨어진 곳으로 이사한 후 첫 출근길은 어땠어요?",
+  "en": [
+   "How was your first commute to work",
+   "after moving",
+   "farther away from the office?"
+  ],
+  "kc": [
+   "첫 출근길은 어땠어요?",
+   "이사한 후에",
+   "직장에서 더 멀리 떨어진 곳으로"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "commute to work",
+    "commute to work",
+    "출근길, 출퇴근하다. 명사와 동사로 모두 쓴다",
+    0,
+    []
+   ],
+   [
+    "farther away from",
+    "farther away from ~",
+    "~에서 더 멀리 떨어진",
+    1,
+    [
+     "farther from"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1366,
+  "ko": "새로 이사한 아파트에서 회사로 출퇴근하는 데 꽤 오래 걸려요.",
+  "en": [
+   "It takes quite a long time",
+   "to commute to work",
+   "from my new apartment."
+  ],
+  "kc": [
+   "시간이 꽤 오래 걸려요",
+   "회사로 출퇴근하는 데",
+   "새로 이사한 아파트에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "takes quite a long time to",
+    "It takes + 시간 + to ~",
+    "~하는 데 시간이 걸리다. quite a long time은 '꽤 오랜 시간'",
+    0,
+    [
+     "takes a pretty long time to",
+     "takes quite some time to",
+     "takes quite a while to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1446,
+  "ko": "운전하는 대신, 나는 시간을 절약하기 위해 지하철을 타기로 했어요.",
+  "en": [
+   "Instead of driving,",
+   "I decided to take the subway",
+   "to save time."
+  ],
+  "kc": [
+   "운전하는 대신",
+   "나는 지하철을 타기로 했어요",
+   "시간을 절약하기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Instead of driving",
+    "instead of ~",
+    "~대신에. 뒤에 동사가 오면 -ing",
+    1,
+    [
+     "Rather than driving"
+    ]
+   ],
+   [
+    "decided to take",
+    "decide to ~",
+    "~하기로 하다",
+    0,
+    [
+     "decided to ride",
+     "decided to use"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1526,
+  "ko": "변호사는 기본 인권을 침해하는 정책에 반대하는 목소리를 냈습니다.",
+  "en": [
+   "The lawyer spoke out",
+   "against the policy",
+   "that violated basic human rights."
+  ],
+  "kc": [
+   "그 변호사는 목소리를 냈습니다",
+   "정책에 반대하는",
+   "기본 인권을 침해하는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "spoke out against",
+    "speak out against ~",
+    "~에 반대하여 목소리를 내다. against는 '~에 반대하여'",
+    1,
+    [
+     "spoke up against"
+    ]
+   ],
+   [
+    "violated",
+    "violate",
+    "침해하다, 위반하다. 앞의 spoke에 맞춰 과거형 violated",
+    0,
+    [
+     "violates"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1612,
+  "ko": "주민들은 동네에서 범죄율이 높아지는 것을 걱정하기 시작했어요.",
+  "en": [
+   "Residents are starting to worry",
+   "about the rising crime rates",
+   "in their neighborhood."
+  ],
+  "kc": [
+   "주민들은 걱정하기 시작했어요",
+   "증가하는 범죄율에 대해",
+   "동네에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "starting to worry about",
+    "start to ~ / worry about ~",
+    "~하기 시작하다 / ~을 걱정하다. are starting이라 '걱정하기 시작하고 있다'는 느낌",
+    0,
+    [
+     "beginning to worry about"
+    ]
+   ],
+   [
+    "rising crime rates",
+    "rising + 명사",
+    "증가하는 ~",
+    0,
+    [
+     "rising crime rate",
+     "increasing crime rates",
+     "growing crime rates"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1698,
+  "ko": "우리 모두 각자의 역할을 다하면, 이 지역사회를 더 살기 좋은 곳으로 만들 수 있어요.",
+  "en": [
+   "If we all do our part,",
+   "we can make this community",
+   "a better place to live."
+  ],
+  "kc": [
+   "우리 모두 각자의 역할을 다하면",
+   "이 지역사회를 만들 수 있어요",
+   "더 살기 좋은 곳으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "do our part",
+    "do one's part",
+    "자신의 역할을 다하다",
+    1,
+    [
+     "play our part",
+     "play our roles"
+    ]
+   ],
+   [
+    "a better place to live",
+    "make A B",
+    "A를 B로 만들다. A는 this community, B는 a better place to live",
+    0,
+    [
+     "a nicer place to live",
+     "a better place to live in"
+    ]
+   ]
+  ]
+ }
+]

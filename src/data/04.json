@@ -1,0 +1,1314 @@
+[
+ {
+  "no": 1,
+  "t": 21,
+  "ko": "영어 실력을 향상시키기 위해서는, 할 수 있을 때마다 영어로 말하세요.",
+  "en": [
+   "To improve your English skills,",
+   "speak English",
+   "whenever you can."
+  ],
+  "kc": [
+   "영어 실력을 향상시키기 위해서는",
+   "영어로 말을 하세요",
+   "할 수 있을 때마다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To improve",
+    "to + 동사원형 (목적)",
+    "~하기 위해서. 문장 맨 앞에 두면 목적을 먼저 밝히는 말이 된다",
+    0,
+    [
+     "In order to improve",
+     "To enhance",
+     "To boost"
+    ]
+   ],
+   [
+    "whenever you can",
+    "whenever you can",
+    "할 수 있을 때마다, 틈나는 대로",
+    0,
+    [
+     "whenever possible",
+     "every time you can",
+     "whenever you're able to",
+     "whenever you get the chance"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 100,
+  "ko": "누군가 문 닫는 것을 잊어서 강아지가 뒷마당에서 도망쳤어요.",
+  "en": [
+   "The dog ran away",
+   "from the backyard",
+   "because someone forgot",
+   "to close the gate."
+  ],
+  "kc": [
+   "강아지가 도망쳤어요",
+   "뒷마당에서",
+   "누군가 잊어버려서",
+   "문 닫는 것을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "ran away from",
+    "run away (from ~)",
+    "(~에서) 도망치다, 달아나다",
+    0,
+    [
+     "escaped from",
+     "got out of"
+    ]
+   ],
+   [
+    "forgot to close",
+    "forget to + 동사원형",
+    "(해야 할 일을) 하는 것을 잊다. forget -ing는 '이미 한 일을 잊다'라는 뜻이라 다르다",
+    0,
+    [
+     "forgot to shut"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 192,
+  "ko": "한 시간 전부터 머리가 아프기 시작했고, 점점 더 나빠지고 있어요.",
+  "en": [
+   "My head started hurting",
+   "one hour ago,",
+   "and it is getting worse."
+  ],
+  "kc": [
+   "머리가 아프기 시작했어요",
+   "한 시간 전부터",
+   "그리고 점점 더 나빠지고 있어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "started hurting",
+    "start + -ing",
+    "~하기 시작하다. start to hurt로 바꿔도 뜻이 같다",
+    0,
+    [
+     "started to hurt",
+     "began hurting",
+     "began to hurt",
+     "started aching"
+    ]
+   ],
+   [
+    "is getting worse",
+    "get worse",
+    "점점 나빠지다. 'get + 비교급'은 '점점 더 ~해지다'",
+    0,
+    [
+     "is getting worse and worse",
+     "keeps getting worse",
+     "is becoming worse",
+     "has been getting worse"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 270,
+  "ko": "열은 독감에 걸렸다는 초기 신호이므로 주의가 필요합니다.",
+  "en": [
+   "The fever is an early sign",
+   "that you have the flu,",
+   "so you need to be careful."
+  ],
+  "kc": [
+   "열은 초기 신호이므로",
+   "독감에 걸렸다는",
+   "주의가 필요합니다."
+  ],
+  "ov": {
+   "0": {
+    "0": "열은 초기 신호입니다."
+   },
+   "1": {
+    "0": "열은 초기 신호입니다"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "an early sign",
+    "an early sign that ~",
+    "~라는 초기 신호, 초기 징후. that 뒤에 문장을 쓴다",
+    0,
+    [
+     "an early indication",
+     "an early signal"
+    ]
+   ],
+   [
+    "have the flu",
+    "have the flu",
+    "독감에 걸리다. flu 앞에는 보통 the를 붙인다",
+    0,
+    [
+     "have caught the flu",
+     "caught the flu",
+     "have come down with the flu",
+     "have got the flu"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 350,
+  "ko": "30분 전에 약을 먹었지만, 효과가 없어요.",
+  "en": [
+   "I took medicine",
+   "30 minutes ago,",
+   "but it's not working."
+  ],
+  "kc": [
+   "약을 먹었어요",
+   "30분 전에",
+   "그러나 효과가 없어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "took medicine",
+    "take medicine",
+    "약을 먹다. 약에는 eat이 아니라 take를 쓴다",
+    0,
+    [
+     "took some medicine",
+     "took the medicine",
+     "took my medicine",
+     "took medication"
+    ]
+   ],
+   [
+    "it's not working",
+    "work",
+    "(약·방법 등이) 효과가 있다, 잘 듣다. 지금 효과가 나지 않는다는 말이라 진행형을 쓴다. it doesn't work는 '원래 효과가 없다'에 가깝다",
+    0,
+    [
+     "it's not helping",
+     "it hasn't worked",
+     "it hasn't kicked in",
+     "it's having no effect"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 419,
+  "ko": "형에 비해, 그는 밖에 나가면 더 외향적이고 사교적이에요.",
+  "en": [
+   "Compared to his brother,",
+   "he is more outgoing and sociable",
+   "when he goes outside."
+  ],
+  "kc": [
+   "형에 비해",
+   "그는 더 외향적이고 사교적이에요",
+   "밖에 나가면"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Compared to",
+    "compared to ~",
+    "~에 비해, ~와 비교하면",
+    0,
+    [
+     "Compared with",
+     "In comparison to",
+     "In comparison with"
+    ]
+   ],
+   [
+    "outgoing and sociable",
+    "outgoing / sociable",
+    "외향적인 / 사교적인. 성격을 말할 때 자주 함께 쓴다",
+    0,
+    [
+     "extroverted and sociable",
+     "outgoing and social",
+     "extroverted and social"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 504,
+  "ko": "일기 예보에 따르면, 오늘 오후에 비가 올 가능성이 높다고 합니다.",
+  "en": [
+   "According to the weather forecast,",
+   "there's a high chance of rain",
+   "this afternoon."
+  ],
+  "kc": [
+   "일기 예보에 따르면",
+   "비가 올 가능성이 높다고 합니다",
+   "오늘 오후에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "According to",
+    "according to ~",
+    "~에 따르면. 정보의 출처를 밝힐 때 쓴다",
+    0,
+    []
+   ],
+   [
+    "a high chance of rain",
+    "a high chance of ~",
+    "~할 가능성이 높음. 반대는 a low chance of ~",
+    0,
+    [
+     "a good chance of rain",
+     "a strong chance of rain",
+     "a high probability of rain",
+     "a strong possibility of rain"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 587,
+  "ko": "비 때문에 공연이 취소된 것을 알려드리게 되어 유감입니다.",
+  "en": [
+   "I regret",
+   "to inform you",
+   "that the performance has been canceled",
+   "because of rain."
+  ],
+  "kc": [
+   "유감입니다",
+   "당신에게 알리게 되어",
+   "그 공연이 취소된 것을",
+   "비 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "regret to inform you",
+    "regret to inform you that ~",
+    "~을 알려 드리게 되어 유감입니다. 나쁜 소식을 전하는 격식 있는 말",
+    0,
+    [
+     "am sorry to inform you",
+     "regret to tell you",
+     "am sorry to tell you"
+    ]
+   ],
+   [
+    "has been canceled",
+    "have been + 과거분사",
+    "취소되었다(현재완료 수동태). 영국식 철자는 cancelled",
+    0,
+    [
+     "has been cancelled",
+     "has been called off",
+     "was canceled",
+     "was called off",
+     "was cancelled"
+    ]
+   ],
+   [
+    "because of rain",
+    "because of + 명사",
+    "~ 때문에. because 뒤에는 문장을, because of 뒤에는 명사를 쓴다",
+    0,
+    [
+     "due to rain",
+     "because of the rain",
+     "due to the rain",
+     "owing to rain"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 675,
+  "ko": "우리는 다가오는 행사와 관련하여 오전부터 오후까지 회의를 했어요.",
+  "en": [
+   "We had a meeting",
+   "from morning to afternoon",
+   "regarding the upcoming event."
+  ],
+  "kc": [
+   "우리는 회의를 했어요",
+   "오전부터 오후까지",
+   "다가오는 행사와 관련하여"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "had a meeting",
+    "have a meeting",
+    "회의를 하다",
+    0,
+    [
+     "held a meeting"
+    ]
+   ],
+   [
+    "regarding the upcoming event",
+    "regarding ~ / upcoming",
+    "~에 관하여(about보다 격식 있는 말) / 다가오는, 곧 있을",
+    0,
+    [
+     "about the upcoming event",
+     "concerning the upcoming event",
+     "on the upcoming event",
+     "related to the upcoming event"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 751,
+  "ko": "누군가와 대화할 때 전화를 받는 것은 무례한 행동이에요.",
+  "en": [
+   "It's rude",
+   "to take a call",
+   "when you are in a conversation",
+   "with somebody."
+  ],
+  "kc": [
+   "무례한 행동이에요",
+   "전화를 받는 것은",
+   "당신이 대화를 나눌 때",
+   "누군가와"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It's rude to",
+    "it's rude to + 동사원형",
+    "~하는 것은 무례하다",
+    0,
+    [
+     "It's impolite to",
+     "It's bad manners to"
+    ]
+   ],
+   [
+    "take a call",
+    "take a call",
+    "(걸려 온) 전화를 받다",
+    0,
+    [
+     "answer a call",
+     "answer the phone",
+     "take a phone call",
+     "answer a phone call"
+    ]
+   ],
+   [
+    "in a conversation with",
+    "be in a conversation with ~",
+    "~와 대화 중이다",
+    0,
+    [
+     "having a conversation with",
+     "in conversation with",
+     "talking with",
+     "talking to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 840,
+  "ko": "저는 사람들을 실력이 아니라 외모를 기준으로 판단하는 것을 반대합니다.",
+  "en": [
+   "I'm against",
+   "judging people",
+   "based on their appearance,",
+   "not their skills."
+  ],
+  "kc": [
+   "저는 반대합니다",
+   "사람들을 판단하는 것을",
+   "외모를 기준으로",
+   "실력이 아니라"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "against judging",
+    "be against + -ing",
+    "~하는 것에 반대하다. against는 전치사라 뒤에 동사가 오면 -ing로 쓴다",
+    0,
+    [
+     "opposed to judging"
+    ]
+   ],
+   [
+    "based on",
+    "based on ~",
+    "~을 기준으로, ~에 근거하여",
+    0,
+    [
+     "on the basis of",
+     "by"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 932,
+  "ko": "죄송하지만, 이번 주에 끝내는 것은 어려울 것 같아요.",
+  "en": [
+   "I'm sorry,",
+   "but I think it'll be hard",
+   "to finish it this week."
+  ],
+  "kc": [
+   "죄송하지만",
+   "어려울 것 같아요",
+   "이번주에 끝내는 것은"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "it'll be hard to",
+    "it'll be hard to + 동사원형",
+    "~하기 어려울 것이다. I think를 앞에 붙이면 부드럽게 거절하는 말이 된다",
+    0,
+    [
+     "it'll be difficult to",
+     "it'll be tough to",
+     "it's going to be hard to",
+     "it would be hard to"
+    ]
+   ],
+   [
+    "this week",
+    "this week",
+    "이번 주에. this 앞에는 in이나 on을 붙이지 않는다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1002,
+  "ko": "이번 주에 영어 시험 때문에 조금 바빠서, 다음 주가 더 좋을 것 같아요.",
+  "en": [
+   "I'm a little busy",
+   "with an English test",
+   "this week,",
+   "so next week will be better."
+  ],
+  "kc": [
+   "좀 바빠요",
+   "영어 시험 때문에",
+   "이번 주에",
+   "그래서 다음 주가 더 좋을 것 같아요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "a little busy with",
+    "be busy with ~",
+    "~(일)로 바쁘다. busy 뒤에 명사가 오면 with를, 동사가 오면 -ing를 쓴다",
+    0,
+    [
+     "a bit busy with",
+     "kind of busy with",
+     "slightly busy with",
+     "a little busy because of"
+    ]
+   ],
+   [
+    "next week will be better",
+    "~ will be better",
+    "~가 더 좋을 것 같다. 약속을 미루며 다른 때를 제안할 때 쓴다",
+    0,
+    [
+     "next week would be better",
+     "next week is better"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1093,
+  "ko": "경기가 끝난 후, 그들은 상대 팀과 악수를 나누었어요.",
+  "en": [
+   "After the game ended,",
+   "they shook hands",
+   "with the opposing team."
+  ],
+  "kc": [
+   "경기가 끝난 후",
+   "그들은 악수를 나누었어요",
+   "상대 팀과"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "shook hands with",
+    "shake hands with ~",
+    "~와 악수하다. 손이 둘 이상이므로 hands를 복수로 쓴다",
+    0,
+    [
+     "exchanged handshakes with"
+    ]
+   ],
+   [
+    "the opposing team",
+    "the opposing team",
+    "상대 팀",
+    0,
+    [
+     "the other team",
+     "the opponents",
+     "their opponents"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1166,
+  "ko": "내일 해야 할 일을 기억하기 위해 메모를 하고 있어요.",
+  "en": [
+   "I'm taking notes",
+   "to remember",
+   "what I have to do tomorrow."
+  ],
+  "kc": [
+   "나는 메모를 하고 있어요",
+   "기억하기 위해",
+   "내일 해야 할 일을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "taking notes",
+    "take notes",
+    "메모하다, 필기하다",
+    0,
+    [
+     "making notes",
+     "writing notes",
+     "jotting down notes"
+    ]
+   ],
+   [
+    "what I have to do",
+    "what I have to do",
+    "내가 해야 할 일. what이 이끄는 말 전체가 remember의 목적어이다",
+    0,
+    [
+     "what I need to do",
+     "what I should do",
+     "what I must do",
+     "the things I have to do"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1234,
+  "ko": "식사를 거르는 사람들은 결국 하루 종일 간식을 먹게 됩니다.",
+  "en": [
+   "People who skip meals",
+   "end up eating snacks",
+   "all day long."
+  ],
+  "kc": [
+   "식사를 거르는 사람들은",
+   "결국 간식을 먹게 됩니다",
+   "하루 종일"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "skip meals",
+    "skip a meal",
+    "식사를 거르다",
+    0,
+    [
+     "miss meals"
+    ]
+   ],
+   [
+    "end up eating",
+    "end up + -ing",
+    "결국 ~하게 되다",
+    0,
+    [
+     "wind up eating",
+     "end up having"
+    ]
+   ],
+   [
+    "all day long",
+    "all day long",
+    "하루 종일",
+    0,
+    [
+     "all day",
+     "the whole day",
+     "throughout the day"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1308,
+  "ko": "그녀는 채식주의자였지만, 최근 식단에 고기를 포함시키기 시작했어요.",
+  "en": [
+   "She was a vegetarian,",
+   "but she recently started",
+   "to include meat",
+   "in her diet."
+  ],
+  "kc": [
+   "그녀는 채식주의자였지만",
+   "최근에 시작했어요",
+   "고기를 포함하기",
+   "식단에"
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 채식주의자였어요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "started to include",
+    "start to + 동사원형",
+    "~하기 시작하다. started including으로 바꿔도 뜻이 같다",
+    0,
+    [
+     "started including",
+     "began to include",
+     "began including"
+    ]
+   ],
+   [
+    "in her diet",
+    "in one's diet",
+    "식단에. diet는 '다이어트'뿐 아니라 '평소 먹는 음식, 식단'도 뜻한다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1408,
+  "ko": "많은 노력으로, 나는 마감일 직전에 프로젝트를 완료했습니다.",
+  "en": [
+   "With much effort,",
+   "I completed the project",
+   "just before the deadline."
+  ],
+  "kc": [
+   "많은 노력으로",
+   "나는 프로젝트를 완료했습니다",
+   "마감일 직전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "With much effort",
+    "with much effort",
+    "많은 노력으로, 애써서. 대화에서는 with a lot of effort가 더 흔하다",
+    0,
+    [
+     "With a lot of effort",
+     "With great effort",
+     "After much effort",
+     "After a lot of effort"
+    ]
+   ],
+   [
+    "just before the deadline",
+    "just before the deadline",
+    "마감 직전에",
+    0,
+    [
+     "right before the deadline",
+     "shortly before the deadline"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1487,
+  "ko": "프로젝트 기간 동안, 그는 리더십과 팀워크 등 다양한 능력을 보여주었습니다.",
+  "en": [
+   "During the project,",
+   "he showed various abilities,",
+   "such as leadership and teamwork."
+  ],
+  "kc": [
+   "프로젝트 기간 동안",
+   "그는 다양한 능력을 보여주었습니다",
+   "리더십과 팀워크 등"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "showed various abilities",
+    "various + 복수 명사",
+    "다양한 ~. a variety of로 바꿔 쓸 수 있다",
+    0,
+    [
+     "demonstrated various abilities",
+     "showed a variety of abilities",
+     "displayed various abilities",
+     "showed diverse abilities",
+     "showed various skills"
+    ]
+   ],
+   [
+    "such as",
+    "such as ~",
+    "~와 같은, 예를 들면. 앞에 나온 말의 예를 들 때 쓴다",
+    0,
+    [
+     "like",
+     "including"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1574,
+  "ko": "서류 작업이 완료되었을 때 알려주시면 감사하겠습니다.",
+  "en": [
+   "I would appreciate it",
+   "if you could let me know",
+   "when the paperwork is done."
+  ],
+  "kc": [
+   "감사하겠습니다",
+   "알려주시면",
+   "서류 작업이 완료되었을 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "would appreciate it if",
+    "I would appreciate it if you could ~",
+    "~해 주시면 감사하겠습니다. 정중한 부탁. appreciate 뒤의 it을 빠뜨리지 않는다",
+    0,
+    [
+     "would be grateful if",
+     "would be thankful if"
+    ]
+   ],
+   [
+    "let me know",
+    "let me know",
+    "나에게 알려 주다. tell me보다 부드러운 말",
+    0,
+    [
+     "tell me",
+     "inform me",
+     "notify me"
+    ]
+   ],
+   [
+    "the paperwork is done",
+    "paperwork",
+    "서류 작업. be done은 '끝나다, 완료되다'",
+    0,
+    [
+     "the paperwork is finished",
+     "the paperwork is completed",
+     "the paperwork is complete"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1648,
+  "ko": "시에서 주최하는 자선 행사에 당신을 초대하고 싶습니다.",
+  "en": [
+   "I'd like to invite you",
+   "to a charity event",
+   "held by the city."
+  ],
+  "kc": [
+   "당신을 초대하고 싶습니다",
+   "자선 행사에",
+   "시에서 주최하는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'd like to invite you",
+    "I'd like to invite you to ~",
+    "당신을 ~에 초대하고 싶습니다. I want to보다 정중한 말",
+    0,
+    [
+     "I want to invite you",
+     "I'd love to invite you"
+    ]
+   ],
+   [
+    "held by",
+    "held by ~",
+    "~가 여는, ~가 주최하는. hold(행사를 열다)의 과거분사가 앞의 명사를 꾸민다",
+    0,
+    [
+     "hosted by",
+     "organized by"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1720,
+  "ko": "집에 가는 길에, 오늘 저녁으로 뭘 먹을까 생각했어요.",
+  "en": [
+   "On my way home,",
+   "I thought",
+   "about what to eat",
+   "for dinner tonight."
+  ],
+  "kc": [
+   "집에 가는 길에",
+   "생각했어요",
+   "뭘 먹을까",
+   "오늘 저녁으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "On my way home",
+    "on one's way home",
+    "집에 가는 길에. home이 부사라서 앞에 to를 쓰지 않는다",
+    0,
+    [
+     "On the way home",
+     "While going home"
+    ]
+   ],
+   [
+    "what to eat for dinner",
+    "what to + 동사원형",
+    "무엇을 ~할지",
+    0,
+    [
+     "what to have for dinner",
+     "what I should eat for dinner",
+     "what I would eat for dinner",
+     "what I should have for dinner"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1803,
+  "ko": "퇴근 후에 너무 피곤해서 저녁을 요리하기가 쉽지 않아요.",
+  "en": [
+   "I'm so tired after work",
+   "that it's not easy",
+   "to cook dinner."
+  ],
+  "kc": [
+   "퇴근 후에 너무 피곤해서",
+   "쉽지 않아요",
+   "저녁을 요리하기가"
+  ],
+  "ov": {
+   "0": {
+    "0": "퇴근 후에 너무 피곤해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "so tired after work that",
+    "so + 형용사 + that ~",
+    "너무 ~해서 …하다",
+    0,
+    [
+     "so exhausted after work that",
+     "so worn out after work that"
+    ]
+   ],
+   [
+    "cook dinner",
+    "cook dinner",
+    "저녁을 요리하다. 식사 이름 앞에는 보통 관사를 쓰지 않는다",
+    0,
+    [
+     "make dinner",
+     "prepare dinner",
+     "fix dinner"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1878,
+  "ko": "시간 있을 때 당신의 승진을 축하하러 점심 먹으러 나가자.",
+  "en": [
+   "Let's go out for lunch",
+   "to celebrate your promotion",
+   "when you have time."
+  ],
+  "kc": [
+   "점심 먹으러 나가자",
+   "당신의 승진을 축하하러",
+   "시간 있을 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "go out for lunch",
+    "go out for lunch",
+    "점심 먹으러 나가다",
+    0,
+    [
+     "go out to lunch",
+     "go out to eat lunch",
+     "go out to have lunch"
+    ]
+   ],
+   [
+    "celebrate your promotion",
+    "celebrate + 축하할 일",
+    "승진을 축하하다. celebrate 뒤에는 축하할 일이, congratulate 뒤에는 축하받을 사람이 온다",
+    0,
+    [
+     "congratulate you on your promotion"
+    ]
+   ],
+   [
+    "when you have time",
+    "when you have time",
+    "시간 있을 때",
+    0,
+    [
+     "when you're free",
+     "when you get time",
+     "when you've got time"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 1954,
+  "ko": "교육에 관해서라면, 그녀는 방대한 지식과 경험을 가진 전문가예요.",
+  "en": [
+   "When it comes to education,",
+   "she is an expert",
+   "with vast knowledge and experience."
+  ],
+  "kc": [
+   "교육에 관해서라면",
+   "그녀는 전문가예요",
+   "방대한 지식과 경험을 가진"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When it comes to",
+    "when it comes to ~",
+    "~에 관해서라면. 이 to는 전치사라서 뒤에 명사나 -ing가 온다",
+    0,
+    [
+     "As for",
+     "Regarding"
+    ]
+   ],
+   [
+    "vast knowledge and experience",
+    "vast",
+    "(양이나 범위가) 방대한, 엄청난",
+    0,
+    [
+     "extensive knowledge and experience",
+     "broad knowledge and experience",
+     "a wealth of knowledge and experience"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2040,
+  "ko": "그 회사는 효율성을 높이기 위해 새로운 기술에 투자하기로 결정했어요.",
+  "en": [
+   "The company decided",
+   "to invest in new technology",
+   "to improve efficiency."
+  ],
+  "kc": [
+   "그 회사는 결정했어요",
+   "신기술에 투자하기로",
+   "효율성을 향상시키기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "decided to invest in",
+    "decide to + 동사원형 / invest in ~",
+    "~하기로 결정하다 / ~에 투자하다",
+    0,
+    [
+     "chose to invest in",
+     "made a decision to invest in",
+     "has decided to invest in"
+    ]
+   ],
+   [
+    "improve efficiency",
+    "improve efficiency",
+    "효율성을 높이다",
+    0,
+    [
+     "increase efficiency",
+     "boost efficiency",
+     "enhance efficiency"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2120,
+  "ko": "나는 먼지와 강아지 털을 제거하려고 거실 바닥에 청소기를 돌리고 있어요.",
+  "en": [
+   "I'm vacuuming",
+   "the living room floor",
+   "to get rid of dust and dog hair."
+  ],
+  "kc": [
+   "나는 청소기를 돌리고 있어요",
+   "거실 바닥을",
+   "먼지와 강아지 털을 제거하려고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "vacuuming the living room floor",
+    "vacuum",
+    "청소기를 돌리다. 청소할 곳을 바로 목적어로 쓴다",
+    0,
+    [
+     "vacuuming the floor of the living room",
+     "vacuuming the floor in the living room",
+     "vacuuming the living room"
+    ]
+   ],
+   [
+    "get rid of",
+    "get rid of ~",
+    "~을 없애다, 제거하다",
+    0,
+    [
+     "remove",
+     "eliminate",
+     "clean up"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2196,
+  "ko": "그녀는 그림이 전 세계에 전시된 예술가예요.",
+  "en": [
+   "She's an artist",
+   "whose paintings have been exhibited",
+   "all over the world."
+  ],
+  "kc": [
+   "그녀는 예술가예요",
+   "그녀의 그림이 전시된",
+   "전 세계에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose paintings",
+    "whose + 명사",
+    "앞에 나온 사람의 ~. 두 문장을 잇는 소유격 관계대명사",
+    0,
+    []
+   ],
+   [
+    "have been exhibited",
+    "be exhibited",
+    "전시되다. have been + 과거분사는 현재완료 수동태",
+    0,
+    [
+     "have been displayed",
+     "have been shown",
+     "have been on display",
+     "were exhibited"
+    ]
+   ],
+   [
+    "all over the world",
+    "all over the world",
+    "전 세계에",
+    0,
+    [
+     "around the world",
+     "throughout the world",
+     "across the world",
+     "worldwide"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2273,
+  "ko": "선생님은 학생들에게 다음 학기에 무엇을 배우고 싶은지 물어봤어요.",
+  "en": [
+   "The teacher asked the students",
+   "what they wanted to learn",
+   "next semester."
+  ],
+  "kc": [
+   "선생님은 학생들에게 물어봤어요",
+   "무엇을 배우고 싶은지",
+   "다음 학기에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "what they wanted to learn",
+    "ask + 사람 + what + 주어 + 동사",
+    "~에게 무엇을 …하는지 묻다. 문장 속 질문이라 주어 뒤에 동사가 온다",
+    0,
+    [
+     "what they would like to learn",
+     "what they want to learn",
+     "what they wished to learn"
+    ]
+   ],
+   [
+    "next semester",
+    "next semester",
+    "다음 학기에. 지금을 기준으로 말하는 next 앞에는 in을 붙이지 않는다",
+    0,
+    [
+     "next term",
+     "the following semester"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2353,
+  "ko": "가능하다면, 실패를 어떻게 극복하셨는지 알고 싶어요.",
+  "en": [
+   "If possible,",
+   "I'd like to know",
+   "how you have overcome failures."
+  ],
+  "kc": [
+   "가능하다면",
+   "나는 알고 싶어요",
+   "실패를 어떻게 극복하셨는지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "If possible",
+    "if possible",
+    "가능하다면. if it is possible을 줄인 말",
+    0,
+    [
+     "If it's possible"
+    ]
+   ],
+   [
+    "I'd like to know",
+    "I'd like to know ~",
+    "~을 알고 싶습니다. I want to know보다 정중한 말",
+    0,
+    [
+     "I want to know",
+     "I'd love to know"
+    ]
+   ],
+   [
+    "overcome failures",
+    "overcome failure",
+    "실패를 극복하다. overcome은 과거분사도 overcome이다",
+    0,
+    [
+     "gotten over failures",
+     "overcome failure",
+     "overcome your failures"
+    ]
+   ]
+  ]
+ }
+]

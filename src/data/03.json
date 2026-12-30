@@ -1,0 +1,1325 @@
+[
+ {
+  "no": 1,
+  "t": 20,
+  "ko": "속이 더부룩해요. 저녁을 너무 많이 먹어서 배탈이 난 것 같아요.",
+  "en": [
+   "I feel bloated.",
+   "I think I have an upset stomach",
+   "from eating too much dinner."
+  ],
+  "kc": [
+   "속이 더부룩해요.",
+   "배탈이 난 것 같아요",
+   "저녁을 너무 많이 먹어서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "feel bloated",
+    "feel bloated",
+    "속이 더부룩하다, 배에 가스가 찬 듯하다",
+    0,
+    [
+     "am bloated"
+    ]
+   ],
+   [
+    "have an upset stomach",
+    "have an upset stomach",
+    "배탈이 나다, 속이 안 좋다",
+    0,
+    [
+     "have a stomachache",
+     "got an upset stomach"
+    ]
+   ],
+   [
+    "from eating too much",
+    "from -ing",
+    "~해서, ~한 탓에. 원인을 나타낸다",
+    0,
+    [
+     "after eating too much",
+     "because I ate too much"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 102,
+  "ko": "이 약을 복용하면, 30분 안에 속이 편안해질 거예요.",
+  "en": [
+   "If you take this medicine,",
+   "you will ease your stomach",
+   "in 30 minutes."
+  ],
+  "kc": [
+   "이 약을 복용하면",
+   "속이 편안해질 거예요",
+   "30분 안에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "take this medicine",
+    "take medicine",
+    "약을 먹다, 복용하다. 약에는 보통 eat이 아니라 take를 쓴다",
+    0,
+    [
+     "take this medication"
+    ]
+   ],
+   [
+    "ease your stomach",
+    "ease one's stomach",
+    "속을 편하게 하다. ease는 '(아픔·불편을) 덜어 주다'",
+    0,
+    [
+     "settle your stomach",
+     "soothe your stomach"
+    ]
+   ],
+   [
+    "in 30 minutes",
+    "in + 시간",
+    "~ 지나면, ~ 만에. '그 시간 안에'를 분명히 하려면 within을 쓴다",
+    0,
+    [
+     "within 30 minutes",
+     "in half an hour",
+     "within half an hour"
+    ]
+   ]
+  ],
+  "note": "속을 편하게 해 주는 것은 약이므로 뒤 문장의 주어는 you가 아니라 it입니다. If you take this medicine, it will ease your stomach in 30 minutes.가 맞습니다.",
+  "alt": [
+   "If you take this medicine, it will ease your stomach in 30 minutes."
+  ]
+ },
+ {
+  "no": 3,
+  "t": 180,
+  "ko": "배송이 시작되었는지 알아보기 위해 온라인으로 소포를 확인하고 있어요.",
+  "en": [
+   "I'm checking the package online",
+   "to see",
+   "if the delivery has started."
+  ],
+  "kc": [
+   "온라인으로 소포를 확인하고 있어요",
+   "알아보기 위해",
+   "배송이 시작되었는지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "checking the package online",
+    "check ~ online",
+    "~을 온라인으로 확인하다. online 앞에 전치사를 붙이지 않는다",
+    0,
+    [
+     "tracking the package online",
+     "tracking my package online",
+     "checking my package online"
+    ]
+   ],
+   [
+    "to see if",
+    "see if ~",
+    "~인지 알아보다",
+    0,
+    [
+     "to see whether",
+     "to find out if",
+     "to check if",
+     "to find out whether",
+     "to check whether"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 256,
+  "ko": "확인해 보니 배송이 시작되었으므로, 내 소포는 아마 내일 도착할 거예요.",
+  "en": [
+   "After checking,",
+   "the delivery has started,",
+   "so my package will probably arrive tomorrow."
+  ],
+  "kc": [
+   "확인해 보니",
+   "배송이 시작되었으므로",
+   "내 소포는 아마 내일 도착할 거예요."
+  ],
+  "ov": {
+   "1": {
+    "1": "배송이 시작되었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "After checking",
+    "after -ing",
+    "~한 후에",
+    0,
+    []
+   ],
+   [
+    "will probably arrive",
+    "will probably ~",
+    "아마 ~할 것이다. probably는 will과 동사 사이에 둔다",
+    0,
+    [
+     "will most likely arrive",
+     "will likely arrive",
+     "is likely to arrive",
+     "should arrive"
+    ]
+   ]
+  ],
+  "note": "After checking의 주어가 뒤의 the delivery처럼 되어 '배송이 확인했다'는 말이 됩니다. I checked, and the delivery has started, so my package will probably arrive tomorrow.처럼 말합니다.",
+  "alt": [
+   "I checked, and the delivery has started, so my package will probably arrive tomorrow."
+  ]
+ },
+ {
+  "no": 5,
+  "t": 341,
+  "ko": "휴일에 대해 말하자면, 크리스마스에 어떤 계획이 있나요?",
+  "en": [
+   "Speaking of the holidays,",
+   "what plans do you have",
+   "for Christmas?"
+  ],
+  "kc": [
+   "휴일에 대해 말하자면",
+   "무슨 계획이 있어요?",
+   "크리스마스에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Speaking of",
+    "speaking of ~",
+    "~에 대해 말하자면, ~에 대해 말이 나와서 말인데. 앞에 나온 말을 이어받아 이야기를 꺼낼 때 쓴다",
+    0,
+    [
+     "Talking of"
+    ]
+   ],
+   [
+    "what plans do you have",
+    "what plans do you have",
+    "무슨 계획이 있어요?",
+    0,
+    [
+     "what are your plans",
+     "do you have any plans",
+     "do you have plans",
+     "what kind of plans do you have"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 418,
+  "ko": "약속 장소에 최대한 빨리 도착하기 위해 집 앞에서 택시를 기다리고 있어요.",
+  "en": [
+   "I'm waiting for a taxi",
+   "in front of my house",
+   "to get to my appointment",
+   "as soon as possible."
+  ],
+  "kc": [
+   "나는 택시를 기다리고 있어요",
+   "집 앞에서",
+   "약속 장소에 도착하기 위해",
+   "최대한 빨리"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "waiting for",
+    "wait for ~",
+    "~을 기다리다",
+    0,
+    []
+   ],
+   [
+    "in front of",
+    "in front of ~",
+    "~ 앞에서",
+    0,
+    [
+     "outside"
+    ]
+   ],
+   [
+    "get to my appointment",
+    "get to ~",
+    "~에 도착하다, ~에 가다. appointment는 시간을 정해 둔 약속",
+    0,
+    [
+     "make it to my appointment",
+     "arrive at my appointment"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 520,
+  "ko": "나는 지금 프로젝트 매니저로서 새로운 경력을 시작하기 위해 준비하고 있어요.",
+  "en": [
+   "I am preparing now",
+   "to start a new career",
+   "as a project manager."
+  ],
+  "kc": [
+   "나는 지금 준비하고 있어요",
+   "새로운 커리어를 시작하기 위해",
+   "프로젝트 매니저로서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "start a new career",
+    "start a new career",
+    "새로운 경력을 시작하다",
+    0,
+    [
+     "begin a new career",
+     "start my new career"
+    ]
+   ],
+   [
+    "as a project manager",
+    "as + 직업·역할",
+    "~로서",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 596,
+  "ko": "이것이 제가 작년에 이직을 결심한 이유입니다.",
+  "en": [
+   "This is the reason",
+   "why I decided to change my job",
+   "last year."
+  ],
+  "kc": [
+   "이것이 이유입니다",
+   "제가 이직을 결심한",
+   "작년에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "the reason why",
+    "the reason why ~",
+    "~한 이유. the reason이나 why 하나만 써도 된다",
+    0,
+    [
+     "the reason",
+     "why",
+     "the reason that"
+    ]
+   ],
+   [
+    "change my job",
+    "change one's job",
+    "직장을 옮기다, 직업을 바꾸다",
+    0,
+    [
+     "change jobs",
+     "switch jobs",
+     "change companies"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 670,
+  "ko": "솔직히 말해서, 나는 프로젝트의 진행 상황이 걱정됩니다.",
+  "en": [
+   "To be honest,",
+   "I'm concerned",
+   "about the progress of the project."
+  ],
+  "kc": [
+   "솔직히 말해서",
+   "나는 걱정됩니다",
+   "프로젝트의 진행 상황이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To be honest",
+    "to be honest",
+    "솔직히 말해서",
+    0,
+    [
+     "Honestly",
+     "Frankly",
+     "To tell the truth",
+     "Frankly speaking"
+    ]
+   ],
+   [
+    "concerned about",
+    "be concerned about ~",
+    "~을 걱정하다",
+    0,
+    [
+     "worried about"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 745,
+  "ko": "일을 시작하기 전에 에너지가 필요해서, 커피를 사기 위해 카페에 가고 있어요.",
+  "en": [
+   "I need energy",
+   "before I start working,",
+   "so I'm going to the cafe",
+   "to buy coffee."
+  ],
+  "kc": [
+   "에너지가 필요해서",
+   "일을 시작하기 전에",
+   "카페에 가고 있어요",
+   "커피를 사기 위해"
+  ],
+  "ov": {
+   "0": {
+    "0": "에너지가 필요해요"
+   },
+   "1": {
+    "0": "에너지가 필요해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "start working",
+    "start -ing",
+    "~하기 시작하다. start to ~도 된다",
+    0,
+    [
+     "start to work",
+     "start work",
+     "begin working",
+     "begin work"
+    ]
+   ],
+   [
+    "going to the cafe",
+    "be going to + 장소",
+    "~에 가고 있다. going to 뒤에 동사원형이 오면 '~할 예정이다'",
+    0,
+    [
+     "heading to the cafe",
+     "on my way to the cafe",
+     "going to a cafe",
+     "heading to a cafe"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 840,
+  "ko": "지금부터 당신이 해야 할 일을 알려드리겠습니다.",
+  "en": [
+   "I'll let you know",
+   "what you need to do",
+   "from now on."
+  ],
+  "kc": [
+   "알려드리겠습니다",
+   "당신이 해야 할 일을",
+   "지금부터"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "let you know",
+    "let + 사람 + know",
+    "~에게 알려 주다",
+    0,
+    [
+     "tell you"
+    ]
+   ],
+   [
+    "what you need to do",
+    "what you need to do",
+    "당신이 해야 할 일. what + 주어 + 동사는 '~하는 것'",
+    0,
+    [
+     "what you have to do",
+     "what you should do",
+     "what you must do"
+    ]
+   ],
+   [
+    "from now on",
+    "from now on",
+    "지금부터, 앞으로",
+    0,
+    [
+     "starting now"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 908,
+  "ko": "그는 인간관계에서 정직을 가장 중요한 자질로 여긴다.",
+  "en": [
+   "He regards honesty",
+   "as the most important quality",
+   "in a relationship."
+  ],
+  "kc": [
+   "그는 정직을 여긴다",
+   "가장 중요한 자질로",
+   "인간관계에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "regards honesty as",
+    "regard A as B",
+    "A를 B로 여기다",
+    0,
+    [
+     "sees honesty as",
+     "views honesty as",
+     "considers honesty",
+     "thinks of honesty as",
+     "considers honesty to be"
+    ]
+   ],
+   [
+    "the most important quality",
+    "quality",
+    "자질, 특성. '품질' 말고 사람이 지닌 '자질'도 뜻한다",
+    0,
+    [
+     "the most important trait"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 986,
+  "ko": "어렸을 때, 나는 매년 여름 방학마다 조부모님 집을 방문하곤 했어요.",
+  "en": [
+   "When I was a child,",
+   "I used to visit my grandparents",
+   "every summer vacation."
+  ],
+  "kc": [
+   "어렸을 때",
+   "나는 조부모님 집을 방문하곤 했어요",
+   "여름방학마다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When I was a child",
+    "when I was a child",
+    "어렸을 때",
+    0,
+    [
+     "When I was young",
+     "When I was little",
+     "When I was a kid",
+     "As a child"
+    ]
+   ],
+   [
+    "used to visit",
+    "used to ~",
+    "(예전에) ~하곤 했다. 지금은 그렇지 않다는 느낌이 있다",
+    0,
+    [
+     "would visit"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1070,
+  "ko": "우리가 주말마다 놀러가곤 했던 카페가 이제 문을 닫았어요.",
+  "en": [
+   "The cafe",
+   "where we used to hang out",
+   "every weekend",
+   "is now closed."
+  ],
+  "kc": [
+   "카페가",
+   "우리가 놀러가곤 했던",
+   "주말마다",
+   "이제 문을 닫았어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "used to hang out",
+    "hang out",
+    "어울려 놀다, 시간을 보내다. used to ~는 '~하곤 했다'",
+    0,
+    [
+     "would hang out",
+     "used to go"
+    ]
+   ],
+   [
+    "is now closed",
+    "be closed",
+    "문을 닫은 상태이다. '영업시간이 끝났다'와 '폐업했다' 두 뜻이 있는데 여기서는 '폐업했다'",
+    0,
+    [
+     "is closed now",
+     "has now closed",
+     "has closed down",
+     "has shut down"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1155,
+  "ko": "오늘 행사에 사용된 이 의자들을 옮기는 것을 도와주시겠어요?",
+  "en": [
+   "Can you help me",
+   "move these chairs",
+   "used for today's event?"
+  ],
+  "kc": [
+   "도와주시겠어요?",
+   "이 의자들을 옮기는 것을",
+   "오늘 행사에 사용된"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "help me move",
+    "help + 사람 + 동사원형",
+    "~가 …하는 것을 돕다. 동사 앞에 to를 넣어도 된다",
+    0,
+    [
+     "help me to move",
+     "help me carry",
+     "give me a hand moving"
+    ]
+   ],
+   [
+    "used for",
+    "명사 + used for ~",
+    "~에 사용된. 과거분사가 앞의 명사를 꾸민다",
+    0,
+    [
+     "that were used for",
+     "used at",
+     "used in"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1223,
+  "ko": "우리 모두가 힘을 합치면, 누구보다 빨리 일을 끝낼 수 있습니다.",
+  "en": [
+   "If we all join forces,",
+   "we can finish the work faster",
+   "than anyone else."
+  ],
+  "kc": [
+   "우리 모두가 힘을 합치면",
+   "일을 끝낼 수 있습니다",
+   "누구보다 빨리"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "join forces",
+    "join forces",
+    "힘을 합치다",
+    0,
+    [
+     "work together",
+     "combine forces",
+     "team up"
+    ]
+   ],
+   [
+    "than anyone else",
+    "than anyone else",
+    "다른 누구보다",
+    0,
+    [
+     "than anybody else",
+     "than anyone"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1306,
+  "ko": "밤에 잠을 잘 자기 위해서는, 아침에 일찍 일어나고 커피를 줄여야 해요.",
+  "en": [
+   "To sleep well at night,",
+   "you should get up early in the morning",
+   "and cut down on coffee."
+  ],
+  "kc": [
+   "밤에 잠을 잘 자기 위해서는",
+   "아침에 일찍 일어나고",
+   "커피를 줄여야 해요."
+  ],
+  "ov": {
+   "1": {
+    "1": "아침에 일찍 일어나야 해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "sleep well",
+    "sleep well",
+    "잘 자다, 푹 자다",
+    0,
+    [
+     "get good sleep"
+    ]
+   ],
+   [
+    "get up early",
+    "get up early",
+    "일찍 일어나다",
+    0,
+    [
+     "wake up early"
+    ]
+   ],
+   [
+    "cut down on",
+    "cut down on ~",
+    "~의 양을 줄이다",
+    0,
+    [
+     "cut back on",
+     "reduce",
+     "drink less"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1391,
+  "ko": "그는 의사소통 능력을 향상시키기 위해 어학 강좌에 등록했어요.",
+  "en": [
+   "He has enrolled",
+   "in a language course",
+   "to enhance his communication abilities."
+  ],
+  "kc": [
+   "그는 등록했어요",
+   "어학 강좌에",
+   "의사소통 능력을 향상시키기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "enrolled in",
+    "enroll in ~",
+    "(강좌·학교에) 등록하다",
+    0,
+    [
+     "signed up for",
+     "registered for"
+    ]
+   ],
+   [
+    "enhance his communication abilities",
+    "enhance",
+    "(능력·가치를) 높이다, 향상시키다",
+    0,
+    [
+     "improve his communication abilities",
+     "improve his communication skills",
+     "enhance his communication skills"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1468,
+  "ko": "오늘 밤에는 영하 5도까지 내려갈 예정입니다.",
+  "en": [
+   "It's supposed to go down",
+   "to five degrees below zero",
+   "tonight."
+  ],
+  "kc": [
+   "내려갈 예정입니다",
+   "영하 5도까지",
+   "오늘 밤에는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "supposed to",
+    "be supposed to ~",
+    "~할 예정이다, ~할 것이라고 한다. 예보나 예정을 말할 때 쓴다",
+    0,
+    [
+     "expected to",
+     "going to"
+    ]
+   ],
+   [
+    "go down to",
+    "go down to ~",
+    "~까지 내려가다",
+    0,
+    [
+     "drop to",
+     "fall to"
+    ]
+   ],
+   [
+    "five degrees below zero",
+    "~ degrees below zero",
+    "영하 ~도",
+    0,
+    [
+     "minus five degrees",
+     "minus five",
+     "negative five degrees"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1542,
+  "ko": "오늘 외출할 때는 감기를 예방하기 위해 두꺼운 코트를 입는 것이 좋겠습니다.",
+  "en": [
+   "You'd better wear a thick coat",
+   "when you go out today",
+   "to prevent a cold."
+  ],
+  "kc": [
+   "두꺼운 코트를 입는 것이 좋겠습니다",
+   "오늘 외출할 때는",
+   "감기를 예방하기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "You'd better",
+    "had better ~",
+    "~하는 게 좋다. 뒤에 동사원형. '안 하면 곤란해진다'는 느낌이 있어 윗사람에게는 조심해서 쓴다",
+    0,
+    [
+     "You should",
+     "You had better",
+     "You ought to"
+    ]
+   ],
+   [
+    "prevent a cold",
+    "prevent a cold",
+    "감기를 예방하다",
+    0,
+    [
+     "avoid catching a cold",
+     "keep from catching a cold",
+     "avoid getting a cold"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1621,
+  "ko": "이게 당신이 생일 선물로 사려고 했던 휴대폰인가요?",
+  "en": [
+   "Is this the phone",
+   "that you were going to buy",
+   "for your birthday?"
+  ],
+  "kc": [
+   "이게 그 휴대폰인가요?",
+   "당신이 사려고 했던",
+   "생일선물로"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "were going to buy",
+    "was/were going to ~",
+    "~하려고 했다. 지난 때의 계획을 말한다",
+    0,
+    [
+     "were planning to buy",
+     "were going to get",
+     "wanted to buy"
+    ]
+   ],
+   [
+    "for your birthday",
+    "for one's birthday",
+    "생일 선물로, 생일을 맞아",
+    0,
+    [
+     "as a birthday present",
+     "as a birthday gift"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1692,
+  "ko": "입장료가 얼마인가요? 주중에는 입장료가 더 저렴하다고 들었어요.",
+  "en": [
+   "How much is the admission fee?",
+   "I heard",
+   "that admission is cheaper",
+   "during the week."
+  ],
+  "kc": [
+   "입장료는 얼마인가요?",
+   "나는 들었어요",
+   "입장료가 더 저렴하다고",
+   "주중에는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "admission fee",
+    "admission fee",
+    "입장료. admission만으로도 '입장료'를 뜻한다",
+    0,
+    [
+     "entrance fee",
+     "entry fee"
+    ]
+   ],
+   [
+    "I heard that",
+    "I heard that ~",
+    "~라고 들었어요. that은 생략할 수 있다",
+    0,
+    [
+     "I heard",
+     "I've heard that",
+     "I've heard"
+    ]
+   ],
+   [
+    "during the week",
+    "during the week",
+    "주중에, 평일에",
+    0,
+    [
+     "on weekdays"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1789,
+  "ko": "그녀는 중요한 요점을 놓치지 않기 위해 회의 중에 메모를 하고 있어요.",
+  "en": [
+   "She is taking notes",
+   "during the meeting",
+   "to avoid missing an important point."
+  ],
+  "kc": [
+   "그녀는 메모를 하고 있어요",
+   "회의 중에",
+   "중요한 요점을 놓치지 않기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "taking notes",
+    "take notes",
+    "메모하다, 필기하다",
+    0,
+    [
+     "making notes"
+    ]
+   ],
+   [
+    "avoid missing",
+    "avoid -ing",
+    "~하지 않도록 하다, ~하는 것을 피하다. avoid 뒤에는 to ~를 쓰지 않는다",
+    0,
+    [
+     "keep from missing",
+     "not miss"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1868,
+  "ko": "그녀는 어려운 상황에서도 항상 긍정적인 태도를 유지하는 사람이에요.",
+  "en": [
+   "She is a person",
+   "who always keeps a positive attitude,",
+   "even in difficult situations."
+  ],
+  "kc": [
+   "그녀는 사람이에요",
+   "항상 긍정적인 태도를 유지하는",
+   "어려운 상황에서도"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "keeps a positive attitude",
+    "keep a positive attitude",
+    "긍정적인 태도를 유지하다",
+    0,
+    [
+     "maintains a positive attitude",
+     "stays positive",
+     "has a positive attitude"
+    ]
+   ],
+   [
+    "even in difficult situations",
+    "even in ~",
+    "~에서도, ~ 속에서조차",
+    0,
+    [
+     "even in tough situations",
+     "even when things are difficult",
+     "even in difficult circumstances"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 1954,
+  "ko": "그녀는 그가 인사도 없이 떠난 정확한 이유를 모르고 있어요.",
+  "en": [
+   "She doesn't know",
+   "the exact reason",
+   "why he left",
+   "without saying goodbye."
+  ],
+  "kc": [
+   "그녀는 모르고 있어요",
+   "정확한 이유를",
+   "그가 떠난",
+   "인사도 없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "the exact reason why",
+    "the reason why ~",
+    "~한 이유. exact는 '정확한'",
+    0,
+    [
+     "the exact reason",
+     "exactly why"
+    ]
+   ],
+   [
+    "without saying goodbye",
+    "without -ing",
+    "~하지 않고, ~ 없이. say goodbye는 '작별 인사를 하다'",
+    0,
+    [
+     "without a goodbye",
+     "without even saying goodbye"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2042,
+  "ko": "우체국 옆에 새로운 한식당이 문을 열었어요. 가실래요?",
+  "en": [
+   "A new Korean restaurant opened",
+   "next to the post office.",
+   "Would you like to go?"
+  ],
+  "kc": [
+   "새로운 한식당이 문을 열었어요",
+   "우체국 옆에.",
+   "가실래요?"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "next to",
+    "next to ~",
+    "~ 바로 옆에",
+    0,
+    [
+     "beside",
+     "right next to"
+    ]
+   ],
+   [
+    "Would you like to",
+    "Would you like to ~?",
+    "~하실래요? Do you want to ~?보다 공손하게 권하는 말",
+    0,
+    [
+     "Do you want to",
+     "Want to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2126,
+  "ko": "일요일 오후에 좋아하는 영화를 보면서 거실에서 빨래를 개고 있어요.",
+  "en": [
+   "I'm folding laundry",
+   "in the living room",
+   "while watching my favorite movie",
+   "on Sunday afternoon."
+  ],
+  "kc": [
+   "빨래를 개고 있어요",
+   "거실에서",
+   "좋아하는 영화를 보면서",
+   "일요일 오후에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "folding laundry",
+    "fold laundry",
+    "빨래를 개다. do the laundry는 '빨래하다'",
+    0,
+    [
+     "folding the laundry",
+     "folding clothes",
+     "folding the clothes"
+    ]
+   ],
+   [
+    "while watching",
+    "while -ing",
+    "~하면서",
+    0,
+    [
+     "while I watch",
+     "while I'm watching"
+    ]
+   ],
+   [
+    "on Sunday afternoon",
+    "on + 요일 + afternoon",
+    "~요일 오후에. 요일이 붙으면 in이 아니라 on을 쓴다",
+    0,
+    [
+     "on a Sunday afternoon"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2223,
+  "ko": "바쁜 일정에도 불구하고, 나는 하루에 30분이라도 운동할 시간을 계획하고 있어요.",
+  "en": [
+   "Despite my busy schedule,",
+   "I'm planning my time to exercise",
+   "even 30 minutes a day."
+  ],
+  "kc": [
+   "바쁜 일정에도 불구하고",
+   "나는 운동할 시간을 계획하고 있어요",
+   "하루에 30분이라도"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Despite my busy schedule",
+    "despite ~",
+    "~에도 불구하고. 뒤에 명사가 오고 of를 붙이지 않는다",
+    0,
+    [
+     "In spite of my busy schedule",
+     "Even with my busy schedule",
+     "Even though I have a busy schedule"
+    ]
+   ],
+   [
+    "planning my time to exercise",
+    "plan one's time",
+    "시간을 계획해서 쓰다. '운동할 시간을 내다'는 make time to exercise가 흔하다",
+    0,
+    [
+     "planning time to exercise",
+     "making time to exercise"
+    ]
+   ],
+   [
+    "30 minutes a day",
+    "시간 + a day",
+    "하루에 ~. a day는 '하루마다'",
+    0,
+    [
+     "30 minutes per day",
+     "30 minutes every day",
+     "half an hour a day"
+    ]
+   ]
+  ],
+  "note": "planning my time to exercise 뒤에 even 30 minutes a day가 바로 이어지지 않습니다. I'm trying to make time to exercise, even if it's only 30 minutes a day.가 자연스럽습니다.",
+  "alt": [
+   "Despite my busy schedule, I'm trying to make time to exercise, even if it's only 30 minutes a day.",
+   "Despite my busy schedule, I'm trying to make time to exercise even 30 minutes a day."
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2314,
+  "ko": "이곳은 내가 매일 오후 친구들과 축구 연습을 하는 경기장이에요.",
+  "en": [
+   "This is the field",
+   "where I practice soccer",
+   "every afternoon",
+   "with my friends."
+  ],
+  "kc": [
+   "이곳은 경기장이에요",
+   "내가 축구 연습을 하는",
+   "매일 오후",
+   "친구들과"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "the field where",
+    "장소 + where ~",
+    "~하는 곳. where 이하가 앞의 장소를 꾸민다",
+    0,
+    [
+     "the stadium where"
+    ]
+   ],
+   [
+    "practice soccer",
+    "practice ~",
+    "~을 연습하다. 뒤에 동사를 쓸 때는 -ing 꼴",
+    0,
+    [
+     "practice playing soccer"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2408,
+  "ko": "그는 며칠 전에 약속된 일정이 있어서 오늘 우리와 함께하지 않을 것입니다.",
+  "en": [
+   "He will not join us today",
+   "because he has a schedule",
+   "that was promised",
+   "a few days ago."
+  ],
+  "kc": [
+   "그는 오늘 우리와 함께하지 않을 것입니다",
+   "일정이 있어서",
+   "약속된",
+   "며칠 전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "join us",
+    "join + 사람",
+    "~와 함께하다. with 없이 바로 사람을 쓴다",
+    0,
+    [
+     "be joining us",
+     "be with us"
+    ]
+   ],
+   [
+    "a few days ago",
+    "a few days ago",
+    "며칠 전에",
+    0,
+    [
+     "several days ago",
+     "a couple of days ago"
+    ]
+   ]
+  ],
+  "note": "schedule은 일정표 전체를 가리켜서 '약속된 일정 하나'라는 뜻으로는 쓰지 않습니다. because he made other plans a few days ago라고 합니다.",
+  "alt": [
+   "He will not join us today because he made other plans a few days ago."
+  ]
+ }
+]

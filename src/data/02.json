@@ -1,0 +1,1261 @@
+[
+ {
+  "no": 1,
+  "t": 20,
+  "ko": "날씨와 상관없이, 우리는 이번 주말에 소풍을 갈 예정이에요.",
+  "en": [
+   "Regardless of the weather,",
+   "we are going on a picnic",
+   "this weekend."
+  ],
+  "kc": [
+   "날씨와 상관없이",
+   "우리는 소풍을 갈 예정이에요",
+   "이번 주말에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Regardless of",
+    "regardless of ~",
+    "~에 상관없이. 뒤에 명사가 온다",
+    0,
+    [
+     "No matter",
+     "Whatever"
+    ]
+   ],
+   [
+    "going on a picnic",
+    "go on a picnic",
+    "소풍을 가다",
+    0,
+    [
+     "going for a picnic",
+     "having a picnic"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 100,
+  "ko": "하늘이 흐려 보여서 내일 비가 올지 궁금하네요.",
+  "en": [
+   "I wonder",
+   "if it will rain tomorrow",
+   "since the sky looks cloudy."
+  ],
+  "kc": [
+   "궁금하네요",
+   "내일 비가 올지",
+   "하늘이 흐려 보여서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I wonder if",
+    "I wonder if ~",
+    "~일지 궁금하다. 이 if는 '~인지'라는 뜻이라 앞으로의 일에는 will을 쓴다",
+    0,
+    [
+     "I wonder whether",
+     "I'm wondering if",
+     "I'm wondering whether"
+    ]
+   ],
+   [
+    "looks cloudy",
+    "look + 형용사",
+    "~해 보이다",
+    0,
+    [
+     "seems cloudy",
+     "looks overcast"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 176,
+  "ko": "버스 대신 택시를 타면 집에 더 빨리 갈 수 있을 거예요.",
+  "en": [
+   "If you take a taxi",
+   "instead of a bus,",
+   "you'll be able to get home faster."
+  ],
+  "kc": [
+   "택시를 타면",
+   "버스 대신",
+   "집에 더 빨리 갈 수 있을 거예요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "instead of",
+    "instead of ~",
+    "~ 대신에. 뒤에 명사나 -ing가 온다",
+    0,
+    [
+     "rather than"
+    ]
+   ],
+   [
+    "be able to",
+    "be able to ~",
+    "~할 수 있다. will 뒤에는 can을 쓸 수 없어서 be able to를 쓴다",
+    0,
+    []
+   ],
+   [
+    "get home",
+    "get home",
+    "집에 도착하다, 집에 가다. home 앞에 to를 붙이지 않는다",
+    0,
+    [
+     "arrive home",
+     "get back home"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 260,
+  "ko": "나는 더 빨리 가고 싶었지만, 교통 체증 때문에 출근에 늦었어요.",
+  "en": [
+   "I wanted to go faster,",
+   "but I was late for work",
+   "because of the traffic jam."
+  ],
+  "kc": [
+   "나는 더 빨리 가고 싶었지만",
+   "출근에 늦었어요",
+   "교통 체증 때문에"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 더 빨리 가고 싶었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "late for work",
+    "be late for ~",
+    "~에 늦다. late for work는 '출근에 늦은'",
+    0,
+    [
+     "late to work"
+    ]
+   ],
+   [
+    "because of the traffic jam",
+    "because of ~",
+    "~ 때문에. 뒤에 명사가 온다. traffic jam은 '교통 체증'",
+    0,
+    [
+     "due to the traffic jam",
+     "because of the traffic",
+     "because of heavy traffic",
+     "because of traffic",
+     "because of a traffic jam"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 348,
+  "ko": "내일 회의 일정을 다시 잡을 수 있을까요? 갑자기 급한 일이 생겨서요.",
+  "en": [
+   "Can we reschedule",
+   "our meeting",
+   "for tomorrow?",
+   "Something urgent just came up."
+  ],
+  "kc": [
+   "다시 잡을 수 있을까요?",
+   "회의 일정을",
+   "내일",
+   "갑자기 급한 일이 생겨서요."
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "reschedule our meeting",
+    "reschedule ~",
+    "~의 일정을 다시 잡다. 뒤에 for + 때를 붙이면 보통 '그때로 옮기다'라는 뜻",
+    0,
+    [
+     "reschedule the meeting"
+    ]
+   ],
+   [
+    "just came up",
+    "come up",
+    "(일·문제가) 갑자기 생기다",
+    0,
+    [
+     "has just come up",
+     "came up",
+     "has come up",
+     "suddenly came up"
+    ]
+   ]
+  ],
+  "note": "reschedule our meeting for tomorrow는 '회의를 내일로 옮기다'로 들립니다. 내일 있을 회의를 다시 잡자는 말이면 Can we reschedule tomorrow's meeting?이라고 합니다.",
+  "alt": [
+   "Can we reschedule tomorrow's meeting? Something urgent just came up."
+  ]
+ },
+ {
+  "no": 6,
+  "t": 444,
+  "ko": "다시 한 번 말씀해 주시겠어요? 말씀하신 내용을 잘 이해하지 못했어요.",
+  "en": [
+   "Could you repeat that, please?",
+   "I didn't quite catch",
+   "what you said."
+  ],
+  "kc": [
+   "다시 한 번 말씀해 주시겠어요?",
+   "잘 이해하지 못했어요",
+   "말씀하신 내용을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Could you repeat that",
+    "Could you repeat that?",
+    "다시 한 번 말씀해 주시겠어요?",
+    0,
+    [
+     "Could you say that again",
+     "Can you repeat that",
+     "Would you repeat that",
+     "Can you say that again"
+    ]
+   ],
+   [
+    "didn't quite catch",
+    "not quite catch",
+    "제대로 알아듣지 못하다. catch는 '알아듣다', not quite는 '완전히는 ~ 아니다'",
+    0,
+    [
+     "didn't quite get",
+     "didn't quite understand",
+     "didn't quite hear",
+     "didn't fully understand"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 528,
+  "ko": "다음 주 일정을 확인한 후에 다시 연락드리겠습니다.",
+  "en": [
+   "I'll get back to you",
+   "after I check my schedule",
+   "for next week."
+  ],
+  "kc": [
+   "다시 연락드리겠습니다",
+   "일정을 확인한 후에",
+   "다음 주"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get back to you",
+    "get back to + 사람",
+    "(알아본 뒤에) ~에게 다시 연락하다, 나중에 답을 주다",
+    0,
+    [
+     "contact you again"
+    ]
+   ],
+   [
+    "after I check",
+    "after + 현재형",
+    "~한 후에. 앞으로의 일이라도 after 뒤에는 will을 쓰지 않는다",
+    0,
+    [
+     "after I've checked",
+     "after checking",
+     "once I check",
+     "once I've checked"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 606,
+  "ko": "이 무거운 상자들을 차고로 옮기는 것을 도와주실 수 있나요?",
+  "en": [
+   "Can you give me a hand",
+   "with moving",
+   "these heavy boxes",
+   "to the garage?"
+  ],
+  "kc": [
+   "도와주실 수 있나요?",
+   "옮기는 것을",
+   "이 무거운 상자들을",
+   "차고로"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "give me a hand",
+    "give + 사람 + a hand",
+    "~를 도와주다. 돕는 일은 뒤에 with로 붙인다",
+    0,
+    [
+     "help me",
+     "help me out",
+     "lend me a hand"
+    ]
+   ],
+   [
+    "moving these heavy boxes",
+    "move A to B",
+    "A를 B로 옮기다. with 뒤라서 -ing 꼴",
+    0,
+    [
+     "carrying these heavy boxes"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 699,
+  "ko": "제 생각에는, 새로운 언어를 배우는 것은 미래를 위한 중요한 기술입니다.",
+  "en": [
+   "In my opinion,",
+   "learning a new language",
+   "is an important skill",
+   "for the future."
+  ],
+  "kc": [
+   "제 생각에는",
+   "새로운 언어를 배우는 것은",
+   "중요한 기술입니다",
+   "미래를 위한"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "In my opinion",
+    "in my opinion",
+    "제 생각에는",
+    0,
+    [
+     "In my view",
+     "I think",
+     "I believe"
+    ]
+   ],
+   [
+    "learning a new language",
+    "-ing 주어",
+    "~하는 것은. -ing가 주어이면 단수로 다루어 is를 쓴다",
+    0,
+    [
+     "learning new languages"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 799,
+  "ko": "전기를 낭비하지 않기 위해, 프린터를 사용하지 않을 때는 전원을 끄세요.",
+  "en": [
+   "To avoid wasting electricity,",
+   "turn off the printer",
+   "when you are not using it."
+  ],
+  "kc": [
+   "전기를 낭비하지 않기 위해",
+   "프린터 전원을 꺼주세요",
+   "사용하지 않을 때는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "avoid wasting",
+    "avoid -ing",
+    "~하지 않도록 하다, ~하는 것을 피하다. avoid 뒤에는 to ~를 쓰지 않는다",
+    0,
+    [
+     "not waste"
+    ]
+   ],
+   [
+    "turn off",
+    "turn off ~",
+    "~을 끄다. 반대는 turn on",
+    0,
+    [
+     "switch off",
+     "power off",
+     "shut off"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 890,
+  "ko": "우리는 아름다운 도시를 탐험하기로 결정했는데, 그곳은 아름다운 숲에 둘러싸여 있어요.",
+  "en": [
+   "We decided to explore",
+   "a beautiful city,",
+   "which is surrounded by forests."
+  ],
+  "kc": [
+   "우리는 탐험하기로 결정했는데",
+   "아름다운 도시를",
+   "그곳은 숲에 둘러싸여 있어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "우리는 탐험하기로 결정했어요"
+   },
+   "1": {
+    "0": "우리는 탐험하기로 결정했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "decided to explore",
+    "decide to ~",
+    "~하기로 결정하다. decide 뒤에는 to + 동사원형",
+    0,
+    [
+     "have decided to explore"
+    ]
+   ],
+   [
+    "is surrounded by",
+    "be surrounded by ~",
+    "~에 둘러싸여 있다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 980,
+  "ko": "땅이 개발되고 나면, 앞으로 10년 후에는 숲이 남지 않을 것입니다.",
+  "en": [
+   "After the land is developed,",
+   "there will be no forests left",
+   "in the next 10 years."
+  ],
+  "kc": [
+   "땅이 개발되고 나면",
+   "숲이 남지 않을 것입니다",
+   "앞으로 10년 안에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "will be no forests left",
+    "there is no ~ left",
+    "~이 하나도 남아 있지 않다. left는 '남은'",
+    0,
+    [
+     "won't be any forests left",
+     "will be no forest left"
+    ]
+   ],
+   [
+    "in the next 10 years",
+    "in the next + 기간",
+    "앞으로 ~ 안에. '10년 후에'라고 하려면 in 10 years",
+    0,
+    [
+     "within the next 10 years",
+     "in 10 years",
+     "within 10 years"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1068,
+  "ko": "살이 찌고 있으니, 이제부터는 적게 먹어야 해요.",
+  "en": [
+   "Since we are putting on weight,",
+   "we should eat less",
+   "from now on."
+  ],
+  "kc": [
+   "살이 찌고 있으니",
+   "적게 먹어야 해요",
+   "이제부터는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "putting on weight",
+    "put on weight",
+    "살이 찌다, 체중이 늘다",
+    0,
+    [
+     "gaining weight"
+    ]
+   ],
+   [
+    "from now on",
+    "from now on",
+    "이제부터, 앞으로는",
+    0,
+    [
+     "starting now",
+     "going forward"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1146,
+  "ko": "체중이 증가하고 있어서 탄수화물을 줄이려고 노력하고 있어요.",
+  "en": [
+   "I'm trying",
+   "to cut down on carbs",
+   "because I'm gaining weight."
+  ],
+  "kc": [
+   "나는 노력하고 있어요",
+   "탄수화물을 줄이기 위해",
+   "체중이 증가하고 있어서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "cut down on carbs",
+    "cut down on ~",
+    "~의 양을 줄이다. carbs는 carbohydrates(탄수화물)의 줄임말",
+    0,
+    [
+     "cut back on carbs",
+     "reduce carbs",
+     "eat fewer carbs",
+     "cut carbs"
+    ]
+   ],
+   [
+    "gaining weight",
+    "gain weight",
+    "체중이 늘다, 살이 찌다. 반대는 lose weight",
+    0,
+    [
+     "putting on weight"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1220,
+  "ko": "거리는 축제를 즐기는 사람들로 가득 찼어요.",
+  "en": [
+   "The streets were filled",
+   "with people",
+   "enjoying the festival."
+  ],
+  "kc": [
+   "거리는 가득 찼어요",
+   "사람들로",
+   "축제를 즐기는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "were filled with",
+    "be filled with ~",
+    "~로 가득 차다",
+    0,
+    [
+     "were full of",
+     "were packed with",
+     "were crowded with"
+    ]
+   ],
+   [
+    "people enjoying the festival",
+    "명사 + -ing",
+    "~하고 있는 (사람). -ing가 앞의 명사를 꾸민다",
+    0,
+    [
+     "people who were enjoying the festival"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1292,
+  "ko": "어려움에도 불구하고, 그녀는 끈질긴 노력으로 꿈을 이루었습니다.",
+  "en": [
+   "Despite the difficulties,",
+   "she achieved her dream",
+   "with persistent efforts."
+  ],
+  "kc": [
+   "어려움에도 불구하고",
+   "그녀는 꿈을 이루었습니다",
+   "끈질긴 노력으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Despite the difficulties",
+    "despite ~",
+    "~에도 불구하고. 뒤에 명사가 오고 of를 붙이지 않는다",
+    0,
+    [
+     "In spite of the difficulties",
+     "Despite the hardships"
+    ]
+   ],
+   [
+    "achieved her dream",
+    "achieve one's dream",
+    "꿈을 이루다",
+    0,
+    [
+     "realized her dream",
+     "fulfilled her dream",
+     "made her dream come true"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1377,
+  "ko": "그는 회사가 파산하기 직전에 문제에 대한 해결책을 생각해냈어요.",
+  "en": [
+   "He came up with a solution",
+   "to the problem",
+   "just before the company went bankrupt."
+  ],
+  "kc": [
+   "그는 해결책을 생각해냈어요",
+   "문제에 대한",
+   "회사가 파산하기 직전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "came up with",
+    "come up with ~",
+    "(생각·해결책을) 떠올리다, 생각해 내다",
+    0,
+    [
+     "thought of"
+    ]
+   ],
+   [
+    "solution to the problem",
+    "a solution to ~",
+    "~에 대한 해결책. 전치사 to를 쓴다",
+    0,
+    []
+   ],
+   [
+    "went bankrupt",
+    "go bankrupt",
+    "파산하다",
+    0,
+    [
+     "went bust"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1462,
+  "ko": "동료들을 대신하여 감사를 표현하고 싶어요.",
+  "en": [
+   "I would like to express",
+   "my gratitude",
+   "on behalf of my colleagues."
+  ],
+  "kc": [
+   "표현하고 싶어요",
+   "감사를",
+   "동료들을 대표해서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "express my gratitude",
+    "express one's gratitude",
+    "감사를 표하다. 격식 있는 말",
+    0,
+    [
+     "express my thanks",
+     "express my appreciation"
+    ]
+   ],
+   [
+    "on behalf of",
+    "on behalf of ~",
+    "~을 대신하여, ~을 대표하여",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1540,
+  "ko": "인터넷 검색을 하던 중, 내 시선을 사로잡는 재미있는 기사를 읽었어요.",
+  "en": [
+   "While searching the internet,",
+   "I read an interesting article",
+   "that captured my attention."
+  ],
+  "kc": [
+   "인터넷 검색을 하던 중",
+   "나는 재미있는 기사를 읽었어요",
+   "내 시선을 사로잡는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "While searching",
+    "while -ing",
+    "~하던 중에, ~하면서",
+    0,
+    [
+     "While I was searching",
+     "While browsing",
+     "While I was browsing",
+     "While surfing"
+    ]
+   ],
+   [
+    "captured my attention",
+    "capture one's attention",
+    "~의 시선을 사로잡다, 관심을 끌다",
+    0,
+    [
+     "caught my attention",
+     "grabbed my attention",
+     "drew my attention",
+     "caught my eye"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1630,
+  "ko": "주말에 무슨 계획 있어요, 아니면 그냥 집에서 쉴 거예요?",
+  "en": [
+   "Do you have any plans",
+   "for the weekend,",
+   "or are you just going to relax",
+   "at home?"
+  ],
+  "kc": [
+   "무슨 계획 있어요?",
+   "주말에",
+   "아니면 그냥 쉴 거예요?",
+   "집에서"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "have any plans for",
+    "have plans for + 때",
+    "~에 계획이 있다",
+    0,
+    [
+     "have anything planned for",
+     "have plans for"
+    ]
+   ],
+   [
+    "relax at home",
+    "relax at home",
+    "집에서 쉬다",
+    0,
+    [
+     "rest at home",
+     "take it easy at home",
+     "stay home and relax"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1728,
+  "ko": "오늘 날씨는 어때요? 나는 공원에서 산책하려고 생각 중이에요.",
+  "en": [
+   "What's the weather like today?",
+   "I was thinking of taking a walk",
+   "in the park."
+  ],
+  "kc": [
+   "오늘 날씨는 어때요?",
+   "나는 산책할까 생각 중이에요",
+   "공원에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "What's the weather like",
+    "What's ~ like?",
+    "~은 어때요? 상태나 느낌을 묻는 틀",
+    0,
+    [
+     "How's the weather"
+    ]
+   ],
+   [
+    "thinking of taking a walk",
+    "think of -ing",
+    "~할까 생각하다. take a walk는 '산책하다'",
+    0,
+    [
+     "thinking about taking a walk",
+     "thinking of going for a walk",
+     "thinking about going for a walk"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1814,
+  "ko": "날씨가 하이킹이나 피크닉과 같은 야외 활동을 하기에 완벽해요.",
+  "en": [
+   "The weather is perfect",
+   "for outdoor activities,",
+   "such as hiking or picnics."
+  ],
+  "kc": [
+   "날씨가 완벽해요",
+   "야외 활동을 하기에",
+   "하이킹이나 피크닉과 같은"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is perfect for",
+    "be perfect for ~",
+    "~에 더할 나위 없이 좋다",
+    0,
+    [
+     "is ideal for"
+    ]
+   ],
+   [
+    "outdoor activities",
+    "outdoor activities",
+    "야외 활동. outdoor는 형용사이고, '야외에서'는 outdoors",
+    0,
+    []
+   ],
+   [
+    "such as",
+    "such as ~",
+    "~와 같은. 예를 들 때 쓴다",
+    0,
+    [
+     "like"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1900,
+  "ko": "아이들이 심심해하는데, 아이들을 잠시 밖으로 좀 데려가 줄래요?",
+  "en": [
+   "The kids are bored,",
+   "can you take them outside",
+   "for a moment?"
+  ],
+  "kc": [
+   "아이들이 심심해하는데",
+   "아이들 좀 데려가 줄래요?",
+   "잠시"
+  ],
+  "ov": {
+   "1": {
+    "1": "아이들 좀 밖으로 데려가 줄래요?"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "are bored",
+    "be bored",
+    "심심하다, 지루해하다. boring은 '지루하게 하는'",
+    0,
+    [
+     "are getting bored"
+    ]
+   ],
+   [
+    "take them outside",
+    "take + 사람 + outside",
+    "~를 밖으로 데리고 나가다",
+    0,
+    [
+     "take them out"
+    ]
+   ],
+   [
+    "for a moment",
+    "for a moment",
+    "잠시, 잠깐",
+    0,
+    [
+     "for a while",
+     "for a bit",
+     "for a little while",
+     "for a minute"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1979,
+  "ko": "점심시간에 아이들이 먹을 도시락과 물을 준비해 주세요.",
+  "en": [
+   "Please prepare lunch boxes and water",
+   "for the children to eat",
+   "at lunchtime."
+  ],
+  "kc": [
+   "도시락과 물을 준비해주세요",
+   "아이들이 먹을",
+   "점심시간에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "for the children to eat",
+    "for + 사람 + to ~",
+    "~가 …할. to ~를 하는 사람을 앞에 for로 나타낸다",
+    0,
+    [
+     "for the kids to eat",
+     "for the children to have",
+     "for the kids to have"
+    ]
+   ],
+   [
+    "at lunchtime",
+    "at lunchtime",
+    "점심시간에",
+    0,
+    [
+     "during lunch",
+     "at lunch",
+     "for lunch"
+    ]
+   ]
+  ],
+  "note": "eat은 도시락에는 맞지만 물(water)에는 맞지 않습니다. 둘 다 받을 수 있는 have를 써서 for the children to have at lunchtime이라고 하면 됩니다.",
+  "alt": [
+   "Please prepare lunch boxes and water for the children to have at lunchtime."
+  ]
+ },
+ {
+  "no": 25,
+  "t": 2064,
+  "ko": "나는 그녀의 결정에 놀랐고 실망하기도 했어요.",
+  "en": [
+   "I was surprised",
+   "by her decision,",
+   "and disappointed as well."
+  ],
+  "kc": [
+   "나는 놀랐어요",
+   "그녀의 결정에",
+   "그리고 실망하기도 했어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "was surprised by",
+    "be surprised by ~",
+    "~에 놀라다",
+    0,
+    [
+     "was surprised at"
+    ]
+   ],
+   [
+    "as well",
+    "as well",
+    "~도, 또한. 주로 문장 끝에 쓴다",
+    0,
+    [
+     "too"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2142,
+  "ko": "그들이 회의에서 결정한 내용은 우리 대부분에게 미스터리로 남아 있습니다.",
+  "en": [
+   "What they decided",
+   "in the meeting",
+   "remains a mystery",
+   "to most of us."
+  ],
+  "kc": [
+   "그들이 결정한 것은",
+   "회의에서",
+   "미스터리로 남아 있습니다",
+   "우리 대부분에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "What they decided",
+    "what + 주어 + 동사",
+    "~가 …한 것. 문장의 주어로도 쓰고 단수로 다룬다",
+    0,
+    [
+     "The decision they made"
+    ]
+   ],
+   [
+    "remains a mystery",
+    "remain a mystery",
+    "수수께끼로 남아 있다",
+    0,
+    [
+     "is still a mystery"
+    ]
+   ],
+   [
+    "most of us",
+    "most of us",
+    "우리 대부분",
+    0,
+    [
+     "the majority of us"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2234,
+  "ko": "그녀는 창의적인 수업으로 학생들에게 영감을 주는 훌륭한 선생님입니다.",
+  "en": [
+   "She is a great teacher",
+   "who inspires her students",
+   "with creative lessons."
+  ],
+  "kc": [
+   "그녀는 훌륭한 선생님입니다",
+   "학생들에게 영감을 주는",
+   "창의적인 수업으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "who inspires her students",
+    "inspire + 사람",
+    "~에게 영감을 주다. inspire 바로 뒤에 사람을 쓴다",
+    0,
+    [
+     "that inspires her students"
+    ]
+   ],
+   [
+    "with creative lessons",
+    "with + 수단",
+    "~으로, ~을 써서",
+    0,
+    [
+     "through creative lessons",
+     "with creative classes",
+     "with her creative lessons",
+     "through her creative lessons"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2322,
+  "ko": "이건 충전 없이 며칠 동안 배터리가 지속되는 휴대폰이에요.",
+  "en": [
+   "This is the phone",
+   "whose battery lasts for days",
+   "without charging."
+  ],
+  "kc": [
+   "이건 휴대폰이에요",
+   "이것의 배터리가 며칠 동안 지속되는",
+   "충전 없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose battery",
+    "명사 + whose ~",
+    "(그것의) ~가 …하는. 소유를 나타내며 사물에도 쓴다",
+    0,
+    [
+     "with a battery that"
+    ]
+   ],
+   [
+    "lasts for days",
+    "last for ~",
+    "~ 동안 지속되다. for days는 '며칠씩, 여러 날 동안'",
+    0,
+    [
+     "lasts for several days",
+     "lasts several days",
+     "lasts for a few days",
+     "lasts a few days"
+    ]
+   ],
+   [
+    "without charging",
+    "without -ing",
+    "~하지 않고, ~ 없이",
+    0,
+    [
+     "without being charged",
+     "without recharging",
+     "without a charge"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2402,
+  "ko": "그 팀은 훌륭한 공격뿐만 아니라 강한 수비로도 잘 알려져 있어요.",
+  "en": [
+   "The team is known",
+   "for its strong defense",
+   "as well as its excellent offense."
+  ],
+  "kc": [
+   "그 팀은 잘 알려져 있어요",
+   "강한 수비로도",
+   "훌륭한 공격뿐만 아니라"
+  ],
+  "ov": {
+   "1": {
+    "1": "강한 수비로"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "is known for",
+    "be known for ~",
+    "~로 알려져 있다",
+    0,
+    [
+     "is well known for",
+     "is famous for"
+    ]
+   ],
+   [
+    "as well as",
+    "A as well as B",
+    "B뿐만 아니라 A도",
+    0,
+    [
+     "in addition to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2484,
+  "ko": "바다를 처음 본 순간을 절대 잊지 못할 거예요.",
+  "en": [
+   "I'll never forget",
+   "the moment",
+   "when I first saw the ocean."
+  ],
+  "kc": [
+   "절대 잊지 못할 거예요",
+   "그 순간을",
+   "내가 처음으로 바다를 본"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'll never forget",
+    "I'll never forget ~",
+    "~을 절대 잊지 못할 거예요",
+    0,
+    [
+     "I'll never be able to forget"
+    ]
+   ],
+   [
+    "the moment when",
+    "the moment when ~",
+    "~한 순간. when은 생략할 수 있다",
+    0,
+    [
+     "the moment"
+    ]
+   ]
+  ]
+ }
+]

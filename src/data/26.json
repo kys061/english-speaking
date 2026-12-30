@@ -1,0 +1,850 @@
+[
+ {
+  "no": 1,
+  "t": 74,
+  "ko": "전날 몇 시에 잤든, 나는 매일 아침 같은 시간에 일어나요.",
+  "en": [
+   "I get up at the same time",
+   "every morning",
+   "regardless of when I went to bed."
+  ],
+  "kc": [
+   "나는 같은 시간에 일어나요",
+   "매일 아침",
+   "전날 몇 시에 잤든 상관없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "at the same time",
+    "at the same time",
+    "같은 시간에. '동시에'라는 뜻으로도 쓴다",
+    0,
+    []
+   ],
+   [
+    "regardless of when",
+    "regardless of",
+    "~에 상관없이",
+    1,
+    [
+     "no matter when",
+     "regardless of what time",
+     "no matter what time"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 156,
+  "ko": "나는 다양한 사람들과 잘 지내는 편이고, 친구를 쉽게 사귑니다.",
+  "en": [
+   "I tend to get along",
+   "with various people,",
+   "and I make friends easily."
+  ],
+  "kc": [
+   "나는 잘 지내는 편이고",
+   "다양한 사람들과",
+   "친구를 쉽게 사귑니다."
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 잘 지내는 편이에요"
+   },
+   "1": {
+    "0": "나는 잘 지내는 편이에요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "tend to",
+    "tend to",
+    "경향이 있다. 뒤에 동사원형이 온다",
+    1,
+    []
+   ],
+   [
+    "get along with",
+    "get along with",
+    "와 잘 지내다",
+    1,
+    [
+     "get on with",
+     "get along well with"
+    ]
+   ],
+   [
+    "make friends",
+    "make friends",
+    "친구를 사귀다. friends는 복수로 쓴다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 235,
+  "ko": "요즘 바쁜 일정 때문에 우리는 서로 거의 만나지 못해요.",
+  "en": [
+   "We seldom see each other",
+   "these days",
+   "due to our busy schedules."
+  ],
+  "kc": [
+   "우리는 서로 거의 만나지 못해요",
+   "요즘",
+   "바쁜 일정 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "seldom see each other",
+    "seldom",
+    "거의 ~하지 않는, 드물게",
+    1,
+    [
+     "rarely see each other",
+     "hardly see each other",
+     "hardly ever see each other",
+     "barely see each other",
+     "almost never see each other"
+    ]
+   ],
+   [
+    "due to",
+    "due to",
+    "~ 때문에. 뒤에 명사가 온다",
+    0,
+    [
+     "because of",
+     "owing to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 314,
+  "ko": "규칙을 따르기만 한다면, 여기에 오랫동안 머물러도 됩니다.",
+  "en": [
+   "You can stay here",
+   "for a long time,",
+   "as long as you follow the rules."
+  ],
+  "kc": [
+   "여기에 머물러도 됩니다",
+   "오랫동안",
+   "규칙을 따르기만 한다면"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "as long as",
+    "as long as",
+    "~하는 한, ~라면",
+    1,
+    [
+     "so long as",
+     "provided that"
+    ]
+   ],
+   [
+    "follow the rules",
+    "follow the rules",
+    "규칙을 따르다, 지키다",
+    0,
+    [
+     "obey the rules",
+     "stick to the rules"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 391,
+  "ko": "나는 어제 새 노트북을 샀는데, 그게 예전 것보다 훨씬 빨라요.",
+  "en": [
+   "I bought a new laptop yesterday,",
+   "which runs much faster",
+   "than my old one."
+  ],
+  "kc": [
+   "나는 어제 새 노트북을 샀는데",
+   "그게 훨씬 빨라요",
+   "예전 것보다"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 어제 새 노트북을 샀어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "runs much faster",
+    "run",
+    "달리다, 작동하다, 운영하다. 여기서는 '작동하다'라는 뜻이고, much는 비교급 앞에서 '훨씬'이라는 뜻이다",
+    1,
+    [
+     "runs a lot faster",
+     "runs far faster",
+     "works much faster",
+     "is much faster",
+     "is a lot faster"
+    ]
+   ],
+   [
+    "than my old one",
+    "one",
+    "앞에 나온 명사를 되풀이하지 않으려고 쓰는 말. 여기서는 laptop을 대신한다",
+    0,
+    [
+     "than my previous one",
+     "than the old one",
+     "than my old laptop"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 479,
+  "ko": "앱에서 알려준 것과 달리, 우리가 도착했을 때 그 식당은 아직 영업 중이었어요.",
+  "en": [
+   "Contrary to what the app said,",
+   "the restaurant was still open",
+   "when we got there."
+  ],
+  "kc": [
+   "앱에서 알려준 것과 달리",
+   "그 식당은 아직 영업 중이었어요",
+   "우리가 도착했을 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Contrary to",
+    "Contrary to",
+    "~와 달리, ~와는 반대로",
+    1,
+    [
+     "Unlike",
+     "Despite"
+    ]
+   ],
+   [
+    "got there",
+    "get there",
+    "그곳에 도착하다",
+    0,
+    [
+     "arrived",
+     "arrived there"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 568,
+  "ko": "그의 표정을 본 순간, 나는 뭔가 매우 잘못되었다는 것을 알았어요.",
+  "en": [
+   "The moment I saw his expression,",
+   "I knew",
+   "something was very wrong."
+  ],
+  "kc": [
+   "그의 표정을 본 순간",
+   "나는 알았어요",
+   "뭔가 매우 잘못되었다는 것을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "The moment I saw",
+    "The moment + 주어 + 동사",
+    "~하는 순간, ~하자마자",
+    0,
+    [
+     "As soon as I saw",
+     "The instant I saw"
+    ]
+   ],
+   [
+    "something was very wrong",
+    "something is wrong",
+    "뭔가 잘못되다, 문제가 있다",
+    0,
+    [
+     "something was really wrong",
+     "something was seriously wrong",
+     "something was terribly wrong"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 651,
+  "ko": "즉각적인 조치를 취하지 않으면, 시간이 지날수록 상황은 더욱 악화될 것입니다.",
+  "en": [
+   "Unless we take immediate action,",
+   "the situation will get worse",
+   "as time goes on."
+  ],
+  "kc": [
+   "즉각적인 조치를 취하지 않으면",
+   "상황은 더욱 악화될 것입니다",
+   "시간이 지날수록"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Unless we",
+    "unless",
+    "만약 ~하지 않으면. 이미 부정의 뜻이 있어 뒤에 not을 쓰지 않는다",
+    1,
+    [
+     "If we don't"
+    ]
+   ],
+   [
+    "take immediate action",
+    "take action",
+    "조치를 취하다",
+    0,
+    [
+     "take prompt action",
+     "act immediately",
+     "take action immediately",
+     "act right away"
+    ]
+   ],
+   [
+    "get worse",
+    "get worse",
+    "더 나빠지다, 악화되다",
+    1,
+    [
+     "worsen",
+     "deteriorate",
+     "get even worse"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 741,
+  "ko": "배관 문제에 관해 집주인에게서 온 메시지 받았어요?",
+  "en": [
+   "Did you get the message",
+   "from your landlord",
+   "regarding the plumbing issue?"
+  ],
+  "kc": [
+   "메시지 받았어요?",
+   "집주인에게서 온",
+   "배관 문제에 관해"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "your landlord",
+    "landlord",
+    "집주인, 임대인",
+    1,
+    [
+     "the landlord"
+    ]
+   ],
+   [
+    "regarding",
+    "regarding",
+    "~에 관해",
+    1,
+    [
+     "about",
+     "concerning"
+    ]
+   ],
+   [
+    "plumbing issue",
+    "plumbing",
+    "배관, 배관 설비",
+    1,
+    [
+     "plumbing problem"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 816,
+  "ko": "실은 저도 막 전화해서 똑같은 걸 물어보려던 참이었어요.",
+  "en": [
+   "As a matter of fact,",
+   "I was just about to call you",
+   "and ask the same thing."
+  ],
+  "kc": [
+   "사실은",
+   "저도 막 전화해서",
+   "똑같은 걸 물어보려던 참이었어요."
+  ],
+  "ov": {
+   "1": {
+    "1": "저도 막 전화하려던 참이었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "As a matter of fact",
+    "As a matter of fact",
+    "사실은, 실은",
+    1,
+    [
+     "Actually",
+     "In fact"
+    ]
+   ],
+   [
+    "was just about to",
+    "be about to",
+    "~하려던 참이다",
+    1,
+    [
+     "was about to",
+     "was just going to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 895,
+  "ko": "당신이 말을 너무 빨리 해서 따라잡기가 어려워요.",
+  "en": [
+   "I can't keep up with",
+   "what you're saying",
+   "because you're talking too fast."
+  ],
+  "kc": [
+   "따라가기 힘들어요",
+   "무슨 말씀을 하시는지",
+   "너무 빨리 말씀하셔서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "keep up with",
+    "keep up with",
+    "~을 따라가다",
+    1,
+    [
+     "follow"
+    ]
+   ],
+   [
+    "talking too fast",
+    "talk too fast",
+    "말을 너무 빨리 하다",
+    0,
+    [
+     "speaking too fast",
+     "talking too quickly",
+     "speaking too quickly"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 970,
+  "ko": "휴대폰에 더 많이 의존할수록 현실에 집중하기가 더 어려워져요.",
+  "en": [
+   "The more you depend on your phone,",
+   "the harder it is",
+   "to focus on real life."
+  ],
+  "kc": [
+   "휴대폰에 더 많이 의존할수록",
+   "더 어려워져요",
+   "현실에 집중하기가"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "depend on",
+    "depend on",
+    "~에 의존하다",
+    1,
+    [
+     "rely on"
+    ]
+   ],
+   [
+    "the harder it is",
+    "The 비교급 ~, the 비교급",
+    "~할수록 더 ~하다",
+    1,
+    [
+     "the harder it gets",
+     "the harder it becomes",
+     "the more difficult it is",
+     "the more difficult it becomes"
+    ]
+   ],
+   [
+    "focus on",
+    "focus on",
+    "~에 집중하다",
+    0,
+    [
+     "concentrate on"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1056,
+  "ko": "이 보고서는 예외 없이 이번 주 말까지 제출되어야 해요.",
+  "en": [
+   "This report must be submitted",
+   "by the end of the week",
+   "without exception."
+  ],
+  "kc": [
+   "이 보고서는 제출되어야 해요",
+   "이번 주 말까지",
+   "예외 없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "must be submitted",
+    "submit",
+    "제출하다",
+    1,
+    [
+     "has to be submitted",
+     "must be turned in",
+     "must be handed in",
+     "needs to be submitted"
+    ]
+   ],
+   [
+    "by the end of",
+    "by the end of",
+    "~ 말까지. by는 '늦어도 그때까지'라는 기한을 나타낸다",
+    0,
+    []
+   ],
+   [
+    "without exception",
+    "exception",
+    "예외, 제외",
+    1,
+    [
+     "with no exceptions",
+     "without any exceptions"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1138,
+  "ko": "솔직히 말해서, 프로젝트가 예정보다 늦어지고 있다는 걱정이 되기 시작했어요.",
+  "en": [
+   "To be honest,",
+   "I'm starting to worry",
+   "that the project is falling behind schedule."
+  ],
+  "kc": [
+   "솔직히 말해서",
+   "나는 걱정이 되기 시작했어요",
+   "프로젝트가 예정보다 늦어지고 있다는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To be honest",
+    "to be honest",
+    "솔직히 말해서",
+    0,
+    [
+     "Honestly",
+     "To be frank",
+     "Frankly",
+     "To tell you the truth"
+    ]
+   ],
+   [
+    "falling behind schedule",
+    "fall behind",
+    "뒤처지다, 밀리다. fall behind schedule은 '예정보다 늦어지다'라는 뜻이다",
+    1,
+    [
+     "getting behind schedule",
+     "running behind schedule",
+     "falling behind"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1222,
+  "ko": "좋은 팀워크는 개별 팀원들에게 긍정적인 에너지를 가져다줄 수 있어요.",
+  "en": [
+   "Good teamwork can bring",
+   "positive energy",
+   "to individual team members."
+  ],
+  "kc": [
+   "좋은 팀워크는 가져다 줄 수 있어요",
+   "긍정적인 에너지를",
+   "팀원 개개인에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "bring positive energy to",
+    "bring A to B",
+    "A를 B에게 가져다주다",
+    0,
+    [
+     "give positive energy to"
+    ]
+   ],
+   [
+    "individual team members",
+    "individual",
+    "개별의, 각각의",
+    0,
+    [
+     "each team member",
+     "each member of the team"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1304,
+  "ko": "반면에, 좋지 않은 팀워크는 조직에 나쁜 결과를 초래합니다.",
+  "en": [
+   "On the other hand,",
+   "bad teamwork causes poor outcomes",
+   "for the organization."
+  ],
+  "kc": [
+   "반면에",
+   "좋지 않은 팀워크는 나쁜 결과를 초래합니다",
+   "조직에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "On the other hand",
+    "on the other hand",
+    "반면에",
+    0,
+    [
+     "In contrast",
+     "By contrast"
+    ]
+   ],
+   [
+    "causes poor outcomes",
+    "cause",
+    "~을 야기하다, 초래하다",
+    1,
+    [
+     "causes bad outcomes",
+     "causes poor results",
+     "causes bad results",
+     "leads to poor outcomes",
+     "leads to bad results"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1388,
+  "ko": "나를 가장 많이 도와준 사람은 선생님이 아니라, 친구였어요.",
+  "en": [
+   "The person",
+   "who helped me the most",
+   "was not a teacher,",
+   "but a friend."
+  ],
+  "kc": [
+   "사람은",
+   "나를 가장 많이 도와준",
+   "선생님이 아니라",
+   "친구였어요."
+  ],
+  "ov": {
+   "2": {
+    "2": "선생님이 아니에요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "helped me the most",
+    "the most",
+    "가장 많이",
+    0,
+    [
+     "helped me most"
+    ]
+   ],
+   [
+    "but a friend",
+    "not A, but B",
+    "A가 아니라 B이다",
+    1,
+    [
+     "but rather a friend"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1474,
+  "ko": "마지막 순간까지, 누가 경주에서 이길지 아무도 몰랐어요.",
+  "en": [
+   "Until the final moment,",
+   "no one knew",
+   "who would win the race."
+  ],
+  "kc": [
+   "마지막 순간까지",
+   "아무도 몰랐어요",
+   "누가 경주에서 이길지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Until the final moment",
+    "until the final moment",
+    "마지막 순간까지",
+    0,
+    [
+     "Until the last moment",
+     "Until the very last moment",
+     "Until the very end"
+    ]
+   ],
+   [
+    "no one knew",
+    "no one",
+    "아무도 ~하지 않다",
+    1,
+    [
+     "nobody knew"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1550,
+  "ko": "그들은 친구의 결혼식에서 첫눈에 서로 사랑에 빠졌어요.",
+  "en": [
+   "They fell in love",
+   "with each other",
+   "at first sight",
+   "at a friend's wedding."
+  ],
+  "kc": [
+   "그들은 사랑에 빠졌어요",
+   "서로",
+   "첫눈에",
+   "친구의 결혼식에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "fell in love with",
+    "fall in love with",
+    "~와 사랑에 빠지다",
+    0,
+    []
+   ],
+   [
+    "at first sight",
+    "at first sight",
+    "첫눈에, 처음 보자마자",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1634,
+  "ko": "아무리 노력해도, 그녀는 그날 일어난 일을 잊을 수 없었어요.",
+  "en": [
+   "No matter how hard she tried,",
+   "she couldn't forget",
+   "what had happened that day."
+  ],
+  "kc": [
+   "아무리 노력해도",
+   "그녀는 잊을 수 없었어요",
+   "그날 일어난 일을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No matter how hard",
+    "no matter how",
+    "아무리 ~해도",
+    1,
+    [
+     "However hard",
+     "No matter how much"
+    ]
+   ],
+   [
+    "what had happened",
+    "what + 동사",
+    "'~한 일, ~한 것'. 잊으려던 때보다 먼저 일어난 일이라 had p.p.를 썼다",
+    0,
+    [
+     "what happened"
+    ]
+   ]
+  ]
+ }
+]

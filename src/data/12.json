@@ -1,0 +1,1224 @@
+[
+ {
+  "no": 1,
+  "t": 26,
+  "ko": "긴급 상황이 발생할 경우에, 주저하지 말고 즉시 이 번호로 전화하세요.",
+  "en": [
+   "In case of an emergency,",
+   "call this number immediately",
+   "without hesitation."
+  ],
+  "kc": [
+   "긴급 상황이 발생할 경우에",
+   "즉시 이 번호로 전화하세요",
+   "주저하지 말고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "In case of",
+    "in case of + 명사",
+    "~이 발생할 경우에",
+    0,
+    [
+     "In the event of",
+     "If there is"
+    ]
+   ],
+   [
+    "without hesitation",
+    "without hesitation",
+    "주저하지 않고, 망설임 없이",
+    0,
+    [
+     "without hesitating"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 110,
+  "ko": "얼마나 더 오래 기다려야 하나요? 나는 오늘 좀 바빠요.",
+  "en": [
+   "How much longer",
+   "do I have to wait?",
+   "I'm a little busy today."
+  ],
+  "kc": [
+   "얼마나 더 오래",
+   "기다려야 하나요?",
+   "나는 오늘 좀 바빠요."
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "How much longer",
+    "How much longer ~?",
+    "얼마나 더 오래 ~?",
+    0,
+    []
+   ],
+   [
+    "a little busy",
+    "a little + 형용사",
+    "조금 ~한",
+    0,
+    [
+     "a bit busy",
+     "a little bit busy",
+     "kind of busy"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 182,
+  "ko": "나는 거의 다 했어요. 내가 마무리할 동안 자리에 앉지 않을래요?",
+  "en": [
+   "I'm almost done.",
+   "Why don't you have a seat",
+   "while I finish?"
+  ],
+  "kc": [
+   "나는 거의 다 했어요.",
+   "자리에 앉지 않을래요?",
+   "내가 마무리할 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm almost done",
+    "I'm almost done",
+    "거의 다 했다",
+    0,
+    [
+     "I'm nearly done",
+     "I'm almost finished",
+     "I am almost done"
+    ]
+   ],
+   [
+    "have a seat",
+    "have a seat",
+    "자리에 앉다. sit down보다 부드럽게 권하는 말",
+    0,
+    [
+     "take a seat",
+     "sit down"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 256,
+  "ko": "너도 알다시피, 나는 아침형 인간이 아니라서 보통 늦게 일어나.",
+  "en": [
+   "As you know,",
+   "I'm not a morning person,",
+   "so I usually wake up late."
+  ],
+  "kc": [
+   "너도 알다시피",
+   "나는 아침형 인간이 아니라서",
+   "보통 늦게 일어나."
+  ],
+  "ov": {
+   "1": {
+    "1": "나는 아침형 인간이 아니야"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "As you know",
+    "as you know",
+    "너도 알다시피",
+    0,
+    []
+   ],
+   [
+    "a morning person",
+    "a morning person",
+    "아침형 인간. 저녁형 인간은 a night person, a night owl",
+    0,
+    [
+     "an early bird",
+     "an early riser"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 334,
+  "ko": "이 커피 머신을 구매할까 생각 중이에요. 디자인이 정말 마음에 들어요.",
+  "en": [
+   "I'm thinking",
+   "of buying this coffee machine.",
+   "I really like its design."
+  ],
+  "kc": [
+   "나는 생각 중이에요",
+   "이 커피머신을 구매하려고",
+   "디자인이 정말 마음에 들어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "thinking of buying",
+    "think of -ing",
+    "~할까 생각하다",
+    0,
+    [
+     "thinking about buying",
+     "considering buying"
+    ]
+   ],
+   [
+    "like its design",
+    "its",
+    "그것의. it's(= it is)와 헷갈리지 않는다",
+    0,
+    [
+     "like the design",
+     "love its design",
+     "love the design"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 412,
+  "ko": "좋은 선택이에요. 이게 이번 시즌 저희 베스트셀러 모델이에요.",
+  "en": [
+   "That's a good choice,",
+   "and this is our bestselling model",
+   "this season."
+  ],
+  "kc": [
+   "좋은 선택이에요",
+   "이게 저희 베스트셀러 모델이에요",
+   "이번 시즌"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "a good choice",
+    "a good choice",
+    "좋은 선택",
+    0,
+    [
+     "a great choice"
+    ]
+   ],
+   [
+    "bestselling model",
+    "bestselling",
+    "가장 잘 팔리는. best-selling으로도 쓴다",
+    0,
+    [
+     "best-selling model",
+     "top-selling model"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 489,
+  "ko": "천천히 구경하시고, 도움이 필요하시면 말해주세요.",
+  "en": [
+   "Take your time",
+   "and let me know",
+   "if you need any help."
+  ],
+  "kc": [
+   "천천히 구경하시고",
+   "말해주세요",
+   "도움이 필요하시면"
+  ],
+  "ov": {
+   "0": {
+    "0": "천천히 구경하세요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "Take your time",
+    "take one's time",
+    "천천히 하다, 서두르지 않다. 가게에서는 '천천히 구경하세요'라는 뜻으로 쓴다",
+    0,
+    []
+   ],
+   [
+    "let me know if",
+    "let me know if ~",
+    "~하면 말해 주세요",
+    0,
+    [
+     "tell me if",
+     "let us know if"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 556,
+  "ko": "이 세탁기는 유용한 기능도 많고 디자인도 예쁘네요. 그걸로 할게요.",
+  "en": [
+   "This washing machine has many useful features",
+   "and a pretty design.",
+   "I'll take it."
+  ],
+  "kc": [
+   "이 세탁기는 유용한 기능이 많고",
+   "디자인도 예쁘네요.",
+   "그걸로 할게요."
+  ],
+  "ov": {
+   "0": {
+    "0": "이 세탁기는 유용한 기능이 많아요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "many useful features",
+    "feature",
+    "(제품의) 기능, 특징",
+    0,
+    [
+     "a lot of useful features",
+     "lots of useful features",
+     "many useful functions"
+    ]
+   ],
+   [
+    "I'll take it",
+    "I'll take it",
+    "(물건을 살 때) 그걸로 할게요",
+    0,
+    [
+     "I'll buy it",
+     "I'll get it"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 645,
+  "ko": "네가 원하는 것은 무엇이든 말해봐. 오늘은 뭐든지 해 줄게.",
+  "en": [
+   "Tell me",
+   "whatever you want.",
+   "I'll do anything for you today."
+  ],
+  "kc": [
+   "나에게 말해봐",
+   "네가 원하는 무엇이든.",
+   "오늘은 뭐든지 해 줄게."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whatever you want",
+    "whatever ~",
+    "~하는 것은 무엇이든",
+    0,
+    [
+     "anything you want"
+    ]
+   ],
+   [
+    "do anything for",
+    "do anything for ~",
+    "~을 위해 무엇이든 하다. 긍정문의 anything은 '무엇이든'",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 712,
+  "ko": "이 가게는 오전보다 오후에 더 붐벼요.",
+  "en": [
+   "This store is more crowded",
+   "in the afternoons",
+   "than in the mornings."
+  ],
+  "kc": [
+   "이 가게는 더 붐벼요",
+   "오후에",
+   "오전보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "more crowded",
+    "more ~ than …",
+    "…보다 더 ~한. crowded는 '붐비는'",
+    0,
+    [
+     "busier"
+    ]
+   ],
+   [
+    "in the afternoons",
+    "in the afternoons",
+    "오후마다, 오후에는. 복수로 쓰면 늘 그렇다는 뜻이 분명해진다",
+    0,
+    [
+     "in the afternoon"
+    ]
+   ],
+   [
+    "in the mornings",
+    "in the mornings",
+    "오전마다, 오전에는. 단수 in the morning이라고 해도 된다",
+    0,
+    [
+     "in the morning"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 784,
+  "ko": "실례지만, 이 설문조사에 대해 몇 가지 질문을 드려도 될까요?",
+  "en": [
+   "Excuse me,",
+   "but can I ask you",
+   "a few questions",
+   "for this survey?"
+  ],
+  "kc": [
+   "실례지만",
+   "제가 물어봐도 될까요?",
+   "몇 가지 질문을",
+   "이 설문조사에 대해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "can I ask you",
+    "ask + 사람 + 질문",
+    "…에게 ~을 묻다. 사람 앞에 to를 붙이지 않는다",
+    0,
+    [
+     "may I ask you",
+     "could I ask you"
+    ]
+   ],
+   [
+    "a few questions",
+    "a few + 복수 명사",
+    "몇 가지 ~, 몇 개의 ~",
+    0,
+    [
+     "some questions",
+     "several questions",
+     "a couple of questions"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 872,
+  "ko": "설문 조사 결과에 따르면, 대다수가 온라인 쇼핑을 선호합니다.",
+  "en": [
+   "According to the survey results,",
+   "the majority prefer",
+   "online shopping."
+  ],
+  "kc": [
+   "설문 조사 결과에 따르면",
+   "대다수가 선호합니다",
+   "온라인 쇼핑을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "According to",
+    "according to ~",
+    "~에 따르면",
+    0,
+    []
+   ],
+   [
+    "the majority prefer",
+    "the majority",
+    "대다수. 여러 사람으로 보면 prefer, 하나의 무리로 보면 prefers를 쓴다",
+    0,
+    [
+     "the majority prefers",
+     "most people prefer",
+     "the majority of people prefer"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 952,
+  "ko": "내가 그들에게 그 놀라운 소식을 말했을 때 아무도 나를 믿지 않았어요.",
+  "en": [
+   "No one believed me",
+   "when I told them",
+   "the surprising news."
+  ],
+  "kc": [
+   "아무도 나를 믿지 않았어요",
+   "내가 그들에게 말했을 때",
+   "그 놀라운 소식을."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No one believed",
+    "no one + 동사",
+    "아무도 ~하지 않았다. no one에 부정이 들어 있어 not을 또 쓰지 않는다",
+    0,
+    [
+     "Nobody believed"
+    ]
+   ],
+   [
+    "told them the surprising news",
+    "tell + 사람 + 이야기",
+    "…에게 ~을 말하다. 사람 앞에 to를 붙이지 않는다",
+    0,
+    [
+     "told them about the surprising news",
+     "told them the amazing news"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1022,
+  "ko": "어젯밤에 밖에서 나는 큰 소리 때문에 나는 거의 잠을 잘 수 없었어요.",
+  "en": [
+   "I could hardly sleep",
+   "last night",
+   "because of the loud noise outside."
+  ],
+  "kc": [
+   "나는 거의 잠을 잘 수 없었어요",
+   "어젯밤에",
+   "밖에서 나는 큰 소리 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "could hardly sleep",
+    "can hardly ~",
+    "거의 ~할 수 없다. hard(열심히)와 뜻이 다르다",
+    0,
+    [
+     "could barely sleep",
+     "could scarcely sleep",
+     "hardly slept",
+     "barely slept"
+    ]
+   ],
+   [
+    "because of",
+    "because of + 명사",
+    "~ 때문에",
+    0,
+    [
+     "due to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1098,
+  "ko": "많은 사람들이 매표소 앞에 영화표를 사기 위해 줄을 섰어요",
+  "en": [
+   "Many people lined up",
+   "in front of the ticket office",
+   "to buy movie tickets."
+  ],
+  "kc": [
+   "많은 사람들이 줄을 섰어요",
+   "매표소 앞에",
+   "영화표를 사기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "lined up",
+    "line up",
+    "줄을 서다",
+    0,
+    [
+     "stood in line",
+     "queued up",
+     "waited in line"
+    ]
+   ],
+   [
+    "in front of",
+    "in front of ~",
+    "~ 앞에",
+    0,
+    [
+     "outside"
+    ]
+   ],
+   [
+    "ticket office",
+    "ticket office",
+    "매표소. 영화관 매표소는 box office라고 더 많이 한다",
+    0,
+    [
+     "box office",
+     "ticket booth",
+     "ticket counter"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1178,
+  "ko": "내가 좋아하는 가수가 콘서트를 할 때마다, 나는 항상 그의 콘서트에 참석해요.",
+  "en": [
+   "Whenever my favorite singer has a concert,",
+   "I always attend",
+   "his concert."
+  ],
+  "kc": [
+   "내가 좋아하는 가수가 콘서트를 할 때마다",
+   "나는 항상 참석해요",
+   "그의 콘서트에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Whenever my favorite singer",
+    "whenever ~",
+    "~할 때마다",
+    0,
+    [
+     "Every time my favorite singer",
+     "Each time my favorite singer"
+    ]
+   ],
+   [
+    "always attend",
+    "attend ~",
+    "~에 참석하다. attend 뒤에 to를 붙이지 않는다",
+    0,
+    [
+     "always go to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1266,
+  "ko": "그의 콘서트 티켓은 인터넷에서 1시간 만에 매진됐다고 합니다.",
+  "en": [
+   "It is said",
+   "that his concert tickets were sold out",
+   "in one hour",
+   "on the Internet."
+  ],
+  "kc": [
+   "~라고 합니다",
+   "그의 콘서트 티켓이 매진됐다고",
+   "1시간 만에",
+   "인터넷에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It is said that",
+    "It is said that ~",
+    "~라고 한다. 누가 말했는지 밝히지 않을 때 쓴다",
+    0,
+    [
+     "They say that",
+     "People say that",
+     "It's said that",
+     "I heard that"
+    ]
+   ],
+   [
+    "were sold out",
+    "be sold out",
+    "매진되다",
+    0,
+    [
+     "sold out",
+     "got sold out"
+    ]
+   ],
+   [
+    "in one hour",
+    "in + 시간",
+    "~ 만에",
+    0,
+    [
+     "in an hour",
+     "within an hour",
+     "within one hour"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1356,
+  "ko": "여기서 사진을 찍는 것이 허용되는지 궁금해요.",
+  "en": [
+   "I wonder",
+   "if we're allowed",
+   "to take pictures here."
+  ],
+  "kc": [
+   "궁금해요",
+   "허용되는지",
+   "여기서 사진을 찍는 것이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I wonder if",
+    "I wonder if ~",
+    "~인지 궁금하다. 여기서 if는 '~인지'",
+    0,
+    [
+     "I wonder whether",
+     "I'm wondering if",
+     "I'm wondering whether"
+    ]
+   ],
+   [
+    "allowed to",
+    "be allowed to ~",
+    "~해도 되다, ~하는 것이 허용되다",
+    0,
+    [
+     "permitted to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1417,
+  "ko": "죄송하지만 안 됩니다. 이 박물관에서는 사진 촬영이 허용되지 않습니다.",
+  "en": [
+   "I'm afraid not.",
+   "Taking pictures is not allowed",
+   "in this museum."
+  ],
+  "kc": [
+   "죄송하지만 안 됩니다.",
+   "사진 촬영이 허용되지 않습니다",
+   "이 박물관에서는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm afraid not",
+    "I'm afraid not",
+    "죄송하지만 안 됩니다, 유감이지만 아닙니다. 부드럽게 거절하거나 부정하는 말",
+    0,
+    [
+     "I am afraid not",
+     "I'm sorry, but you can't",
+     "Sorry, but you can't"
+    ]
+   ],
+   [
+    "Taking pictures is",
+    "-ing 주어",
+    "~하는 것은. -ing가 주어이면 단수로 보아 is를 쓴다",
+    0,
+    [
+     "Taking photos is",
+     "Photography is"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1498,
+  "ko": "구매자를 설득하는 것에 실패하면, 우리는 수백만 달러의 손실을 입게 될 거예요.",
+  "en": [
+   "If you fail",
+   "to persuade buyers,",
+   "we will lose",
+   "millions of dollars."
+  ],
+  "kc": [
+   "실패하면",
+   "구매자들을 설득하는 것에",
+   "우리는 손실을 입게 될 거예요",
+   "수백만 달러의"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "fail to persuade",
+    "fail to ~",
+    "~하지 못하다, ~하는 데 실패하다",
+    0,
+    [
+     "fail to convince"
+    ]
+   ],
+   [
+    "millions of dollars",
+    "millions of ~",
+    "수백만의 ~",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1586,
+  "ko": "회원 등급에 따라 다른 혜택을 받을 수 있습니다.",
+  "en": [
+   "You may receive",
+   "different benefits",
+   "depending on your membership level."
+  ],
+  "kc": [
+   "받을 수 있습니다",
+   "다른 혜택을",
+   "회원 등급에 따라"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "may receive",
+    "may + 동사원형",
+    "~할 수 있다, ~할 수도 있다",
+    0,
+    [
+     "can receive",
+     "may get",
+     "can get"
+    ]
+   ],
+   [
+    "depending on",
+    "depending on ~",
+    "~에 따라",
+    0,
+    [
+     "based on",
+     "according to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1655,
+  "ko": "어제 내가 잃어버린 휴대폰을 결국 찾았어요.",
+  "en": [
+   "The phone",
+   "that I lost yesterday",
+   "was finally found."
+  ],
+  "kc": [
+   "휴대폰을",
+   "어제 내가 잃어버린",
+   "결국 찾았어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "that I lost",
+    "명사 + that + 주어 + 동사",
+    "내가 잃어버린 ~. that은 생략할 수 있다",
+    0,
+    [
+     "which I lost",
+     "I lost"
+    ]
+   ],
+   [
+    "was finally found",
+    "be found",
+    "발견되다. find - found - found",
+    0,
+    [
+     "was eventually found"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1719,
+  "ko": "내 개인 정보가 온라인에서 도난당할까 봐 걱정됩니다.",
+  "en": [
+   "I'm concerned",
+   "that my personal information will be stolen",
+   "online."
+  ],
+  "kc": [
+   "나는 걱정됩니다",
+   "나의 개인 정보가 도난당할까봐",
+   "온라인에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm concerned that",
+    "I'm concerned that ~",
+    "~할까 봐 걱정된다",
+    0,
+    [
+     "I am concerned that",
+     "I'm worried that",
+     "I'm afraid that"
+    ]
+   ],
+   [
+    "will be stolen",
+    "be stolen",
+    "도난당하다. steal - stole - stolen",
+    0,
+    [
+     "might be stolen",
+     "could be stolen",
+     "may be stolen",
+     "will get stolen"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1793,
+  "ko": "나는 힘든 시기에 직장을 그만두기로 한 결정을 후회해요.",
+  "en": [
+   "I regret my decision",
+   "to quit my job",
+   "during a difficult time."
+  ],
+  "kc": [
+   "나는 나의 결정을 후회해요",
+   "직장을 그만두기로 한",
+   "힘든 시기에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "regret my decision to",
+    "one's decision to ~",
+    "~하기로 한 결정. regret은 '후회하다'",
+    0,
+    [
+     "regret the decision to"
+    ]
+   ],
+   [
+    "quit my job",
+    "quit one's job",
+    "직장을 그만두다",
+    0,
+    [
+     "leave my job",
+     "resign from my job"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 1869,
+  "ko": "우리가 통제할 수 없는 일들에 대해 걱정해도 소용이 없어요.",
+  "en": [
+   "There's no use worrying",
+   "about things",
+   "beyond our control."
+  ],
+  "kc": [
+   "걱정해도 소용이 없어요",
+   "일들에 대해",
+   "우리가 통제할 수 없는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "There's no use worrying",
+    "There's no use -ing",
+    "~해도 소용이 없다",
+    0,
+    [
+     "There is no use worrying",
+     "It's no use worrying",
+     "There's no point in worrying",
+     "There's no point worrying"
+    ]
+   ],
+   [
+    "beyond our control",
+    "beyond one's control",
+    "통제할 수 없는, 어쩔 수 없는",
+    0,
+    [
+     "out of our control",
+     "outside our control",
+     "we can't control",
+     "that we can't control"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 1940,
+  "ko": "그녀는 내 문자에 오랫동안 답변하지 않았는데, 그건 평소랑 다른 일이었어요.",
+  "en": [
+   "She didn't reply",
+   "to my texts",
+   "for a long time,",
+   "which was unusual."
+  ],
+  "kc": [
+   "그녀는 답변하지 않았는데",
+   "내 문자에",
+   "오랫동안",
+   "그건 평소랑 다른 일이었어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 답변하지 않았어요"
+   },
+   "1": {
+    "0": "그녀는 답변하지 않았어요"
+   },
+   "2": {
+    "0": "그녀는 답변하지 않았어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "reply to",
+    "reply to ~",
+    "~에 답하다. answer는 to 없이 쓴다",
+    0,
+    [
+     "respond to",
+     "answer"
+    ]
+   ],
+   [
+    "which was unusual",
+    "앞 문장 전체, which ~",
+    "앞 내용 전체를 받아 '그것은 ~하다'라고 덧붙이는 말",
+    0,
+    [
+     "and that was unusual",
+     "and it was unusual"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2032,
+  "ko": "많은 시도에도 불구하고, 그는 그 회사에서 면접을 볼 기회를 얻지 못했어요.",
+  "en": [
+   "Despite many attempts,",
+   "he didn't get the chance",
+   "to interview at the company."
+  ],
+  "kc": [
+   "많은 시도에도 불구하고",
+   "그는 기회를 얻지 못했어요",
+   "그 회사에서 면접을 볼"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Despite many attempts",
+    "despite + 명사",
+    "~에도 불구하고",
+    0,
+    [
+     "In spite of many attempts",
+     "Despite numerous attempts"
+    ]
+   ],
+   [
+    "get the chance to",
+    "get the chance to ~",
+    "~할 기회를 얻다",
+    0,
+    [
+     "get a chance to",
+     "get the opportunity to",
+     "get an opportunity to",
+     "have the chance to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2114,
+  "ko": "나이가 들수록, 당신은 운동하고 식이요법을 통해 몸 관리를 해야 해요.",
+  "en": [
+   "As you get older,",
+   "you have to take care of your body",
+   "by exercising and dieting."
+  ],
+  "kc": [
+   "나이가 들수록",
+   "당신은 몸 관리를 해야 해요",
+   "운동하고 식이요법을 통해."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "take care of",
+    "take care of ~",
+    "~을 돌보다, 관리하다",
+    0,
+    [
+     "look after"
+    ]
+   ],
+   [
+    "by exercising and dieting",
+    "by -ing",
+    "~함으로써, ~해서. diet는 주로 '살을 빼려고 음식을 줄이다'라는 뜻이다",
+    0,
+    [
+     "through exercise and diet"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2195,
+  "ko": "아무리 바빠도, 나는 항상 아침에 운동할 시간을 냅니다.",
+  "en": [
+   "No matter how busy I am,",
+   "I always make time",
+   "to exercise",
+   "in the morning."
+  ],
+  "kc": [
+   "아무리 바빠도",
+   "나는 항상 시간을 냅니다",
+   "운동할",
+   "아침에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No matter how busy",
+    "no matter how + 형용사",
+    "아무리 ~해도",
+    0,
+    [
+     "However busy"
+    ]
+   ],
+   [
+    "make time to",
+    "make time to ~",
+    "(바빠도 일부러) ~할 시간을 내다",
+    0,
+    [
+     "find time to",
+     "make time for",
+     "set aside time to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2290,
+  "ko": "고양이가 움직이는 그림자를 잡으려고 탁자 위로 뛰어올랐어요.",
+  "en": [
+   "The cat jumped",
+   "on the table",
+   "to catch a moving shadow."
+  ],
+  "kc": [
+   "고양이가 뛰어올랐어요",
+   "탁자 위로",
+   "움직이는 그림자를 잡으려고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "jumped on",
+    "jump on ~",
+    "~ 위로 뛰어오르다. onto를 쓰면 '위로 올라가는' 움직임이 더 분명하다",
+    0,
+    [
+     "jumped onto",
+     "jumped up on",
+     "leaped onto",
+     "jumped up onto"
+    ]
+   ],
+   [
+    "a moving shadow",
+    "-ing + 명사",
+    "~하고 있는 …. moving이 shadow를 꾸민다",
+    0,
+    []
+   ]
+  ]
+ }
+]

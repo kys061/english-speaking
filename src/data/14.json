@@ -1,0 +1,859 @@
+[
+ {
+  "no": 1,
+  "t": 64,
+  "ko": "우리가 마지막으로 만난 지 오래돼서, 이야기할 게 많아요.",
+  "en": [
+   "It's been a long time",
+   "since we last met,",
+   "so we have a lot",
+   "to talk about."
+  ],
+  "kc": [
+   "오래됐어요",
+   "우리가 마지막으로 만난 지",
+   "그래서 많아요",
+   "이야기할 게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It's been a long time",
+    "It's been a long time since ~",
+    "~한 지 오래됐다. since 뒤에는 보통 과거형을 쓴다",
+    0,
+    [
+     "It's been a while",
+     "It has been a long time",
+     "It's been so long",
+     "It's been ages",
+     "It has been a while"
+    ]
+   ],
+   [
+    "a lot to talk about",
+    "a lot to talk about",
+    "이야기할 것이 많음. to 이하가 앞의 a lot을 꾸미고, 끝의 about을 빼지 않는다",
+    0,
+    [
+     "lots to talk about",
+     "many things to talk about",
+     "much to talk about"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 147,
+  "ko": "어제 내린 비 덕분에, 아침 공기가 평소보다 더 상쾌했어요.",
+  "en": [
+   "Thanks to yesterday's rain,",
+   "the morning air was fresher",
+   "than usual."
+  ],
+  "kc": [
+   "어제 내린 비 덕분에",
+   "아침 공기가 더 상쾌했어요",
+   "평소보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Thanks to",
+    "thanks to",
+    "~ 덕분에. 뒤에 명사가 온다",
+    0,
+    []
+   ],
+   [
+    "than usual",
+    "than usual",
+    "평소보다. 비교급 뒤에 붙여 쓴다",
+    0,
+    [
+     "than normal"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 218,
+  "ko": "집에서 사무실까지 지하철로 약 한 시간 정도 걸려요.",
+  "en": [
+   "It takes about an hour",
+   "from my house to the office",
+   "by subway."
+  ],
+  "kc": [
+   "한 시간 정도 걸려요",
+   "집에서 사무실까지",
+   "지하철로"
+  ],
+  "ov": {
+   "0": {
+    "0": "약 한 시간 정도 걸려요."
+   },
+   "1": {
+    "0": "약 한 시간 정도 걸려요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "It takes about an hour",
+    "It takes~",
+    "~이 걸리다, ~이 필요하다",
+    1,
+    [
+     "It takes around an hour",
+     "It takes approximately an hour"
+    ]
+   ],
+   [
+    "from my house to",
+    "from A to B",
+    "A에서 B까지",
+    1,
+    [
+     "from my home to",
+     "from home to"
+    ]
+   ],
+   [
+    "by subway",
+    "by + 교통수단",
+    "지하철로. by 뒤의 교통수단에는 관사를 붙이지 않는다",
+    0,
+    [
+     "on the subway"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 285,
+  "ko": "아침 러시아워에는 지하철에 사람이 너무 많아요.",
+  "en": [
+   "There are too many people",
+   "on the subway",
+   "during the morning rush hour."
+  ],
+  "kc": [
+   "사람이 너무 많아요",
+   "지하철에",
+   "아침 러시아워에는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "too many people",
+    "too many + 복수 명사",
+    "너무 많은 ~. 셀 수 없는 명사 앞에는 too much를 쓴다",
+    0,
+    [
+     "so many people"
+    ]
+   ],
+   [
+    "during the morning rush hour",
+    "rush hour",
+    "출퇴근 시간대, 러시아워. during은 '~ 동안에'이고 뒤에 명사가 온다",
+    0,
+    [
+     "in the morning rush hour",
+     "during morning rush hour",
+     "during the morning rush"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 351,
+  "ko": "나는 지난 며칠 동안 정말 아팠어요. 심한 감기에 걸린 것 같아요.",
+  "en": [
+   "I've been feeling really sick",
+   "for the past few days.",
+   "I think I have a bad cold."
+  ],
+  "kc": [
+   "나는 정말 아팠어요",
+   "지난 며칠 동안.",
+   "심한 감기에 걸린 것 같아요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I've been feeling",
+    "have been -ing",
+    "(그때부터 지금까지) 계속 ~해 오고 있다",
+    0,
+    [
+     "I have been feeling",
+     "I've felt",
+     "I've been"
+    ]
+   ],
+   [
+    "for the past few days",
+    "for the past few days",
+    "지난 며칠 동안",
+    0,
+    [
+     "for the last few days",
+     "over the past few days",
+     "these past few days",
+     "for a few days"
+    ]
+   ],
+   [
+    "have a bad cold",
+    "have a bad cold",
+    "심한 감기에 걸려 있다",
+    0,
+    [
+     "have a terrible cold",
+     "have a severe cold",
+     "caught a bad cold",
+     "have caught a bad cold"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 428,
+  "ko": "이 양식을 작성하시고 자리에 앉아 주세요. 의사 선생님이 곧 부르실 거예요.",
+  "en": [
+   "Please fill out this form",
+   "and take a seat.",
+   "The doctor will call you soon."
+  ],
+  "kc": [
+   "이 양식을 작성하시고",
+   "자리에 앉아 주세요.",
+   "의사 선생님이 곧 부르실 거예요."
+  ],
+  "ov": {
+   "0": {
+    "0": "이 양식을 작성해 주세요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "fill out",
+    "fill out",
+    "(서류·양식 등을) 작성하다, 기입하다",
+    1,
+    [
+     "fill in",
+     "complete"
+    ]
+   ],
+   [
+    "take a seat",
+    "take a seat",
+    "자리에 앉다. sit down보다 정중한 말",
+    0,
+    [
+     "have a seat",
+     "sit down"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 498,
+  "ko": "의사 선생님이 나를 진찰하고, 독감에 걸렸다고 하셨어요.",
+  "en": [
+   "The doctor examined me",
+   "and told me",
+   "I had the flu."
+  ],
+  "kc": [
+   "의사 선생님이 나를 진찰하고",
+   "말했어요",
+   "내가 독감에 걸렸다고"
+  ],
+  "ov": {
+   "0": {
+    "0": "의사 선생님이 나를 진찰했어요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "examined me",
+    "examine",
+    "검사하다, 자세히 살펴보다",
+    1,
+    [
+     "checked me",
+     "checked me over"
+    ]
+   ],
+   [
+    "had the flu",
+    "have the flu",
+    "독감에 걸려 있다. flu 앞에는 보통 the를 붙인다",
+    0,
+    [
+     "had caught the flu",
+     "had flu"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 562,
+  "ko": "몸조리 잘 하시고, 증상이 더 나빠지면 바로 다시 오세요.",
+  "en": [
+   "Take care,",
+   "and if your symptoms get worse,",
+   "come back right away."
+  ],
+  "kc": [
+   "몸조리 잘 하세요",
+   "그리고 증상이 더 나빠지면",
+   "바로 다시 오세요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get worse",
+    "get worse",
+    "더 나빠지다. 반대말은 get better",
+    0,
+    [
+     "become worse",
+     "worsen"
+    ]
+   ],
+   [
+    "right away",
+    "right away",
+    "바로, 즉시",
+    0,
+    [
+     "immediately",
+     "at once",
+     "straight away"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 632,
+  "ko": "숙제를 끝낸 후, 그는 피곤해서 잠깐 낮잠을 잤어요.",
+  "en": [
+   "After finishing his homework,",
+   "he took a short nap",
+   "because he was tired."
+  ],
+  "kc": [
+   "숙제를 끝낸 후",
+   "그는 잠깐 낮잠을 잤어요",
+   "피곤해서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "After finishing",
+    "after -ing",
+    "~한 후에. 뒤 문장과 주어가 같을 때 주어를 빼고 -ing로 쓴다",
+    0,
+    [
+     "After he finished",
+     "After completing"
+    ]
+   ],
+   [
+    "took a short nap",
+    "take a nap",
+    "낮잠을 자다, 잠깐 잠을 자다",
+    1,
+    [
+     "took a quick nap",
+     "had a short nap",
+     "took a brief nap"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 702,
+  "ko": "그녀는 서울의 기술 회사에서 소프트웨어 개발자로 일해요.",
+  "en": [
+   "She works",
+   "as a software developer",
+   "in a tech company in Seoul."
+  ],
+  "kc": [
+   "그녀는 일해요",
+   "소프트웨어 개발자로",
+   "서울의 기술 회사에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "works as a software developer",
+    "work as + 직업",
+    "~로 일하다",
+    1,
+    []
+   ],
+   [
+    "in a tech company",
+    "tech company",
+    "기술 회사. '회사에서 일하다'는 work at a company라고도 많이 말한다",
+    0,
+    [
+     "at a tech company",
+     "for a tech company",
+     "in a technology company",
+     "at a technology company"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 768,
+  "ko": "현재 회사에서 근무하는 직책에 만족하시나요?",
+  "en": [
+   "Are you satisfied",
+   "with your current job position",
+   "at the company?"
+  ],
+  "kc": [
+   "만족하시나요?",
+   "현재 근무하는 직책에",
+   "회사에서"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "satisfied with",
+    "be satisfied with",
+    "~에 만족하다",
+    1,
+    [
+     "happy with",
+     "content with",
+     "pleased with"
+    ]
+   ],
+   [
+    "current job position",
+    "current",
+    "현재의, 지금의. current job position은 '지금 맡은 직책'",
+    0,
+    [
+     "current position",
+     "current job",
+     "current role"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 832,
+  "ko": "직장에서 일하는 것은 학교에서 공부하는 것보다 훨씬 스트레스가 많아요.",
+  "en": [
+   "Working at the workplace",
+   "is much more stressful",
+   "than studying at school."
+  ],
+  "kc": [
+   "직장에서 일하는 것은",
+   "훨씬 스트레스가 많아요",
+   "학교에서 공부하는 것보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Working at the workplace",
+    "-ing 주어",
+    "~하는 것은. 동사에 -ing를 붙여 주어로 쓰고, 단수로 보아 is를 쓴다",
+    0,
+    [
+     "Working in the workplace",
+     "Working at a company"
+    ]
+   ],
+   [
+    "much more stressful than",
+    "more ~ than",
+    "~보다 더 ~한. 앞의 much는 비교급을 강조해 '훨씬'이라는 뜻",
+    1,
+    [
+     "far more stressful than",
+     "a lot more stressful than",
+     "way more stressful than"
+    ]
+   ]
+  ],
+  "note": "workplace에 이미 '일하는 곳'이라는 뜻이 있어 Working at the workplace는 같은 말을 되풀이한 것처럼 들립니다. Working at a company is much more stressful than studying at school.이라고 하면 자연스럽습니다.",
+  "alt": [
+   "Working at a company is much more stressful than studying at school."
+  ]
+ },
+ {
+  "no": 13,
+  "t": 902,
+  "ko": "그녀는 정치에 관심이 없어서 뉴스를 거의 보지 않아요.",
+  "en": [
+   "She is not interested",
+   "in politics,",
+   "so she rarely watches the news."
+  ],
+  "kc": [
+   "그녀는 관심이 없어서",
+   "정치에",
+   "뉴스를 거의 보지 않아요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 관심이 없어요"
+   },
+   "1": {
+    "0": "그녀는 관심이 없어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "interested in",
+    "be interested in",
+    "~에 관심이 있다",
+    1,
+    [
+     "into"
+    ]
+   ],
+   [
+    "rarely watches",
+    "rarely",
+    "좀처럼 ~않다, 드물게",
+    1,
+    [
+     "seldom watches",
+     "hardly ever watches",
+     "almost never watches",
+     "barely watches",
+     "hardly watches"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 974,
+  "ko": "컴퓨터를 사용함으로써, 우리는 숙제나 사무실 일과 같은 많은 것들을 빨리 할 수 있어요.",
+  "en": [
+   "By using computers,",
+   "we can do",
+   "many things quickly,",
+   "such as homework and office work."
+  ],
+  "kc": [
+   "컴퓨터를 사용함으로써",
+   "우리는 할 수 있어요",
+   "많은 것들을 빨리",
+   "숙제나 사무실 일과 같은"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "By using",
+    "by + ~ing",
+    "~함으로써",
+    1,
+    [
+     "Using"
+    ]
+   ],
+   [
+    "such as",
+    "such as",
+    "~와 같은, 예를 들어",
+    1,
+    [
+     "like"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1066,
+  "ko": "시간을 잘 사용하려면, 가장 중요한 것이 무엇인지 알아야 해요.",
+  "en": [
+   "To use your time well,",
+   "you need to know",
+   "what is most important."
+  ],
+  "kc": [
+   "시간을 잘 사용하려면",
+   "알아야 해요",
+   "가장 중요한 것이 무엇인지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To use your time well",
+    "to + 동사원형",
+    "~하려면, ~하기 위해. 목적을 나타낸다",
+    0,
+    [
+     "In order to use your time well",
+     "To make good use of your time",
+     "To spend your time well",
+     "To use time well",
+     "If you want to use your time well"
+    ]
+   ],
+   [
+    "what is most important",
+    "what is most important",
+    "가장 중요한 것이 무엇인지. know의 목적어로 쓰였다",
+    0,
+    [
+     "what's most important",
+     "what the most important thing is",
+     "what matters most",
+     "what is the most important thing"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1132,
+  "ko": "그녀는 과제를 제출하기로 되어 있었지만, 마감일을 놓쳤어요.",
+  "en": [
+   "She was supposed to submit",
+   "her assignment,",
+   "but she missed the deadline."
+  ],
+  "kc": [
+   "그녀는 제출하기로 되어 있었지만",
+   "과제를",
+   "마감일을 놓쳤어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 제출하기로 되어 있었어요"
+   },
+   "1": {
+    "0": "그녀는 제출하기로 되어 있었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "was supposed to",
+    "be supposed to",
+    "~하기로 되어 있다, ~해야 한다. 과거형은 '그러기로 했는데 못 했다'는 뜻으로 자주 쓴다",
+    1,
+    [
+     "was meant to"
+    ]
+   ],
+   [
+    "missed the deadline",
+    "miss the deadline",
+    "마감일을 놓치다. 반대로 '마감을 지키다'는 meet the deadline",
+    0,
+    [
+     "missed the due date",
+     "failed to meet the deadline",
+     "didn't meet the deadline"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1202,
+  "ko": "어렸을 때, 할머니가 내게 롤케이크 만드는 법을 가르쳐 주셨어요.",
+  "en": [
+   "When I was young,",
+   "my grandmother taught me",
+   "how to make roll cakes."
+  ],
+  "kc": [
+   "어렸을 때",
+   "할머니가 내게 가르쳐 주셨어요",
+   "롤케이크 만드는 법을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When I was young",
+    "when I was young",
+    "내가 어렸을 때",
+    0,
+    [
+     "When I was little",
+     "When I was a child",
+     "When I was a kid"
+    ]
+   ],
+   [
+    "how to make",
+    "how to + 동사원형",
+    "~하는 방법",
+    0,
+    [
+     "to make",
+     "how to bake"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1272,
+  "ko": "그가 갑자기 나타났을 때, 나는 너무 놀라서 아무 말도 할 수 없었어요.",
+  "en": [
+   "I was too surprised",
+   "to say anything",
+   "when he suddenly appeared."
+  ],
+  "kc": [
+   "나는 너무 놀라서",
+   "아무 말도 할 수 없었어요",
+   "그가 갑자기 나타났을 때"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 너무 놀랐어요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "too surprised to say",
+    "too ~ to",
+    "너무 ~해서 ~할 수 없다",
+    1,
+    [
+     "too shocked to say",
+     "so surprised that I couldn't say",
+     "so surprised I couldn't say"
+    ]
+   ],
+   [
+    "suddenly appeared",
+    "suddenly appear",
+    "갑자기 나타나다",
+    0,
+    [
+     "appeared suddenly",
+     "suddenly showed up",
+     "showed up suddenly"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1340,
+  "ko": "그는 누군가 비밀에 대해 묻더라도 아무에게도 말하지 않겠다고 약속했어요.",
+  "en": [
+   "He promised",
+   "not to tell anyone",
+   "about the secret,",
+   "even if someone asked him."
+  ],
+  "kc": [
+   "그는 약속했어요",
+   "아무에게도 말하지 않겠다고",
+   "비밀에 대해",
+   "누군가 그에게 묻더라도"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "promised not to tell",
+    "promise not to + 동사원형",
+    "~하지 않겠다고 약속하다. not은 to 앞에 둔다",
+    0,
+    [
+     "promised he wouldn't tell",
+     "promised that he wouldn't tell"
+    ]
+   ],
+   [
+    "even if",
+    "even if",
+    "~일지라도, ~하더라도",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1424,
+  "ko": "소설이 베스트셀러가 된 그 작가는 행사에서 연설을 하고 있어요.",
+  "en": [
+   "The writer",
+   "whose novel became a bestseller",
+   "is giving a speech",
+   "at the event."
+  ],
+  "kc": [
+   "그 작가는",
+   "그의 소설이 베스트셀러가 된",
+   "연설을 하고 있어요",
+   "행사에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose novel became",
+    "whose + 명사",
+    "(그 사람)의 ~가 …한. 앞의 사람을 꾸미는 소유격 관계대명사",
+    0,
+    [
+     "whose novel has become"
+    ]
+   ],
+   [
+    "giving a speech",
+    "give a speech",
+    "연설을 하다",
+    0,
+    [
+     "making a speech",
+     "delivering a speech"
+    ]
+   ]
+  ]
+ }
+]

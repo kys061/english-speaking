@@ -1,0 +1,829 @@
+[
+ {
+  "no": 1,
+  "t": 84,
+  "ko": "오늘 할 수 있는 일을 내일로 미루지 마세요.",
+  "en": [
+   "Don't put off",
+   "until tomorrow",
+   "what you can do today."
+  ],
+  "kc": [
+   "미루지 마세요",
+   "내일로",
+   "오늘 할 수 있는 일을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "put off",
+    "put off",
+    "~을 미루다",
+    1,
+    [
+     "postpone",
+     "delay",
+     "leave"
+    ]
+   ],
+   [
+    "what you can do",
+    "what you can do",
+    "당신이 할 수 있는 일. 여기서 what은 '~하는 것'",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 149,
+  "ko": "업무와 관련하여 문제가 있으면 저에게 전화하세요.",
+  "en": [
+   "Call me",
+   "if you have any problems",
+   "regarding your work."
+  ],
+  "kc": [
+   "저에게 전화하세요",
+   "문제가 있으면",
+   "업무와 관련하여"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "have any problems",
+    "have any problems",
+    "(무엇이든) 문제가 있다",
+    0,
+    [
+     "have any issues",
+     "have a problem",
+     "have problems"
+    ]
+   ],
+   [
+    "regarding your work",
+    "regarding",
+    "~에 관하여, ~에 대해",
+    1,
+    [
+     "concerning your work",
+     "with regard to your work",
+     "with your work",
+     "related to your work"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 218,
+  "ko": "짧은 휴식을 취하는 것은 집중력을 향상시키고, 스트레스를 줄일 수 있어요.",
+  "en": [
+   "Taking a short break",
+   "can improve concentration",
+   "and reduce stress."
+  ],
+  "kc": [
+   "짧은 휴식을 취하는 것은",
+   "집중력을 향상시키고",
+   "스트레스를 줄일 수 있어요."
+  ],
+  "ov": {
+   "1": {
+    "1": "집중력을 향상시킬 수 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "Taking a short break",
+    "take a break",
+    "휴식을 취하다. 문장 맨 앞의 Taking은 '취하는 것은'",
+    0,
+    [
+     "Having a short break",
+     "Taking short breaks",
+     "Taking a short rest"
+    ]
+   ],
+   [
+    "improve concentration",
+    "improve concentration",
+    "집중력을 향상시키다",
+    0,
+    [
+     "boost concentration",
+     "enhance concentration",
+     "improve focus",
+     "improve your concentration"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 298,
+  "ko": "스트레스 관리 방법을 배우면 더 행복하고 건강한 삶을 살 수 있어요.",
+  "en": [
+   "If you learn",
+   "how to manage stress,",
+   "you can live",
+   "a happier and healthier life."
+  ],
+  "kc": [
+   "당신이 배운다면",
+   "스트레스 관리 방법을",
+   "살 수 있어요",
+   "더 행복하고 건강한 삶을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "how to manage stress",
+    "how to ~",
+    "~하는 방법. manage stress는 '스트레스를 관리하다'",
+    0,
+    [
+     "how to handle stress",
+     "how to deal with stress",
+     "how to cope with stress"
+    ]
+   ],
+   [
+    "a happier and healthier life",
+    "live a ~ life",
+    "~한 삶을 살다",
+    0,
+    [
+     "a happier, healthier life"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 389,
+  "ko": "여기서 공항까지 가는 데 보통 얼마나 걸리나요?",
+  "en": [
+   "How long does it usually take",
+   "to get to the airport",
+   "from here?"
+  ],
+  "kc": [
+   "보통 얼마나 걸리나요?",
+   "공항까지 가는 데",
+   "여기서"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "How long does it",
+    "How long does it take ~?",
+    "~하는 데 얼마나 걸리나요?",
+    1,
+    [
+     "How much time does it"
+    ]
+   ],
+   [
+    "get to the airport",
+    "get to ~",
+    "~에 도착하다, ~까지 가다",
+    0,
+    [
+     "go to the airport",
+     "reach the airport"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 464,
+  "ko": "기상 악화로 인해 우리 비행기의 출발이 지연되어 죄송합니다.",
+  "en": [
+   "We are sorry for the delay",
+   "in our flight's departure",
+   "due to bad weather."
+  ],
+  "kc": [
+   "지연되어 죄송합니다",
+   "우리 비행기의 출발이",
+   "기상 악화로 인해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "sorry for the delay",
+    "sorry for ~",
+    "~에 대해 죄송한",
+    0,
+    [
+     "sorry about the delay"
+    ]
+   ],
+   [
+    "due to bad weather",
+    "due to + 명사",
+    "~ 때문에 / ~로 인해",
+    1,
+    [
+     "because of bad weather",
+     "owing to bad weather",
+     "due to the bad weather",
+     "because of the bad weather"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 544,
+  "ko": "불편하시더라도, 비행기가 완전히 멈출 때까지 앉아 계세요.",
+  "en": [
+   "Even if you are uncomfortable,",
+   "please stay seated",
+   "until the plane stops completely."
+  ],
+  "kc": [
+   "불편하시더라도",
+   "앉아 계세요",
+   "비행기가 완전히 멈출 때까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Even if",
+    "even if ~",
+    "비록 ~하더라도",
+    1,
+    []
+   ],
+   [
+    "stay seated",
+    "stay seated",
+    "자리에 앉은 채로 있다",
+    0,
+    [
+     "remain seated",
+     "stay in your seat",
+     "remain in your seat"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 632,
+  "ko": "비행기에서 내릴 때 모든 소지품을 챙기는 것을 잊지 마세요.",
+  "en": [
+   "Don't forget to take",
+   "all your belongings",
+   "when you get off the plane."
+  ],
+  "kc": [
+   "잊지 마세요",
+   "모든 소지품을 챙기는 것을",
+   "비행기에서 내릴 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "forget to take",
+    "forget to ~",
+    "(앞으로) ~할 것을 잊다. forget -ing는 '(전에) ~한 것을 잊다'",
+    0,
+    [
+     "forget to bring"
+    ]
+   ],
+   [
+    "all your belongings",
+    "belongings",
+    "소지품, 개인 물건",
+    1,
+    [
+     "all of your belongings",
+     "all your things"
+    ]
+   ],
+   [
+    "get off",
+    "get off",
+    "~에서 내리다",
+    1,
+    [
+     "exit",
+     "leave"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 705,
+  "ko": "우리는 작은 오두막에 머물렀는데, 그것은 산으로 둘러싸여 있었어요.",
+  "en": [
+   "We stayed at a small cottage,",
+   "which was surrounded",
+   "by mountains."
+  ],
+  "kc": [
+   "우리는 작은 오두막에 머물렀는데",
+   "그것은 둘러싸여 있었어요",
+   "산으로"
+  ],
+  "ov": {
+   "0": {
+    "0": "우리는 작은 오두막에 머물렀어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "stayed at",
+    "stay at ~",
+    "~에 머물다, 묵다",
+    0,
+    [
+     "stayed in"
+    ]
+   ],
+   [
+    "was surrounded by",
+    "surround",
+    "~을 둘러싸다. be surrounded by는 '~로 둘러싸여 있다'",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 786,
+  "ko": "이 일이 저와 잘 맞지 않아서 다른 회사로 옮길까 생각 중이에요.",
+  "en": [
+   "I'm thinking of moving",
+   "to another company",
+   "because this job isn't a good fit for me."
+  ],
+  "kc": [
+   "나는 옮길까 생각 중이에요",
+   "다른 회사로",
+   "이 일이 나와 잘 맞지 않아서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "thinking of moving",
+    "think of + 명사/동명사",
+    "~을 생각하다 / ~할까 생각하다",
+    1,
+    [
+     "thinking about moving",
+     "considering moving"
+    ]
+   ],
+   [
+    "a good fit for",
+    "a good fit for ~",
+    "~에게 잘 맞는 것",
+    0,
+    [
+     "a good match for",
+     "right for",
+     "suitable for",
+     "the right fit for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 868,
+  "ko": "솔직히, 나는 전공을 선택할 때 실수를 한 것 같아요.",
+  "en": [
+   "To be honest,",
+   "I think I made a mistake",
+   "when choosing my major."
+  ],
+  "kc": [
+   "솔직히",
+   "나는 실수를 한 것 같아요",
+   "전공을 선택할 때"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To be honest",
+    "To be honest",
+    "솔직히 말하면",
+    1,
+    [
+     "Honestly",
+     "Frankly",
+     "To tell the truth",
+     "Honestly speaking"
+    ]
+   ],
+   [
+    "made a mistake",
+    "make a mistake",
+    "실수하다",
+    1,
+    []
+   ],
+   [
+    "when choosing",
+    "when -ing",
+    "~할 때. 여기서는 when I chose와 같은 뜻",
+    0,
+    [
+     "when I chose",
+     "when I was choosing"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 944,
+  "ko": "그 당시에, 나는 너무 어렸고, 정확히 내가 뭘 하고 싶은지 알지 못했어요.",
+  "en": [
+   "At the time,",
+   "I was too young",
+   "and didn't know exactly",
+   "what I wanted to do."
+  ],
+  "kc": [
+   "그 당시에",
+   "나는 너무 어렸고",
+   "정확히 알지 못했어요",
+   "내가 뭘 하고 싶은지"
+  ],
+  "ov": {
+   "1": {
+    "1": "나는 너무 어렸어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "At the time",
+    "at the time",
+    "그 당시에",
+    0,
+    [
+     "At that time",
+     "Back then"
+    ]
+   ],
+   [
+    "what I wanted to do",
+    "what + 주어 + 동사",
+    "'무엇을 ~하는지'. 문장의 일부로 쓸 때는 what did I want to do가 아니라 what I wanted to do로 쓴다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1038,
+  "ko": "나이가 들면서, 나에게 진정으로 중요한 것이 무엇인지 조금씩 이해하기 시작했어요.",
+  "en": [
+   "As I got older,",
+   "I slowly began to understand",
+   "what truly mattered to me."
+  ],
+  "kc": [
+   "나이가 들면서",
+   "나는 조금씩 이해하기 시작했어요",
+   "나에게 진정으로 중요한 것이 무엇인지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As I got older",
+    "as I get older",
+    "나이가 들면서. as는 '~하면서, ~함에 따라'",
+    0,
+    [
+     "As I grew older"
+    ]
+   ],
+   [
+    "what truly mattered to",
+    "matter to ~",
+    "~에게 중요하다. 여기서 matter는 동사",
+    0,
+    [
+     "what really mattered to",
+     "what was truly important to",
+     "what was really important to",
+     "what truly matters to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1122,
+  "ko": "내가 무엇을 잘할 수 있는지 알고 있기 때문에 아직 늦지 않았어요.",
+  "en": [
+   "It's not too late",
+   "because I know",
+   "what I can do well."
+  ],
+  "kc": [
+   "아직 늦지 않았어요",
+   "알고 있기 때문에",
+   "내가 무엇을 잘할 수 있는지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "not too late",
+    "It's not too late",
+    "아직 늦지 않았다. 뒤에 to ~를 붙이면 '~하기에 아직 늦지 않았다'",
+    0,
+    [
+     "still not too late"
+    ]
+   ],
+   [
+    "what I can do well",
+    "what I can do well",
+    "내가 잘할 수 있는 것",
+    0,
+    [
+     "what I'm good at",
+     "what I do well"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1194,
+  "ko": "강의가 항상 인기 있는 그 교수는 심리학을 연구했어요.",
+  "en": [
+   "The professor,",
+   "whose lectures are always popular,",
+   "researched psychology."
+  ],
+  "kc": [
+   "교수는",
+   "그의 강의가 항상 인기 있는",
+   "심리학을 연구했어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose lectures are",
+    "whose + 명사",
+    "앞에 나온 사람을 받아 '그 사람의 ~'",
+    0,
+    []
+   ],
+   [
+    "researched psychology",
+    "research",
+    "~을 연구하다",
+    0,
+    [
+     "studied psychology",
+     "did research on psychology",
+     "did research in psychology"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1274,
+  "ko": "나는 카페인을 줄이려고 노력하고 있어서, 오후에는 허브 차로 바꿀 거예요.",
+  "en": [
+   "I've been trying",
+   "to cut back on caffeine,",
+   "so I'll switch to herbal tea",
+   "in the afternoons."
+  ],
+  "kc": [
+   "나는 노력하고 있어서",
+   "카페인을 줄이려고",
+   "허브 차로 바꿀 거예요",
+   "오후에는"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 노력하고 있어요"
+   },
+   "1": {
+    "0": "나는 노력하고 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "cut back on",
+    "cut back on",
+    "~을 줄이다",
+    1,
+    [
+     "cut down on",
+     "reduce"
+    ]
+   ],
+   [
+    "switch to",
+    "switch to",
+    "~로 바꾸다",
+    1,
+    [
+     "change to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1372,
+  "ko": "이번 주말에 커피 한잔하자. 우리 마지막으로 만난 지 오래된 것 같아.",
+  "en": [
+   "Let's have a cup of coffee",
+   "this weekend.",
+   "I think it's been a long time",
+   "since we last met."
+  ],
+  "kc": [
+   "커피 한 잔 하자",
+   "이번 주말에.",
+   "오래 된 것 같아",
+   "우리가 마지막으로 만난 지."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "it's been a long time",
+    "it's been a long time",
+    "오래되었다, 시간이 많이 지났다",
+    0,
+    [
+     "it's been a while",
+     "it's been ages",
+     "it has been a long time",
+     "it's been so long",
+     "it has been a while"
+    ]
+   ],
+   [
+    "since we last met",
+    "since",
+    "~이후로 / ~한 이래로",
+    1,
+    [
+     "since we last saw each other",
+     "since the last time we met"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1470,
+  "ko": "이 재킷은 제 남동생의 것이니, 빌리기 전에 그에게 물어보세요.",
+  "en": [
+   "This jacket belongs to my brother,",
+   "so please ask him",
+   "before you borrow it."
+  ],
+  "kc": [
+   "이 재킷은 제 남동생의 것이니",
+   "그에게 물어보세요",
+   "빌리기 전에"
+  ],
+  "ov": {
+   "0": {
+    "0": "이 재킷은 제 남동생의 거예요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "belongs to my brother",
+    "belong to",
+    "~에 속하다. 물건이 주어이면 '~의 것이다'",
+    1,
+    [
+     "is my brother's"
+    ]
+   ],
+   [
+    "before you borrow",
+    "borrow",
+    "(남에게서) 빌리다. lend는 '빌려주다'",
+    0,
+    [
+     "before borrowing"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1554,
+  "ko": "그들은 다투거나 서로를 비난하지 않고 문제를 해결했어요.",
+  "en": [
+   "They solved the problem",
+   "without arguing",
+   "or blaming each other."
+  ],
+  "kc": [
+   "그들은 문제를 해결했어요",
+   "다투거나",
+   "서로를 비난하지 않고"
+  ],
+  "ov": {
+   "1": {
+    "1": "다투지 않고"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "without arguing",
+    "without -ing",
+    "~하지 않고. 뒤의 blaming에도 함께 걸린다",
+    0,
+    [
+     "without fighting",
+     "without quarreling"
+    ]
+   ],
+   [
+    "each other",
+    "each other",
+    "서로",
+    1,
+    [
+     "one another"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1629,
+  "ko": "아무도 내일 무슨 일이 일어날지 모르니, 오늘 우리가 할 수 있는 일에 집중해요.",
+  "en": [
+   "No one knows",
+   "what will happen tomorrow,",
+   "so let's focus",
+   "on what we can do today."
+  ],
+  "kc": [
+   "아무도 몰라요",
+   "내일 무슨 일이 일어날지",
+   "그러니 집중해요",
+   "오늘 우리가 할 수 있는 일에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No one knows",
+    "no one",
+    "아무도 ~않다. 단수로 취급해 know가 아니라 knows",
+    1,
+    [
+     "Nobody knows"
+    ]
+   ],
+   [
+    "focus on",
+    "focus on",
+    "~에 집중하다",
+    0,
+    [
+     "concentrate on"
+    ]
+   ]
+  ]
+ }
+]

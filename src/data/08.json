@@ -1,0 +1,1275 @@
+[
+ {
+  "no": 1,
+  "t": 20,
+  "ko": "나는 지금 출근하니까, 점심시간에 전화할게요.",
+  "en": [
+   "I'm off to work now,",
+   "so I'll call you",
+   "during my lunch break."
+  ],
+  "kc": [
+   "나는 지금 출근하니까",
+   "전화할게요",
+   "점심시간에"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 지금 출근해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "I'm off to work",
+    "be off to ~",
+    "~로 떠나다, ~하러 가다. I'm off to work는 집을 나서며 하는 말이다",
+    0,
+    [
+     "I'm going to work",
+     "I'm heading to work",
+     "I'm leaving for work"
+    ]
+   ],
+   [
+    "during my lunch break",
+    "during one's lunch break",
+    "점심시간에",
+    0,
+    [
+     "on my lunch break",
+     "during my lunch hour",
+     "at lunchtime",
+     "during lunch",
+     "during lunchtime"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 94,
+  "ko": "당신이 스페인을 떠난 지 오랜 시간이 지났지만, 스페인어 실력은 전혀 녹슬지 않았군요.",
+  "en": [
+   "It's been a long time",
+   "since you left Spain,",
+   "but your Spanish is not rusty at all."
+  ],
+  "kc": [
+   "오랜 시간이 지났지만",
+   "당신이 스페인을 떠난지",
+   "스페인어 실력은 전혀 녹슬지 않았군요."
+  ],
+  "ov": {
+   "0": {
+    "0": "오랜 시간이 지났어요"
+   },
+   "1": {
+    "0": "오랜 시간이 지났어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "It's been a long time",
+    "It's been a long time since ~",
+    "~한 지 오래되었다. since 뒤에는 과거형을 쓴다",
+    0,
+    [
+     "It has been a long time",
+     "It's been a long while",
+     "It's been ages",
+     "A long time has passed"
+    ]
+   ],
+   [
+    "not rusty at all",
+    "not ~ at all / rusty",
+    "전혀 ~ 않다 / 녹슨, 실력이 예전만 못한",
+    0,
+    [
+     "not at all rusty"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 180,
+  "ko": "그 콘서트가 너무 인기가 많아서 모든 티켓이 단 10분 만에 매진되었어요.",
+  "en": [
+   "All the tickets were sold out",
+   "in just 10 minutes",
+   "because the concert was so popular."
+  ],
+  "kc": [
+   "모든 티켓이 매진되었어요",
+   "단 10분 만에",
+   "그 콘서트가 너무 인기가 많아서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "were sold out",
+    "be sold out",
+    "매진되다, 다 팔리다",
+    0,
+    [
+     "sold out"
+    ]
+   ],
+   [
+    "in just 10 minutes",
+    "in just + 시간",
+    "단 ~ 만에",
+    0,
+    [
+     "in only 10 minutes",
+     "within just 10 minutes"
+    ]
+   ],
+   [
+    "so popular",
+    "popular",
+    "인기가 많은",
+    0,
+    [
+     "very popular",
+     "really popular"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 266,
+  "ko": "그는 쉬지도 않고 30분 동안 전화로 이야기하고 있어요.",
+  "en": [
+   "He's been talking",
+   "on the phone",
+   "for half an hour",
+   "without taking a break."
+  ],
+  "kc": [
+   "그는 이야기하고 있어요",
+   "전화로",
+   "30분 동안",
+   "쉬지도 않고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "He's been talking",
+    "have been -ing",
+    "(전부터 지금까지) 계속 ~하고 있다. He's는 He has를 줄인 말",
+    0,
+    [
+     "He has been talking"
+    ]
+   ],
+   [
+    "without taking a break",
+    "without -ing / take a break",
+    "~하지 않고 / 쉬다",
+    0,
+    [
+     "without a break",
+     "without stopping"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 352,
+  "ko": "두 달 전에 말다툼을 한 이후로 우리는 한 번도 서로를 본 적이 없어요.",
+  "en": [
+   "We haven't seen each other",
+   "since we argued",
+   "two months ago."
+  ],
+  "kc": [
+   "우리는 서로를 본 적이 없어요",
+   "말다툼을 한 이후로",
+   "두 달 전에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "haven't seen each other",
+    "haven't p.p. … since ~",
+    "~한 이후로 …한 적이 없다 / each other는 '서로'",
+    0,
+    []
+   ],
+   [
+    "since we argued",
+    "since + 주어 + 과거형 / argue",
+    "~한 이후로 / 말다툼하다",
+    0,
+    [
+     "since we had an argument",
+     "since we had a fight",
+     "since we fought",
+     "since our argument",
+     "since we quarreled"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 425,
+  "ko": "운전 대신 지하철을 타면 시간과 돈을 모두 절약할 수 있습니다.",
+  "en": [
+   "If you take the subway",
+   "instead of driving,",
+   "you'll save",
+   "both time and money."
+  ],
+  "kc": [
+   "지하철을 타면",
+   "운전 대신",
+   "절약할 수 있습니다",
+   "시간과 돈을 모두"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "instead of driving",
+    "instead of -ing",
+    "~하는 대신에. of 뒤라서 -ing",
+    0,
+    [
+     "rather than driving"
+    ]
+   ],
+   [
+    "both time and money",
+    "both A and B",
+    "A와 B 둘 다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 516,
+  "ko": "내 차가 고속도로에서 고장 나서 도움을 요청해야 했어요.",
+  "en": [
+   "My car broke down",
+   "on the highway,",
+   "so I had to ask for help."
+  ],
+  "kc": [
+   "내 차가 고장 나서",
+   "고속도로에서",
+   "도움을 요청해야 했어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "내 차가 고장 났어요"
+   },
+   "1": {
+    "0": "내 차가 고장 났어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "broke down",
+    "break down",
+    "(차나 기계가) 고장 나다. break의 과거형은 broke",
+    0,
+    [
+     "stopped working"
+    ]
+   ],
+   [
+    "had to ask for help",
+    "have to ~ / ask for help",
+    "~해야 하다 / 도움을 요청하다",
+    0,
+    [
+     "had to call for help",
+     "had to request help"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 592,
+  "ko": "일찍 출발했음에도 불구하고, 우리는 교통 체증으로 인해 늦게 도착했어요.",
+  "en": [
+   "Even though we left early,",
+   "we arrived late",
+   "due to traffic."
+  ],
+  "kc": [
+   "일찍 출발했음에도 불구하고",
+   "우리는 늦게 도착했어요",
+   "교통 체증으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Even though we left early",
+    "even though + 주어 + 동사",
+    "~했는데도, 비록 ~이지만",
+    0,
+    [
+     "Although we left early",
+     "Though we left early",
+     "Despite leaving early"
+    ]
+   ],
+   [
+    "due to traffic",
+    "due to + 명사",
+    "~ 때문에",
+    0,
+    [
+     "because of traffic",
+     "because of the traffic",
+     "due to the traffic",
+     "due to a traffic jam",
+     "because of a traffic jam"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 670,
+  "ko": "다음 주에 내가 휴가 가 있는 동안 내 강아지를 돌봐줄 수 있어요?",
+  "en": [
+   "Can you take care of my dog",
+   "while I'm on vacation",
+   "next week?"
+  ],
+  "kc": [
+   "내 강아지를 돌봐줄 수 있어요?",
+   "내가 휴가 가 있는 동안",
+   "다음 주에"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "take care of",
+    "take care of ~",
+    "~을 돌보다",
+    0,
+    [
+     "look after",
+     "care for",
+     "watch"
+    ]
+   ],
+   [
+    "on vacation",
+    "on vacation",
+    "휴가 중인",
+    0,
+    [
+     "on holiday",
+     "away on vacation"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 746,
+  "ko": "우리가 동물 보호소에서 입양한 강아지가 우리 집에 잘 적응하고 있어요.",
+  "en": [
+   "The dog that we adopted",
+   "from the animal shelter",
+   "is adjusting well",
+   "to our home."
+  ],
+  "kc": [
+   "우리가 입양한 강아지가",
+   "동물 보호소에서",
+   "잘 적응하고 있어요",
+   "우리 집에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "that we adopted from",
+    "명사 + that + 주어 + 동사 / adopt",
+    "~가 …한 (명사) / 입양하다",
+    0,
+    [
+     "we adopted from",
+     "which we adopted from"
+    ]
+   ],
+   [
+    "is adjusting well to",
+    "adjust to ~",
+    "~에 적응하다",
+    0,
+    [
+     "is adapting well to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 842,
+  "ko": "우리 회사는 작년부터 심각한 재정 위기에 직면해 있습니다.",
+  "en": [
+   "Our company has been facing",
+   "a serious financial crisis",
+   "since last year."
+  ],
+  "kc": [
+   "우리 회사는 직면해 있습니다",
+   "심각한 재정 위기에",
+   "작년부터"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "has been facing",
+    "have been -ing / face",
+    "(전부터 지금까지) 계속 ~하고 있다 / (어려움에) 직면하다",
+    0,
+    [
+     "has faced",
+     "has been in",
+     "has been going through"
+    ]
+   ],
+   [
+    "financial crisis",
+    "financial crisis",
+    "재정 위기, 금융 위기",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 926,
+  "ko": "그것을 미리 알았다면, 나는 그 계획을 취소했을 것입니다.",
+  "en": [
+   "If I had known that",
+   "in advance,",
+   "I would have canceled",
+   "the plan."
+  ],
+  "kc": [
+   "그것을 알았다면",
+   "미리",
+   "나는 취소했을 것입니다",
+   "그 계획을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "If I had known",
+    "if + 주어 + had p.p.",
+    "(과거에) ~했다면. 실제로는 몰랐다는 뜻이 들어 있다",
+    0,
+    [
+     "Had I known"
+    ]
+   ],
+   [
+    "in advance",
+    "in advance",
+    "미리",
+    0,
+    [
+     "beforehand",
+     "ahead of time",
+     "earlier"
+    ]
+   ],
+   [
+    "would have canceled",
+    "would have p.p.",
+    "~했을 것이다. 실제로는 하지 않았다는 뜻이 들어 있다",
+    0,
+    [
+     "would have cancelled",
+     "would have called off"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1011,
+  "ko": "당신이 느끼기에, 작년에 비해 실업률이 얼마나 높은가요?",
+  "en": [
+   "As you feel,",
+   "how high is the unemployment rate",
+   "compared to last year?"
+  ],
+  "kc": [
+   "당신이 느끼기에",
+   "실업률이 얼마나 높은가요?",
+   "작년에 비해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "unemployment rate",
+    "unemployment rate",
+    "실업률. rate는 '비율'",
+    0,
+    [
+     "jobless rate"
+    ]
+   ],
+   [
+    "compared to",
+    "compared to ~",
+    "~에 비해, ~와 비교하면",
+    0,
+    [
+     "compared with",
+     "in comparison with",
+     "in comparison to"
+    ]
+   ]
+  ],
+  "note": "As you feel은 '당신이 느끼기에'라는 뜻으로 쓰지 않습니다. In your opinion, how high is the unemployment rate compared to last year?처럼 말합니다.",
+  "alt": [
+   "In your opinion, how high is the unemployment rate compared to last year?"
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1088,
+  "ko": "회사는 직원의 급여를 10퍼센트 인상했어요.",
+  "en": [
+   "The company raised",
+   "the employee's salary",
+   "by 10 percent."
+  ],
+  "kc": [
+   "회사는 인상했어요",
+   "그 직원의 급여를",
+   "10퍼센트"
+  ],
+  "ov": {
+   "1": {
+    "1": "직원의 급여를"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "raised the employee's salary",
+    "raise one's salary",
+    "급여를 올리다. 저절로 '오르다'는 rise. 직원이 여러 명이면 employees' salaries",
+    0,
+    [
+     "increased the employee's salary",
+     "raised employees' salaries",
+     "raised its employees' salaries",
+     "raised the employees' salaries",
+     "increased employees' salaries"
+    ]
+   ],
+   [
+    "by 10 percent",
+    "by + 수치",
+    "~만큼. 늘거나 줄어든 폭을 나타낸다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1158,
+  "ko": "나는 그 회사와 계약 기간을 여러 번 연장했어요.",
+  "en": [
+   "I have extended",
+   "the contract period",
+   "with the company",
+   "several times."
+  ],
+  "kc": [
+   "나는 연장했어요",
+   "계약 기간을",
+   "그 회사와",
+   "여러 번"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "extended the contract period",
+    "extend",
+    "(기간을) 연장하다. contract period는 '계약 기간'",
+    0,
+    [
+     "extended the contract term",
+     "extended the contract",
+     "extended my contract"
+    ]
+   ],
+   [
+    "several times",
+    "several times",
+    "여러 번",
+    0,
+    [
+     "many times",
+     "multiple times",
+     "a number of times"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1245,
+  "ko": "아무도 나에게 오늘 아침에 회의가 있다고 말해주지 않아서, 나는 회의를 놓쳤어요.",
+  "en": [
+   "Nobody told me",
+   "there was a meeting this morning,",
+   "so I missed it."
+  ],
+  "kc": [
+   "아무도 나에게 말해주지 않아서",
+   "아침에 회의가 있다는 걸",
+   "나는 회의를 놓쳤어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "아무도 나에게 말해주지 않았어요"
+   },
+   "1": {
+    "0": "아무도 나에게 말해주지 않았어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "Nobody told me",
+    "nobody + 동사",
+    "아무도 ~하지 않았다. nobody에 부정의 뜻이 있어 not을 또 쓰지 않는다",
+    0,
+    [
+     "No one told me"
+    ]
+   ],
+   [
+    "I missed it",
+    "miss",
+    "놓치다. 여기서는 회의에 참석하지 못했다는 뜻",
+    0,
+    [
+     "I missed the meeting"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1322,
+  "ko": "회의에서 가능한 한 빨리 요점을 파악하는 것이 중요합니다.",
+  "en": [
+   "It is important",
+   "to get to the point",
+   "as soon as possible",
+   "at the meeting."
+  ],
+  "kc": [
+   "중요합니다",
+   "요점을 파악하는 것이",
+   "가능한 한 빨리",
+   "회의에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get to the point",
+    "get to the point",
+    "본론으로 들어가다, 요점을 말하다",
+    0,
+    [
+     "grasp the point",
+     "get the point",
+     "grasp the main point",
+     "understand the main point",
+     "understand the point"
+    ]
+   ],
+   [
+    "as soon as possible",
+    "as ~ as possible",
+    "가능한 한 ~하게",
+    0,
+    [
+     "as quickly as possible",
+     "as fast as possible"
+    ]
+   ]
+  ],
+  "note": "get to the point는 '본론으로 들어가다'라는 뜻이라 우리말 '요점을 파악하다'와 다릅니다. 우리말대로 하려면 It is important to grasp the main point …라고 합니다.",
+  "alt": [
+   "It is important to grasp the main point as soon as possible at the meeting.",
+   "It is important to grasp the main point as soon as possible in the meeting."
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1408,
+  "ko": "이 문제를 다른 관점에서 살펴봅시다.",
+  "en": [
+   "Let's take a look",
+   "at this issue",
+   "from a different perspective."
+  ],
+  "kc": [
+   "살펴봅시다",
+   "이 문제를",
+   "다른 관점에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "take a look at",
+    "take a look at ~",
+    "~을 한번 보다, 살펴보다",
+    0,
+    [
+     "have a look at",
+     "look at"
+    ]
+   ],
+   [
+    "from a different perspective",
+    "from a ~ perspective",
+    "~한 관점에서",
+    0,
+    [
+     "from another perspective",
+     "from a different point of view",
+     "from a different angle",
+     "from another point of view",
+     "from a different viewpoint"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1472,
+  "ko": "그는 그의 노래가 많은 사람들에게 사랑받는 음악가입니다.",
+  "en": [
+   "He is a musician",
+   "whose songs are loved",
+   "by many people."
+  ],
+  "kc": [
+   "그는 음악가입니다",
+   "그의 노래가 사랑받는",
+   "많은 사람들에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whose songs",
+    "명사 + whose + 명사",
+    "그 사람의 ~가 …하는. whose songs 이하가 앞의 a musician을 꾸민다",
+    0,
+    []
+   ],
+   [
+    "loved by",
+    "be loved by ~",
+    "~에게 사랑받다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1542,
+  "ko": "이 책은 여러 상을 받은 유명한 작가에 의해 쓰였어요.",
+  "en": [
+   "This book was written",
+   "by a famous author",
+   "who has won several awards."
+  ],
+  "kc": [
+   "이 책은 쓰였어요",
+   "유명한 작가에 의해",
+   "여러 상을 받은"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "was written by",
+    "be written by ~",
+    "~가 쓰다. 글쓴이를 by 뒤에 밝힌다",
+    0,
+    []
+   ],
+   [
+    "has won several awards",
+    "win an award",
+    "상을 받다. win - won - won",
+    0,
+    [
+     "has won multiple awards",
+     "has won many awards",
+     "has received several awards"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1619,
+  "ko": "아침에 일찍 일어나는 건 힘들어요, 특히 겨울에는요.",
+  "en": [
+   "It's hard to wake up",
+   "early in the morning,",
+   "especially during winter."
+  ],
+  "kc": [
+   "일어나는 건 힘들어요",
+   "아침 일찍",
+   "특히 겨울에는요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It's hard to wake up",
+    "It's hard to ~",
+    "~하는 것은 힘들다. 앞의 It은 뒤의 to wake up ~을 대신한다",
+    0,
+    [
+     "It's difficult to wake up",
+     "It's hard to get up",
+     "It's difficult to get up"
+    ]
+   ],
+   [
+    "especially during winter",
+    "especially",
+    "특히",
+    0,
+    [
+     "especially in winter",
+     "especially in the winter",
+     "particularly in winter",
+     "especially during the winter"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1696,
+  "ko": "내 쌍둥이 동생이 마치 다른 사람이 된 것처럼 평소와는 조금 다르게 보여요.",
+  "en": [
+   "My twin brother looks a little different",
+   "than usual,",
+   "as if he's become a different person."
+  ],
+  "kc": [
+   "내 쌍둥이 동생이 조금 다르게 보여요",
+   "평소와는",
+   "마치 다른 사람이 된 것처럼"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "looks a little different",
+    "look + 형용사",
+    "~해 보이다",
+    0,
+    [
+     "looks a bit different",
+     "looks slightly different",
+     "seems a little different"
+    ]
+   ],
+   [
+    "as if he's become",
+    "as if + 주어 + 동사",
+    "마치 ~인 것처럼. 여기의 he's는 he has를 줄인 말",
+    0,
+    [
+     "as if he has become",
+     "as though he's become",
+     "like he's become",
+     "as though he has become",
+     "like he has become"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1783,
+  "ko": "무슨 일이 있어도, 나는 절대 내 꿈을 포기하지 않을 거예요.",
+  "en": [
+   "No matter what happens,",
+   "I'll never give up",
+   "on my dreams."
+  ],
+  "kc": [
+   "무슨 일이 있어도",
+   "나는 절대 포기하지 않을 거예요",
+   "내 꿈을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No matter what happens",
+    "no matter what ~",
+    "무엇이 ~하더라도. No matter what happens는 '무슨 일이 있어도'",
+    0,
+    [
+     "Whatever happens",
+     "No matter what"
+    ]
+   ],
+   [
+    "give up on",
+    "give up on ~",
+    "~을 포기하다",
+    0,
+    [
+     "give up"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1856,
+  "ko": "아이들은 이번 토요일에 박물관에 가는 것을 기대하고 있어요.",
+  "en": [
+   "The children are looking forward to going",
+   "to the museum",
+   "this Saturday."
+  ],
+  "kc": [
+   "아이들은 가는 것을 기대하고 있어요",
+   "박물관에",
+   "이번주 토요일에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "looking forward to going",
+    "look forward to -ing",
+    "~하기를 기대하다, 고대하다. 이 to 뒤에는 동사원형이 아니라 -ing나 명사가 온다",
+    0,
+    [
+     "excited about going",
+     "excited to go"
+    ]
+   ],
+   [
+    "this Saturday",
+    "this + 요일",
+    "이번 ~요일에. this 앞에는 on을 쓰지 않는다",
+    0,
+    [
+     "this coming Saturday"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 1934,
+  "ko": "우리 둘 다 같은 행사에 갈 거니까 같이 차를 타는 게 좋겠어요.",
+  "en": [
+   "We'd better ride a car together",
+   "because we're both going",
+   "to the same event."
+  ],
+  "kc": [
+   "같이 차를 타는 게 좋겠어요",
+   "우리 둘 다 가기 때문에",
+   "같은 행사에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "We'd better ride a car",
+    "had better + 동사원형",
+    "~하는 게 좋겠다. should보다 강한 말이다. We'd는 We had를 줄인 말",
+    0,
+    [
+     "We had better ride a car",
+     "We should ride a car",
+     "We'd better ride",
+     "We should ride",
+     "We should go by car"
+    ]
+   ],
+   [
+    "we're both going",
+    "both",
+    "둘 다. be동사가 있으면 그 뒤에 온다",
+    0,
+    [
+     "both of us are going"
+    ]
+   ]
+  ],
+  "note": "차를 함께 타고 간다는 뜻으로 ride a car는 잘 쓰지 않습니다. We'd better ride together because …처럼 a car를 빼면 자연스럽습니다.",
+  "alt": [
+   "We'd better ride together because we're both going to the same event."
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2014,
+  "ko": "최근에 개봉한 영화 봤어요? 재미있다고 들었어요.",
+  "en": [
+   "Did you see the movie",
+   "that was released recently?",
+   "I heard it was fun."
+  ],
+  "kc": [
+   "영화 봤어요?",
+   "최근에 개봉한",
+   "재미있다고 들었어요."
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "was released recently",
+    "be released",
+    "(영화가) 개봉하다, (음반·제품이) 나오다",
+    0,
+    [
+     "was recently released",
+     "came out recently",
+     "recently came out"
+    ]
+   ],
+   [
+    "I heard it was",
+    "I heard (that) ~",
+    "~라고 들었어요",
+    0,
+    [
+     "I heard that it was",
+     "I heard it's",
+     "I heard that it's"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2087,
+  "ko": "최근 몇 년 동안 본 영화 중 가장 흥미로웠어요.",
+  "en": [
+   "It was the most interesting movie",
+   "I've seen",
+   "in recent years."
+  ],
+  "kc": [
+   "가장 흥미로운 영화였어요",
+   "내가 본",
+   "최근 몇 년 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "the most interesting movie",
+    "the most + 형용사 + 명사 + (that) I've seen",
+    "내가 본 것 중 가장 ~한 …",
+    0,
+    [
+     "the most interesting film"
+    ]
+   ],
+   [
+    "in recent years",
+    "in recent years",
+    "최근 몇 년 동안",
+    0,
+    [
+     "in the past few years",
+     "in the last few years",
+     "over the past few years"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2161,
+  "ko": "우리는 비타민 보조제를 먹는 것보다 신선한 과일을 먹는 것을 더 좋아해요.",
+  "en": [
+   "We prefer",
+   "eating fresh fruits",
+   "to taking vitamin supplements."
+  ],
+  "kc": [
+   "우리는 더 좋아해요",
+   "신선한 과일을 먹는 것을",
+   "비타민 보조제를 먹는 것보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "prefer eating fresh fruits",
+    "prefer A to B",
+    "B보다 A를 더 좋아하다. '~보다' 자리에 than이 아니라 to를 쓴다",
+    0,
+    [
+     "prefer eating fresh fruit"
+    ]
+   ],
+   [
+    "taking vitamin supplements",
+    "take + 약·영양제",
+    "(약이나 영양제를) 먹다. 보통 eat이 아니라 take를 쓴다",
+    0,
+    [
+     "taking vitamins",
+     "taking vitamin pills"
+    ]
+   ]
+  ],
+  "note": "과일을 통틀어 말할 때 fruit은 보통 셀 수 없는 명사로 씁니다. We prefer eating fresh fruit to taking vitamin supplements.가 자연스럽습니다.",
+  "alt": [
+   "We prefer eating fresh fruit to taking vitamin supplements."
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2236,
+  "ko": "모든 온라인 리뷰가 신뢰할 만한 것은 아니니까, 여러 출처를 확인하는 것이 좋아요.",
+  "en": [
+   "Not all online reviews are trustworthy,",
+   "so it's good",
+   "to check multiple sources."
+  ],
+  "kc": [
+   "모든 온라인 리뷰가 신뢰할 만한 것은 아니니까",
+   "좋아요",
+   "여러 출처를 확인하는 것이"
+  ],
+  "ov": {
+   "0": {
+    "0": "모든 온라인 리뷰가 신뢰할 만한 것은 아니에요"
+   },
+   "1": {
+    "1": "그것은 좋아요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "Not all online reviews",
+    "not all ~",
+    "모든 ~가 …인 것은 아니다",
+    0,
+    []
+   ],
+   [
+    "trustworthy",
+    "trustworthy",
+    "신뢰할 만한, 믿을 수 있는",
+    0,
+    [
+     "reliable",
+     "credible"
+    ]
+   ],
+   [
+    "multiple sources",
+    "multiple",
+    "여러, 다수의",
+    0,
+    [
+     "several sources",
+     "various sources",
+     "many sources",
+     "different sources"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2326,
+  "ko": "회사의 많은 직원들이 매출을 향상시키기 위해 노력하고 있어요.",
+  "en": [
+   "Many employees of the company",
+   "are trying",
+   "to improve their sales."
+  ],
+  "kc": [
+   "회사의 많은 직원들이",
+   "노력하고 있어요",
+   "매출의 향상을 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Many employees of",
+    "many + 복수명사",
+    "많은 ~. of the company는 '회사의'",
+    0,
+    [
+     "Many employees at",
+     "Many employees in",
+     "A lot of employees at"
+    ]
+   ],
+   [
+    "trying to improve",
+    "try to ~ / improve sales",
+    "~하려고 노력하다 / 매출을 늘리다",
+    0,
+    [
+     "trying to increase",
+     "trying to boost",
+     "working to improve",
+     "working hard to improve"
+    ]
+   ]
+  ]
+ }
+]

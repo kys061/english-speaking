@@ -1,0 +1,883 @@
+[
+ {
+  "no": 1,
+  "t": 70,
+  "ko": "그는 더 건강하게 먹고 싶어서 햄버거 대신 샐러드를 주문했어요.",
+  "en": [
+   "He ordered a salad",
+   "instead of a burger",
+   "because he wanted to eat healthier."
+  ],
+  "kc": [
+   "그는 샐러드를 주문했어요",
+   "햄버거 대신",
+   "더 건강하게 먹고 싶어서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "instead of",
+    "instead of",
+    "~ 대신에",
+    1,
+    [
+     "rather than",
+     "in place of"
+    ]
+   ],
+   [
+    "eat healthier",
+    "eat healthier",
+    "더 건강하게 먹다. 격식을 갖춘 글에서는 eat more healthily라고도 쓴다",
+    0,
+    [
+     "eat more healthily",
+     "eat healthier food"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 149,
+  "ko": "그는 이민 후 새로운 환경에 적응하기 위해 고군분투하고 있어요.",
+  "en": [
+   "He is struggling",
+   "to adapt",
+   "to the new environment",
+   "after immigrating."
+  ],
+  "kc": [
+   "그는 고군분투하고 있어요",
+   "적응하기 위해",
+   "새로운 환경에",
+   "이민 후"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is struggling",
+    "struggle",
+    "애쓰다, 힘들어하다",
+    1,
+    [
+     "has been struggling"
+    ]
+   ],
+   [
+    "adapt to",
+    "adapt to",
+    "~에 적응하다",
+    1,
+    [
+     "adjust to",
+     "get used to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 236,
+  "ko": "그녀는 2년 전에 다른 도시로 이사했지만, 우리는 계속 연락하고 있어요.",
+  "en": [
+   "She moved to another city",
+   "two years ago,",
+   "but we keep in touch."
+  ],
+  "kc": [
+   "그녀는 다른 도시로 이사했지만",
+   "2년 전에",
+   "우리는 계속 연락하고 있어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 다른 도시로 이사했어요."
+   },
+   "1": {
+    "0": "그녀는 다른 도시로 이사했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "moved to another city",
+    "move to",
+    "~로 이사하다",
+    0,
+    [
+     "moved to a different city"
+    ]
+   ],
+   [
+    "keep in touch",
+    "keep in touch",
+    "연락을 계속하다",
+    1,
+    [
+     "stay in touch",
+     "keep in contact",
+     "stay in contact",
+     "still keep in touch"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 316,
+  "ko": "나는 최소한 여덟 시간은 자야 해요, 그렇지 않으면 하루 일과를 유지할 수 없어요.",
+  "en": [
+   "I have to sleep",
+   "at least eight hours,",
+   "otherwise I can't maintain",
+   "my daily routine."
+  ],
+  "kc": [
+   "나는 자야 해요",
+   "최소한 여덟 시간은",
+   "그렇지 않으면 유지할 수 없어요",
+   "하루 일과를"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "at least",
+    "at least",
+    "최소한, 적어도",
+    0,
+    [
+     "a minimum of"
+    ]
+   ],
+   [
+    "otherwise I can't",
+    "otherwise",
+    "그렇지 않으면",
+    1,
+    [
+     "or else I can't",
+     "or I can't"
+    ]
+   ],
+   [
+    "my daily routine",
+    "daily routine",
+    "하루 일과, 날마다 되풀이하는 일",
+    0,
+    [
+     "my everyday routine"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 414,
+  "ko": "당신의 전공은 우리 회사와 관련이 없는데, 왜 우리 회사에 지원하셨나요?",
+  "en": [
+   "Your major is not related",
+   "to our company,",
+   "so why did you apply",
+   "to our company?"
+  ],
+  "kc": [
+   "당신의 전공은 관련이 없는데",
+   "우리 회사와",
+   "왜 지원하셨나요?",
+   "우리 회사에"
+  ],
+  "ov": {
+   "0": {
+    "0": "당신의 전공은 관련이 없어요."
+   },
+   "1": {
+    "0": "당신의 전공은 관련이 없어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "is not related to",
+    "be related to",
+    "~와 관련이 있다",
+    1,
+    [
+     "isn't related to",
+     "is unrelated to",
+     "has nothing to do with",
+     "is not relevant to"
+    ]
+   ],
+   [
+    "apply to",
+    "apply to",
+    "~에 지원하다 / ~에 적용되다",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 514,
+  "ko": "나는 오래 전부터 외국 회사에서 일하는 것에 관심이 있었어요.",
+  "en": [
+   "I've been interested",
+   "in working for a foreign company",
+   "for a long time."
+  ],
+  "kc": [
+   "나는 관심이 있었어요",
+   "외국 회사에서 일하는 것에",
+   "오래 전부터"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "interested in working",
+    "be interested in",
+    "~에 관심이 있다. in 뒤에 동사가 오면 -ing 모양으로 쓴다",
+    1,
+    []
+   ],
+   [
+    "for a long time",
+    "for a long time",
+    "오랫동안. 현재완료와 함께 쓰면 '오래 전부터 지금까지'",
+    0,
+    [
+     "for ages",
+     "for quite a while"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 590,
+  "ko": "이직할 기회가 생긴다면 어떤 일을 하고 싶나요?",
+  "en": [
+   "What kind of work",
+   "do you want to do",
+   "if you get a chance",
+   "to change jobs?"
+  ],
+  "kc": [
+   "어떤 일을",
+   "하고 싶나요?",
+   "기회가 생긴다면",
+   "이직할"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "What kind of",
+    "What kind of ~?",
+    "어떤 종류의 ~?",
+    0,
+    [
+     "What type of",
+     "What sort of"
+    ]
+   ],
+   [
+    "get a chance to",
+    "get a chance to + 동사원형",
+    "~할 기회가 생기다",
+    0,
+    [
+     "get the chance to",
+     "have a chance to",
+     "get an opportunity to",
+     "have an opportunity to"
+    ]
+   ],
+   [
+    "change jobs",
+    "change jobs",
+    "이직하다. jobs는 복수로 쓴다",
+    0,
+    [
+     "switch jobs"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 675,
+  "ko": "나는 외국어를 잘하기 때문에 수출 분야에서 일하고 싶어요.",
+  "en": [
+   "I want to work",
+   "in the export field",
+   "because I am good at foreign languages."
+  ],
+  "kc": [
+   "나는 일하고 싶어요",
+   "수출 분야에서",
+   "내가 외국어를 잘하기 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "in the export field",
+    "export",
+    "수출하다 / 수출",
+    1,
+    [
+     "in the export industry",
+     "in the export business",
+     "in the export sector",
+     "in exports"
+    ]
+   ],
+   [
+    "good at",
+    "be good at",
+    "~을 잘하다",
+    1,
+    [
+     "proficient in"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 754,
+  "ko": "몇몇 학생들은 문법을 지루한 것으로 여기지만, 실제로는 매우 유용해요.",
+  "en": [
+   "Some students regard grammar",
+   "as boring,",
+   "but it's actually very useful."
+  ],
+  "kc": [
+   "몇몇 학생들은 문법을 여기지만",
+   "지루한 것으로",
+   "실제로는 매우 유용해요."
+  ],
+  "ov": {
+   "0": {
+    "0": "몇몇 학생들은 문법을 여깁니다"
+   },
+   "1": {
+    "0": "몇몇 학생들은 문법을 여깁니다"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "regard grammar as",
+    "regard A as B",
+    "A를 B로 여기다",
+    1,
+    [
+     "see grammar as",
+     "view grammar as",
+     "think of grammar as",
+     "consider grammar",
+     "find grammar"
+    ]
+   ],
+   [
+    "actually very useful",
+    "actually",
+    "실제로는, 사실은",
+    0,
+    [
+     "in fact very useful",
+     "actually really useful"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 838,
+  "ko": "모두의 노력으로, 올해 매출이 작년에 비해 증가했어요.",
+  "en": [
+   "With everyone's efforts,",
+   "this year's sales have increased",
+   "compared to last year."
+  ],
+  "kc": [
+   "모두의 노력으로",
+   "올해 매출이 증가했어요",
+   "작년에 비해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "have increased",
+    "increase",
+    "증가하다, 늘다",
+    0,
+    [
+     "have gone up",
+     "have risen",
+     "have grown",
+     "increased",
+     "went up"
+    ]
+   ],
+   [
+    "compared to",
+    "compared to",
+    "~와 비교하면",
+    1,
+    [
+     "compared with",
+     "in comparison to",
+     "in comparison with",
+     "from"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 919,
+  "ko": "내 생각엔, 조금 일찍 출발하는 게 나을 것 같은데요. 아홉시 어때요?",
+  "en": [
+   "I think",
+   "we'd better leave",
+   "a little early.",
+   "How about nine o'clock?"
+  ],
+  "kc": [
+   "내 생각엔",
+   "출발하는 게 나을 것 같아요",
+   "조금 일찍.",
+   "아홉시 어때요?"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "we'd better leave",
+    "had better + 동사원형",
+    "~하는 게 낫다. we'd는 we had를 줄인 말이다. 상대에게 you'd better라고 하면 경고처럼 들릴 수 있다",
+    0,
+    [
+     "we had better leave",
+     "we should leave",
+     "it's better to leave",
+     "it would be better to leave"
+    ]
+   ],
+   [
+    "How about",
+    "How about ~?",
+    "~은 어때요?",
+    0,
+    [
+     "What about"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 1004,
+  "ko": "요리에 관해서라면, 모든 레시피를 따르는 것보다 연습이 더 중요합니다.",
+  "en": [
+   "When it comes to cooking,",
+   "practice is more important",
+   "than following every recipe."
+  ],
+  "kc": [
+   "요리에 관해서라면",
+   "연습이 더 중요합니다",
+   "모든 레시피를 따르는 것보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "When it comes to",
+    "When it comes to",
+    "~에 관해서라면",
+    1,
+    [
+     "As for"
+    ]
+   ],
+   [
+    "more important than",
+    "more ~ than",
+    "~보다 더 …한. than 뒤에 동사가 오면 여기처럼 -ing로 쓸 수 있다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1087,
+  "ko": "그 행사는 날씨가 나빠서 연기되었고, 다시 일정이 잡힐 거예요.",
+  "en": [
+   "The event was postponed",
+   "due to bad weather,",
+   "and it will be rescheduled."
+  ],
+  "kc": [
+   "그 행사는 연기되었고",
+   "날씨가 나빠서",
+   "다시 일정이 잡힐 거예요."
+  ],
+  "ov": {
+   "0": {
+    "0": "그 행사는 연기되었어요."
+   },
+   "1": {
+    "0": "그 행사는 연기되었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "was postponed",
+    "postpone",
+    "연기하다",
+    1,
+    [
+     "was put off",
+     "was delayed",
+     "got postponed",
+     "has been postponed"
+    ]
+   ],
+   [
+    "due to bad weather",
+    "due to",
+    "~ 때문에. 뒤에 명사가 온다",
+    0,
+    [
+     "because of bad weather",
+     "owing to bad weather",
+     "because the weather was bad",
+     "due to the bad weather",
+     "because of the bad weather"
+    ]
+   ],
+   [
+    "be rescheduled",
+    "reschedule",
+    "일정을 다시 잡다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1169,
+  "ko": "그녀는 다음 주 여행을 위해 우리가 무엇을 준비해야 하는지 설명했어요.",
+  "en": [
+   "She explained",
+   "what we should prepare",
+   "for the trip next week."
+  ],
+  "kc": [
+   "그녀는 설명했어요",
+   "우리가 무엇을 준비해야 하는지",
+   "다음 주 여행을 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "what we should prepare",
+    "what + 주어 + should ~",
+    "무엇을 ~해야 하는지. 문장 속에서는 '주어 + 동사' 순서로 쓴다",
+    0,
+    [
+     "what to prepare",
+     "what we need to prepare",
+     "what we needed to prepare",
+     "what we had to prepare",
+     "what we have to prepare"
+    ]
+   ],
+   [
+    "for the trip next week",
+    "next week",
+    "다음 주. next week 앞에는 전치사를 붙이지 않는다",
+    0,
+    [
+     "for next week's trip"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1242,
+  "ko": "여행은 우리에게 다양한 문화를 경험할 수 있는 기회를 제공합니다.",
+  "en": [
+   "Traveling provides us",
+   "with the opportunity",
+   "to experience different cultures."
+  ],
+  "kc": [
+   "여행은 우리에게 제공합니다",
+   "기회를",
+   "다양한 문화를 경험할 수 있는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "provides us with",
+    "provide A with B",
+    "A에게 B를 제공하다",
+    1,
+    [
+     "gives us",
+     "offers us"
+    ]
+   ],
+   [
+    "the opportunity to experience",
+    "the opportunity to + 동사원형",
+    "~할 기회",
+    0,
+    [
+     "an opportunity to experience",
+     "the chance to experience",
+     "a chance to experience"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1320,
+  "ko": "새 휴대폰을 사야 할지, 할인을 기다려야 할지 모르겠어요.",
+  "en": [
+   "I don't know",
+   "whether I should buy a new phone",
+   "or wait for a discount."
+  ],
+  "kc": [
+   "모르겠어요",
+   "새 휴대폰을 사야 할지",
+   "할인을 기다려야 할지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whether I should buy",
+    "whether A or B",
+    "A이든 B이든. 이 문장에서는 'A할지 B할지'라는 뜻",
+    1,
+    [
+     "if I should buy",
+     "whether to buy"
+    ]
+   ],
+   [
+    "wait for a discount",
+    "wait for",
+    "~을 기다리다",
+    0,
+    [
+     "wait for a sale"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1394,
+  "ko": "그 가방이 조금 더 저렴했더라면, 그것을 바로 살 수 있었을 텐데.",
+  "en": [
+   "If the bag had been a little cheaper,",
+   "I could have bought it",
+   "right away."
+  ],
+  "kc": [
+   "그 가방이 조금 더 저렴했더라면",
+   "그것을 살 수 있었을 텐데",
+   "바로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "had been a little cheaper",
+    "If + 주어 + had p.p.",
+    "~했더라면. 과거의 사실과 반대되는 일을 가정한다",
+    0,
+    [
+     "had been a bit cheaper",
+     "had been slightly cheaper",
+     "had been a little less expensive"
+    ]
+   ],
+   [
+    "could have bought",
+    "could have p.p.",
+    "~할 수 있었을 텐데. 실제로는 하지 못했다는 뜻",
+    0,
+    [
+     "could've bought",
+     "would have been able to buy"
+    ]
+   ],
+   [
+    "right away",
+    "right away",
+    "바로, 즉시",
+    0,
+    [
+     "immediately",
+     "straight away",
+     "on the spot"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1478,
+  "ko": "귀찮게 하고 싶지는 않지만, 이것을 좀 더 천천히 읽어주시겠어요?",
+  "en": [
+   "I don't want to bother you,",
+   "but could you please read this",
+   "more slowly?"
+  ],
+  "kc": [
+   "귀찮게 하고 싶지는 않지만",
+   "이것을 읽어주시겠어요?",
+   "좀 더 천천히"
+  ],
+  "ov": {
+   "0": {
+    "0": "귀찮게 하고 싶지 않아요."
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "bother you",
+    "bother",
+    "귀찮게 하다, 신경 쓰이게 하다",
+    1,
+    [
+     "disturb you",
+     "trouble you"
+    ]
+   ],
+   [
+    "could you please read",
+    "Could you please ~?",
+    "~해 주시겠어요? 공손하게 부탁하는 말",
+    0,
+    [
+     "could you read",
+     "would you please read",
+     "can you please read",
+     "can you read",
+     "would you mind reading"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1556,
+  "ko": "누군가 당신에게 이야기하는 동안 휴대폰을 보는 것은 무례한 일이에요.",
+  "en": [
+   "It's rude",
+   "to look at your phone",
+   "while someone is talking to you."
+  ],
+  "kc": [
+   "무례한 일이에요",
+   "휴대폰을 보는 것은",
+   "누군가 당신에게 이야기하는 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It's rude to",
+    "It's + 형용사 + to ~",
+    "~하는 것은 …하다. It은 뒤의 to 이하를 가리킨다",
+    0,
+    [
+     "It is rude to",
+     "It's impolite to",
+     "It's bad manners to"
+    ]
+   ],
+   [
+    "while someone is talking",
+    "while + 주어 + 동사",
+    "~하는 동안",
+    0,
+    [
+     "when someone is talking",
+     "while someone is speaking",
+     "when someone is speaking"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1629,
+  "ko": "나는 그에게 그러지 말고 앞으로는 예의를 지켜달라고 부탁했어요.",
+  "en": [
+   "I asked him",
+   "not to do that",
+   "and to keep his manners",
+   "from now on."
+  ],
+  "kc": [
+   "나는 그에게 부탁했어요",
+   "그러지 말고",
+   "예의를 지켜달라고",
+   "앞으로"
+  ],
+  "ov": {
+   "1": {
+    "1": "그러지 말라고"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "asked him not to",
+    "ask + 사람 + not to ~",
+    "~에게 …하지 말라고 부탁하다. not은 to 앞에 둔다",
+    0,
+    []
+   ],
+   [
+    "from now on",
+    "from now on",
+    "지금부터, 앞으로는",
+    1,
+    [
+     "going forward",
+     "in the future"
+    ]
+   ]
+  ],
+  "note": "'예의를 지키다'는 keep one's manners가 아니라 mind one's manners라고 합니다. I asked him not to do that and to mind his manners from now on.이라고 하면 됩니다.",
+  "alt": [
+   "I asked him not to do that and to mind his manners from now on."
+  ]
+ }
+]

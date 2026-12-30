@@ -1,0 +1,815 @@
+[
+ {
+  "no": 1,
+  "t": 80,
+  "ko": "다음 주 월요일 아침까지 서류를 보내드려도 괜찮을까요?",
+  "en": [
+   "Is it okay",
+   "if I send you the document",
+   "by next Monday morning?"
+  ],
+  "kc": [
+   "괜찮을까요?",
+   "서류를 보내드려도",
+   "다음 주 월요일 아침까지"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "Is it okay if",
+    "Is it okay if ~?",
+    "~해도 괜찮을까요?",
+    0,
+    [
+     "Is it all right if",
+     "Is it alright if"
+    ]
+   ],
+   [
+    "by next Monday morning",
+    "by + 시간",
+    "~까지",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 154,
+  "ko": "가능하다면, 이번 주 금요일 오후까지 보내주시면 더 좋겠어요.",
+  "en": [
+   "If possible,",
+   "it would be better",
+   "if you send it",
+   "by this Friday afternoon."
+  ],
+  "kc": [
+   "가능하다면",
+   "더 좋겠어요",
+   "보내주시면",
+   "이번 주 금요일 오후까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "If possible",
+    "if possible",
+    "가능하다면. If it is possible을 줄인 말",
+    0,
+    [
+     "If it's possible"
+    ]
+   ],
+   [
+    "it would be better",
+    "it would be better",
+    "~하는 것이 더 좋겠어요",
+    1,
+    []
+   ]
+  ],
+  "note": "it would be better 뒤의 if절에는 과거형을 쓰는 것이 원칙입니다. it would be better if you sent it이라고 하면 됩니다.",
+  "alt": [
+   "If possible, it would be better if you sent it by this Friday afternoon."
+  ]
+ },
+ {
+  "no": 3,
+  "t": 242,
+  "ko": "마감 기한을 놓쳤지만, 가능한 한 빨리 보내드릴게요.",
+  "en": [
+   "I missed the deadline,",
+   "but I'll send it to you",
+   "as soon as possible."
+  ],
+  "kc": [
+   "마감 기한을 놓쳤지만",
+   "보내드릴게요",
+   "가능한 한 빨리"
+  ],
+  "ov": {
+   "0": {
+    "0": "마감 기한을 놓쳤어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "missed the deadline",
+    "miss the deadline",
+    "마감 기한을 놓치다. '마감을 지키다'는 meet the deadline",
+    0,
+    [
+     "missed the due date"
+    ]
+   ],
+   [
+    "as soon as possible",
+    "as soon as possible",
+    "가능한 한 빨리",
+    0,
+    [
+     "as soon as I can",
+     "as quickly as possible"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 319,
+  "ko": "역사 박물관에 가려고 하는데 버스를 잘못 탄 것 같아요.",
+  "en": [
+   "I'm trying to go",
+   "to the history museum,",
+   "but I think I took the wrong bus."
+  ],
+  "kc": [
+   "나는 가려고 하는데",
+   "역사 박물관에",
+   "버스를 잘못 탄 것 같아요."
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 가려고 해요"
+   },
+   "1": {
+    "0": "나는 가려고 해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "trying to go",
+    "try to ~",
+    "~하려고 하다",
+    0,
+    [
+     "trying to get"
+    ]
+   ],
+   [
+    "took the wrong bus",
+    "take the wrong bus",
+    "버스를 잘못 타다",
+    0,
+    [
+     "got on the wrong bus",
+     "caught the wrong bus"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 396,
+  "ko": "그리 멀지 않아요. 이 길을 따라 10분 정도 걸어가셔야 해요.",
+  "en": [
+   "You're not too far.",
+   "You'll have to walk",
+   "for about 10 minutes",
+   "along this road."
+  ],
+  "kc": [
+   "그리 멀지 않아요.",
+   "걸어가셔야 해요",
+   "10분 정도",
+   "이 길을 따라"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "have to walk",
+    "will have to ~",
+    "(앞으로) ~해야 할 것이다. will must라고는 하지 않는다",
+    0,
+    [
+     "need to walk"
+    ]
+   ],
+   [
+    "along this road",
+    "along",
+    "~을 따라",
+    0,
+    [
+     "down this road",
+     "along this street",
+     "down this street"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 486,
+  "ko": "그녀는 어제부터 몸이 안 좋아서, 오늘 결석할 예정이에요.",
+  "en": [
+   "She has been feeling unwell",
+   "since yesterday,",
+   "so she will be absent today."
+  ],
+  "kc": [
+   "그녀는 계속 몸이 안 좋았어요",
+   "어제부터",
+   "그래서 오늘 결석할 예정이에요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "has been feeling unwell",
+    "have been feeling unwell",
+    "(전부터 지금까지) 계속 몸이 안 좋다",
+    0,
+    [
+     "has been feeling sick",
+     "has been feeling ill",
+     "hasn't been feeling well",
+     "has been sick"
+    ]
+   ],
+   [
+    "be absent",
+    "absent",
+    "결석한, 자리에 없는",
+    1,
+    [
+     "miss school",
+     "miss class"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 568,
+  "ko": "아이들은 집안일을 도와줌으로써 책임감과 팀워크를 배울 수 있습니다.",
+  "en": [
+   "Children can learn",
+   "responsibility and teamwork",
+   "by helping with housework."
+  ],
+  "kc": [
+   "아이들은 배울 수 있습니다",
+   "책임감과 팀워크를",
+   "집안일을 도와줌으로써"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "by helping",
+    "by + ~ing",
+    "~함으로써",
+    1,
+    [
+     "through helping"
+    ]
+   ],
+   [
+    "with housework",
+    "help with ~",
+    "~을 돕다. housework는 셀 수 없는 명사라 a나 -s를 붙이지 않는다",
+    0,
+    [
+     "with the housework",
+     "with household chores",
+     "with chores",
+     "with the chores",
+     "around the house"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 650,
+  "ko": "알다시피, 저는 퇴근 후 너무 피곤해서 배달 음식을 자주 주문해요.",
+  "en": [
+   "As you know,",
+   "I often order food for delivery",
+   "because I'm so tired",
+   "after work."
+  ],
+  "kc": [
+   "알다시피",
+   "저는 배달 음식을 자주 주문해요",
+   "너무 피곤해서",
+   "퇴근 후"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As you know",
+    "as you know",
+    "알다시피, 아시다시피",
+    0,
+    []
+   ],
+   [
+    "order food for delivery",
+    "order food for delivery",
+    "배달 음식을 주문하다",
+    1,
+    [
+     "order delivery",
+     "get food delivered",
+     "order in"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 747,
+  "ko": "일과 개인 생활 사이의 균형을 찾는 것은 매우 어려워요.",
+  "en": [
+   "It is very difficult",
+   "to find a balance",
+   "between work and personal life."
+  ],
+  "kc": [
+   "매우 어려워요",
+   "균형을 찾는 것은",
+   "일과 개인 생활 사이의"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "find a balance",
+    "find a balance",
+    "균형을 찾다",
+    0,
+    [
+     "strike a balance",
+     "find balance",
+     "find the right balance"
+    ]
+   ],
+   [
+    "between work and personal life",
+    "between A and B",
+    "A와 B 사이에",
+    1,
+    [
+     "between work and private life"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 826,
+  "ko": "소방관으로 일하는 그녀의 아버지는 많은 사람들에게 존경받고 있어요.",
+  "en": [
+   "Her father,",
+   "who works as a firefighter,",
+   "is admired",
+   "by many people."
+  ],
+  "kc": [
+   "그녀의 아버지는",
+   "소방관으로 일하는",
+   "존경받고 있어요",
+   "많은 사람들에게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "works as",
+    "work as ~",
+    "(직업이) ~이다, ~로 일하다",
+    0,
+    []
+   ],
+   [
+    "is admired by",
+    "admire",
+    "존경하다, 감탄하다. be admired by는 '~에게 존경받다'",
+    1,
+    [
+     "is respected by",
+     "is looked up to by"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 917,
+  "ko": "그녀는 책을 썼는데, 그것은 단 일주일 만에 베스트셀러가 되었어요.",
+  "en": [
+   "She wrote a book,",
+   "which became a bestseller",
+   "in just a week."
+  ],
+  "kc": [
+   "그녀는 책을 썼는데",
+   "그것은 베스트셀러가 되었어요",
+   "단 일주일 만에"
+  ],
+  "ov": {
+   "0": {
+    "0": "그녀는 책을 썼어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "which became",
+    "~, which …",
+    "앞의 a book을 받아 '그것은 …'. 쉼표 뒤의 이 자리에는 that을 쓰지 않는다",
+    0,
+    [
+     "and it became"
+    ]
+   ],
+   [
+    "in just a week",
+    "in just ~",
+    "단 ~ 만에",
+    0,
+    [
+     "in only a week",
+     "in just one week",
+     "within just a week"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 994,
+  "ko": "진정한 친구는 좋을 때나 나쁠 때나 당신 곁에 있는 사람입니다.",
+  "en": [
+   "A true friend is someone",
+   "who is by your side",
+   "during both good and bad times."
+  ],
+  "kc": [
+   "진정한 친구는 사람입니다",
+   "당신 곁에 있는",
+   "좋을 때나 나쁠 때나"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "by your side",
+    "by your side",
+    "네 곁에",
+    1,
+    [
+     "at your side",
+     "there for you",
+     "with you"
+    ]
+   ],
+   [
+    "both good and bad",
+    "both A and B",
+    "A와 B 둘 다",
+    1,
+    [
+     "good and bad",
+     "the good and bad"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1080,
+  "ko": "그녀는 새 학교에서 학업을 따라가는 데 어려움을 겪고 있어요.",
+  "en": [
+   "She is struggling",
+   "to keep up with her studies",
+   "at her new school."
+  ],
+  "kc": [
+   "그녀는 어려움을 겪고 있어요",
+   "학업을 따라가는 데",
+   "새 학교에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is struggling to",
+    "struggle",
+    "애쓰다, 어려움을 겪다. struggle to ~는 '~하는 데 애를 먹다'",
+    1,
+    [
+     "is finding it hard to",
+     "is finding it difficult to"
+    ]
+   ],
+   [
+    "keep up with",
+    "keep up with",
+    "~을 따라가다",
+    1,
+    [
+     "stay on top of"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1154,
+  "ko": "지난주에 추천해 주신 레스토랑에 여자친구와 함께 갈 거예요.",
+  "en": [
+   "I'm going",
+   "with my girlfriend",
+   "to the restaurant",
+   "that you recommended last week."
+  ],
+  "kc": [
+   "나는 갈 거예요",
+   "여자친구와",
+   "레스토랑에",
+   "당신이 지난주에 추천해 주신"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm going",
+    "I'm -ing",
+    "~할 거예요. 이미 정해 둔 앞일은 현재진행형으로도 말한다",
+    0,
+    [
+     "I'll go",
+     "I'm going to go"
+    ]
+   ],
+   [
+    "that you recommended",
+    "명사 + that + 주어 + 동사",
+    "'~가 …한 (명사)'. 여기서 that은 생략할 수 있다",
+    0,
+    [
+     "you recommended",
+     "which you recommended"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1239,
+  "ko": "그 식당은 전통 한국 음식으로 유명해서 마음에 드실 거예요.",
+  "en": [
+   "You will like it",
+   "because the restaurant is famous",
+   "for its traditional Korean food."
+  ],
+  "kc": [
+   "마음에 드실 거예요",
+   "그 식당은 유명해서",
+   "전통 한국 음식으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is famous for",
+    "be famous for ~",
+    "~로 유명하다",
+    1,
+    [
+     "is known for",
+     "is well known for"
+    ]
+   ],
+   [
+    "traditional Korean food",
+    "traditional Korean food",
+    "전통 한국 음식. traditional을 Korean 앞에 쓴다",
+    0,
+    [
+     "traditional Korean cuisine",
+     "traditional Korean dishes"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1320,
+  "ko": "한국 음식은 건강에 좋은 재료가 많이 들어 있어서 맛있고 몸에 좋아요.",
+  "en": [
+   "Korean food is delicious",
+   "and good for you",
+   "because it contains",
+   "a lot of healthy ingredients."
+  ],
+  "kc": [
+   "한국 음식은 맛있고",
+   "몸에 좋아요",
+   "들어 있어서",
+   "좋은 재료가 많이"
+  ],
+  "ov": {
+   "0": {
+    "0": "한국 음식은 맛있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "good for you",
+    "good for you",
+    "건강에 좋은",
+    1,
+    [
+     "good for your health",
+     "healthy"
+    ]
+   ],
+   [
+    "a lot of healthy ingredients",
+    "ingredient",
+    "재료, 성분",
+    1,
+    [
+     "lots of healthy ingredients",
+     "many healthy ingredients",
+     "plenty of healthy ingredients"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1417,
+  "ko": "좋은 곳을 추천해 주셔서 감사합니다. 정말 기대돼요.",
+  "en": [
+   "Thank you for recommending",
+   "a nice place.",
+   "I'm really looking forward to it."
+  ],
+  "kc": [
+   "추천해 주셔서 감사합니다",
+   "좋은 곳을.",
+   "정말 기대돼요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Thank you for recommending",
+    "Thank you for -ing",
+    "~해 주셔서 감사합니다",
+    0,
+    [
+     "Thanks for recommending"
+    ]
+   ],
+   [
+    "looking forward to",
+    "look forward to + 명사/동명사",
+    "~을 기대하다",
+    1,
+    [
+     "excited about"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1496,
+  "ko": "새로 개봉한 영화 봤어요? 최근에 계속 화제가 되고 있어요.",
+  "en": [
+   "Did you see",
+   "the newly released movie?",
+   "It's been a hot topic lately."
+  ],
+  "kc": [
+   "보셨나요?",
+   "새로 개봉한 영화를.",
+   "최근 계속 화제가 되고 있어요."
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "the newly released movie",
+    "release",
+    "출시하다, 개봉하다. newly released는 '새로 개봉한'",
+    1,
+    [
+     "the recently released movie",
+     "the newly released film",
+     "the new movie",
+     "the movie that just came out"
+    ]
+   ],
+   [
+    "a hot topic",
+    "a hot topic",
+    "화제, 뜨거운 이야깃거리",
+    0,
+    [
+     "the talk of the town"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1572,
+  "ko": "아직 그 영화를 보지는 못했지만, 정말 좋다고 들었어요.",
+  "en": [
+   "I haven't seen that movie yet,",
+   "but I've heard",
+   "it's really good."
+  ],
+  "kc": [
+   "아직 그 영화를 보지는 못했지만",
+   "들었어요",
+   "정말 좋다고"
+  ],
+  "ov": {
+   "0": {
+    "0": "아직 그 영화를 보지는 못했어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "haven't seen that movie yet",
+    "haven't + 과거분사 ~ yet",
+    "아직 ~하지 못했다",
+    0,
+    [
+     "haven't watched that movie yet",
+     "haven't seen the movie yet",
+     "haven't watched the movie yet"
+    ]
+   ],
+   [
+    "I've heard",
+    "I've heard (that) ~",
+    "~라고 들었다",
+    0,
+    [
+     "I heard",
+     "I hear"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1647,
+  "ko": "이번 주말에 같이 영화보러 갈까요? 어때요?",
+  "en": [
+   "Shall we go to the movies together",
+   "this weekend?",
+   "What do you think?"
+  ],
+  "kc": [
+   "같이 영화보러 갈까요?",
+   "이번 주말에.",
+   "어때요?"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "Shall we",
+    "Shall we ~?",
+    "우리 ~할까요?",
+    1,
+    [
+     "Should we",
+     "Why don't we",
+     "Do you want to"
+    ]
+   ],
+   [
+    "go to the movies",
+    "go to the movies",
+    "영화 보러 가다",
+    0,
+    [
+     "go see a movie",
+     "go to see a movie",
+     "go to the cinema",
+     "go watch a movie"
+    ]
+   ]
+  ]
+ }
+]

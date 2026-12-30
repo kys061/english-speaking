@@ -1,0 +1,869 @@
+[
+ {
+  "no": 1,
+  "t": 76,
+  "ko": "실수하더라도, 기회가 될 때마다 영어로 말해 보세요.",
+  "en": [
+   "Try speaking English",
+   "whenever you get the chance,",
+   "even if you make mistakes."
+  ],
+  "kc": [
+   "영어로 말해 보세요",
+   "기회가 될 때마다",
+   "실수하더라도"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Try speaking",
+    "try + -ing",
+    "(한번) ~해 보다. try to + 동사원형은 '~하려고 애쓰다'라는 뜻인데, 이 문장에서는 둘 다 자연스럽다",
+    0,
+    [
+     "Try to speak"
+    ]
+   ],
+   [
+    "get the chance",
+    "get the chance",
+    "기회가 되다, 기회를 얻다",
+    0,
+    [
+     "get a chance",
+     "have the chance",
+     "have a chance",
+     "have an opportunity"
+    ]
+   ],
+   [
+    "even if",
+    "even if",
+    "~하더라도",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 156,
+  "ko": "이 부분이 잘 이해가 안 돼요. 좀 더 쉬운 말로 설명해 주실 수 있나요?",
+  "en": [
+   "I don't quite understand this part.",
+   "Could you explain it",
+   "using simpler words?"
+  ],
+  "kc": [
+   "이 부분을 잘 이해하지 못하겠어요.",
+   "설명해 주시겠어요?",
+   "더 간단한 단어를 사용하여"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "don't quite understand",
+    "not quite",
+    "'완전히 ~하지는 않다'. 이해가 안 된다는 말을 부드럽게 할 때 쓴다",
+    0,
+    [
+     "don't really understand",
+     "don't fully understand"
+    ]
+   ],
+   [
+    "using simpler words",
+    "using + 명사",
+    "~을 사용하여",
+    0,
+    [
+     "in simpler words",
+     "with simpler words",
+     "in simpler terms",
+     "using easier words"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 244,
+  "ko": "서류를 작성하다 막히면, 안내 데스크에 편하게 도움을 요청하세요.",
+  "en": [
+   "If you get stuck",
+   "filling out the form,",
+   "feel free to ask for help",
+   "at the desk."
+  ],
+  "kc": [
+   "막히는 부분이 있으면",
+   "서류를 작성하다가",
+   "부담 없이 도움을 요청하세요",
+   "안내 데스크에서."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get stuck",
+    "get stuck",
+    "하던 일이 막히다",
+    1,
+    []
+   ],
+   [
+    "filling out",
+    "fill out",
+    "(양식, 서류 등) 작성하다",
+    1,
+    [
+     "filling in",
+     "completing",
+     "while filling out"
+    ]
+   ],
+   [
+    "feel free to",
+    "feel free to + 동사원형",
+    "부담 없이 ~하다, 편하게 ~하다",
+    0,
+    [
+     "don't hesitate to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 342,
+  "ko": "혼자 해보고 싶었지만, 물이 새는 곳을 어떻게 고쳐야 할지 몰랐어요.",
+  "en": [
+   "I wanted to do it",
+   "on my own,",
+   "but I didn't know",
+   "how to fix the leak."
+  ],
+  "kc": [
+   "해보고 싶었지만",
+   "혼자서",
+   "나는 몰랐어요",
+   "물이 새는 곳을 어떻게 고쳐야 할지"
+  ],
+  "ov": {
+   "0": {
+    "0": "해보고 싶었어요"
+   },
+   "1": {
+    "0": "해보고 싶었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "on my own",
+    "on my own",
+    "혼자서, 나 혼자 힘으로",
+    1,
+    [
+     "by myself",
+     "myself"
+    ]
+   ],
+   [
+    "fix the leak",
+    "leak",
+    "누수, 새는 곳, 새다",
+    1,
+    [
+     "repair the leak",
+     "stop the leak"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 429,
+  "ko": "이 제품은 최근 몇 년 사이에 10대들 사이에서 매우 인기를 얻고 있어요.",
+  "en": [
+   "This product has become very popular",
+   "among teenagers",
+   "over the past few years."
+  ],
+  "kc": [
+   "이 제품은 매우 인기를 얻고 있어요",
+   "10대들 사이에서",
+   "최근 몇 년 사이에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "among teenagers",
+    "among",
+    "~사이에. 보통 셋 이상의 무리를 말할 때 쓴다",
+    1,
+    [
+     "among teens",
+     "with teenagers",
+     "with teens"
+    ]
+   ],
+   [
+    "over the past few years",
+    "over the past few years",
+    "최근 몇 년 사이에. 현재완료(has become)와 함께 자주 쓴다",
+    0,
+    [
+     "over the last few years",
+     "in the past few years",
+     "in the last few years",
+     "in recent years"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 519,
+  "ko": "이 식당은 평일에 점심을 먹는 손님에게 특별 할인을 제공합니다.",
+  "en": [
+   "This restaurant offers special discounts",
+   "to customers",
+   "who eat lunch on weekdays."
+  ],
+  "kc": [
+   "이 식당은 특별 할인을 제공합니다",
+   "손님에게",
+   "평일에 점심을 먹는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "offers special discounts",
+    "offer a discount",
+    "할인을 제공하다",
+    0,
+    [
+     "gives special discounts",
+     "provides special discounts",
+     "offers a special discount"
+    ]
+   ],
+   [
+    "on weekdays",
+    "on weekdays",
+    "평일에. 요일이나 weekdays 앞에는 on을 쓴다",
+    0,
+    [
+     "during the week"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 608,
+  "ko": "내가 듣기로는, 그 호텔에서는 추가 요금 없이 일찍 체크인할 수 있대요.",
+  "en": [
+   "From what I've heard,",
+   "the hotel lets guests check in early",
+   "at no extra charge."
+  ],
+  "kc": [
+   "내가 듣기로는",
+   "그 호텔은 일찍 체크인할 수 있게 해 준대요",
+   "추가 요금 없이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "From what I've heard",
+    "from what I've heard",
+    "내가 듣기로는",
+    0,
+    [
+     "From what I hear",
+     "From what I heard",
+     "I heard that",
+     "I heard"
+    ]
+   ],
+   [
+    "lets guests check in",
+    "let + 사람 + 동사원형",
+    "~가 ~할 수 있게 해주다",
+    1,
+    [
+     "allows guests to check in",
+     "lets you check in",
+     "allows you to check in"
+    ]
+   ],
+   [
+    "at no extra charge",
+    "at no extra charge",
+    "추가 요금 없이",
+    0,
+    [
+     "at no extra cost",
+     "at no additional charge",
+     "for no extra charge",
+     "without extra charge",
+     "at no additional cost"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 694,
+  "ko": "고속도로에서 시속 80킬로미터의 속도를 유지해야 합니다.",
+  "en": [
+   "We need to maintain",
+   "a speed of 80 kilometers per hour",
+   "on the highway."
+  ],
+  "kc": [
+   "유지해야 합니다",
+   "시속 80킬로미터의 속도를",
+   "고속도로에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "maintain a speed of",
+    "maintain a speed of ~",
+    "~의 속도를 유지하다",
+    0,
+    [
+     "keep a speed of"
+    ]
+   ],
+   [
+    "per hour",
+    "per",
+    "~당, ~마다",
+    1,
+    [
+     "an hour"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 774,
+  "ko": "지난주에 도서관에서 빌린 책은 반납 기한이 벌써 이틀 지났어요.",
+  "en": [
+   "The book",
+   "that I borrowed from the library last week",
+   "is already two days overdue."
+  ],
+  "kc": [
+   "그 책은",
+   "지난주에 도서관에서 빌린",
+   "반납 기한이 벌써 이틀 지났어요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "borrowed from the library",
+    "borrow A from B",
+    "B에서(에게서) A를 빌리다",
+    0,
+    [
+     "checked out from the library",
+     "checked out of the library"
+    ]
+   ],
+   [
+    "two days overdue",
+    "overdue",
+    "기한이 지난. 앞에 지난 기간을 쓴다",
+    1,
+    [
+     "two days late",
+     "two days past due"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 856,
+  "ko": "이 공기청정기는 디자인과 성능 면에서 예전 것보다 우수해요.",
+  "en": [
+   "This air purifier is superior",
+   "to the old one",
+   "in both design and performance."
+  ],
+  "kc": [
+   "이 공기 청정기는 우수해요",
+   "예전 것보다",
+   "디자인과 성능 면에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "superior to",
+    "superior to",
+    "~보다 우수한. 비교할 때 than이 아니라 to를 쓴다",
+    1,
+    [
+     "better than"
+    ]
+   ],
+   [
+    "both design and performance",
+    "both A and B",
+    "A와 B 둘 다",
+    1,
+    [
+     "terms of design and performance",
+     "terms of both design and performance"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 946,
+  "ko": "겉보기에는 비슷하지만, 복제품은 품질 면에서 원본보다 떨어져요.",
+  "en": [
+   "Despite its similar appearance,",
+   "the copy is inferior to the original",
+   "in quality."
+  ],
+  "kc": [
+   "겉보기에는 비슷하지만",
+   "복제품은 원본보다 떨어져요",
+   "품질 면에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Despite its similar appearance",
+    "Despite + 명사",
+    "~에도 불구하고",
+    1,
+    [
+     "In spite of its similar appearance",
+     "Although it looks similar",
+     "Even though it looks similar"
+    ]
+   ],
+   [
+    "inferior to",
+    "inferior to~",
+    "~보다 열등한. 비교할 때 than이 아니라 to를 쓴다",
+    1,
+    [
+     "worse than",
+     "not as good as"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 1038,
+  "ko": "특히 온라인에서 큰 할인 행사를 할 때는, 필요 없는 물건을 사지 않도록 하세요.",
+  "en": [
+   "Try not to buy",
+   "unnecessary items,",
+   "especially when there's a big sale online."
+  ],
+  "kc": [
+   "사지 않도록 하세요",
+   "필요 없는 물건을",
+   "특히 온라인에서 큰 할인 행사를 할 때는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Try not to",
+    "try not to + 동사원형",
+    "~하지 않도록 하다. not은 to 앞에 온다",
+    0,
+    [
+     "Be careful not to",
+     "Make sure not to"
+    ]
+   ],
+   [
+    "unnecessary items",
+    "unnecessary",
+    "불필요한, 필요 없는",
+    1,
+    [
+     "unnecessary things",
+     "things you don't need",
+     "items you don't need"
+    ]
+   ],
+   [
+    "especially when",
+    "especially",
+    "특히",
+    1,
+    [
+     "particularly when"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1123,
+  "ko": "그는 몹시 피곤했지만, 보고서를 끝내려고 자정까지 깨어 있었어요.",
+  "en": [
+   "Although he was exhausted,",
+   "he stayed up until midnight",
+   "to finish his report."
+  ],
+  "kc": [
+   "그는 몹시 피곤했지만",
+   "자정까지 깨어 있었어요",
+   "보고서를 끝내려고"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Although he was",
+    "Although + 주어 + 동사",
+    "비록 ~이지만",
+    1,
+    [
+     "Though he was",
+     "Even though he was"
+    ]
+   ],
+   [
+    "exhausted",
+    "exhaust",
+    "몹시 지치게 하다. exhausted는 '몹시 지친'이라는 뜻의 형용사로 쓰였다",
+    1,
+    [
+     "worn out",
+     "extremely tired",
+     "very tired",
+     "really tired"
+    ]
+   ],
+   [
+    "stayed up until",
+    "stay up",
+    "(늦게까지) 자지 않고 깨어 있다",
+    0,
+    [
+     "stayed awake until",
+     "was up until",
+     "stayed up till"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1208,
+  "ko": "고양이는 부엌에서 들려온 큰 소리를 듣자마자 재빨리 도망쳤어요.",
+  "en": [
+   "The cat quickly ran away",
+   "as soon as it heard a loud noise",
+   "coming from the kitchen."
+  ],
+  "kc": [
+   "고양이는 재빨리 도망쳤어요",
+   "큰 소리를 듣자마자",
+   "부엌에서 들려온"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "ran away",
+    "run away",
+    "도망가다",
+    1,
+    [
+     "fled",
+     "ran off"
+    ]
+   ],
+   [
+    "as soon as",
+    "as soon as",
+    "~하자마자",
+    0,
+    [
+     "the moment"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1296,
+  "ko": "뉴스에 따르면 동부 해안으로 큰 폭풍이 다가오고 있다고 했어요.",
+  "en": [
+   "It said on the news",
+   "that a major storm is approaching",
+   "the East Coast."
+  ],
+  "kc": [
+   "뉴스에서 말했어요",
+   "큰 폭풍이 다가오고 있다고",
+   "동부 해안으로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "It said on the news",
+    "It said on the news that~",
+    "뉴스에서 ~라고 했어요",
+    1,
+    [
+     "They said on the news",
+     "The news said",
+     "I heard on the news"
+    ]
+   ],
+   [
+    "is approaching",
+    "approach",
+    "다가가다, 접근하다. 뒤에 to 없이 바로 장소를 쓴다",
+    1,
+    [
+     "is heading toward",
+     "is moving toward",
+     "is heading for",
+     "was approaching"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1377,
+  "ko": "그 문제에 대해 더 일찍 알았더라면, 나는 다른 선택을 했을 거예요.",
+  "en": [
+   "If I had known",
+   "about the problem sooner,",
+   "I would have made a different choice."
+  ],
+  "kc": [
+   "알았더라면",
+   "그 문제에 대해 더 일찍",
+   "나는 다른 선택을 했을 거예요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "If I had known",
+    "If + 주어 + had + p.p, 주어 + would have + p.p",
+    "~했더라면, ~했을 거예요. 과거 사실과 반대되는 일을 가정할 때 쓴다",
+    1,
+    [
+     "Had I known",
+     "If I'd known"
+    ]
+   ],
+   [
+    "made a different choice",
+    "make a choice",
+    "선택을 하다",
+    0,
+    [
+     "chosen differently",
+     "made another choice",
+     "made a different decision"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1456,
+  "ko": "그는 부정직한 행동이나 부정행위와 관련된 어떤 일에도 참여하기를 거부했어요.",
+  "en": [
+   "He refused",
+   "to take part in anything",
+   "that involved dishonesty or cheating."
+  ],
+  "kc": [
+   "그는 거부했어요",
+   "어떤 일에도 참여하기를",
+   "부정직한 행동이나 부정행위와 관련된"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "refused to",
+    "refuse to + 동사원형",
+    "~하기를 거부하다",
+    0,
+    []
+   ],
+   [
+    "take part in",
+    "take part in",
+    "~에 참여하다",
+    1,
+    [
+     "participate in",
+     "get involved in"
+    ]
+   ],
+   [
+    "that involved",
+    "involved",
+    "관련된. 여기서는 '~을 포함하다, 수반하다'라는 뜻의 동사 involve의 과거형으로 쓰였다",
+    1,
+    [
+     "involving",
+     "related to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1538,
+  "ko": "파티에 누구든 데려와도 되지만, 다만 미리 알려 주세요.",
+  "en": [
+   "You can bring",
+   "whoever you want",
+   "to the party,",
+   "but please let me know first."
+  ],
+  "kc": [
+   "데려와도 돼요",
+   "원하는 사람은 누구든",
+   "파티에",
+   "다만 미리 알려 주세요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "whoever you want",
+    "whoever",
+    "~하는 사람은 누구든",
+    0,
+    [
+     "anyone you want",
+     "anybody you want",
+     "whomever you want",
+     "whoever you like",
+     "anyone you like"
+    ]
+   ],
+   [
+    "let me know",
+    "let me know",
+    "나에게 알려 주다",
+    0,
+    [
+     "tell me"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1624,
+  "ko": "막차를 놓쳐서 오늘 밤은 택시를 타고 집에 갈 수밖에 없어요.",
+  "en": [
+   "We missed the last bus,",
+   "so we have no choice",
+   "but to take a taxi home tonight."
+  ],
+  "kc": [
+   "우리는 막차를 놓쳐서",
+   "달리 방법이 없어요",
+   "오늘 밤 택시를 타고 집에 갈 수밖에"
+  ],
+  "ov": {
+   "0": {
+    "0": "우리는 막차를 놓쳤어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "missed the last bus",
+    "miss the bus",
+    "버스를 놓치다",
+    0,
+    [
+     "missed the last train"
+    ]
+   ],
+   [
+    "have no choice but to",
+    "have no choice but to + 동사원형",
+    "~할 수밖에 없다",
+    1,
+    [
+     "have no option but to",
+     "have no other choice but to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1710,
+  "ko": "그는 중요한 약속을 놓치지 않기 위해 휴대폰에 알림을 설정했어요.",
+  "en": [
+   "He set a reminder",
+   "on his phone",
+   "to avoid missing",
+   "the important appointment."
+  ],
+  "kc": [
+   "그는 알림을 설정했어요",
+   "핸드폰에",
+   "놓치지 않기 위해",
+   "중요한 약속을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "set a reminder",
+    "set a reminder",
+    "알림을 설정하다",
+    0,
+    [
+     "set up a reminder",
+     "set an alert"
+    ]
+   ],
+   [
+    "avoid missing",
+    "avoid ~ing",
+    "~하는 것을 피하다. avoid 뒤에는 to + 동사원형을 쓰지 않는다",
+    1,
+    [
+     "make sure he didn't miss",
+     "make sure he wouldn't miss"
+    ]
+   ]
+  ]
+ }
+]

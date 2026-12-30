@@ -1,0 +1,832 @@
+[
+ {
+  "no": 1,
+  "t": 70,
+  "ko": "날씨가 추워지면서, 아침에 침대에서 일어나기가 더 힘들어져요.",
+  "en": [
+   "As the weather gets colder,",
+   "it's harder",
+   "to get out of bed",
+   "in the morning."
+  ],
+  "kc": [
+   "날씨가 추워지면서",
+   "더 힘들어져요",
+   "침대에서 일어나기가",
+   "아침에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "gets colder",
+    "get + 비교급",
+    "점점 더 ~해지다",
+    0,
+    [
+     "becomes colder",
+     "grows colder",
+     "is getting colder"
+    ]
+   ],
+   [
+    "get out of bed",
+    "get out of bed",
+    "침대에서 일어나 나오다. wake up은 '잠에서 깨다'",
+    0,
+    [
+     "get up"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 159,
+  "ko": "차가 막혔지만, 약 15분 후에 도착할 거예요.",
+  "en": [
+   "We're stuck in traffic,",
+   "but we'll be there",
+   "in about 15 minutes."
+  ],
+  "kc": [
+   "차가 막혔지만",
+   "우리는 도착할 거예요",
+   "약 15분 후에"
+  ],
+  "ov": {
+   "0": {
+    "0": "차가 막혔어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "stuck in traffic",
+    "be stuck in traffic",
+    "차가 막혀 꼼짝 못 하다",
+    0,
+    [
+     "caught in traffic",
+     "stuck in a traffic jam"
+    ]
+   ],
+   [
+    "in about 15 minutes",
+    "in + 시간",
+    "~후에. 지금부터 얼마 뒤인지를 말할 때 쓴다",
+    1,
+    [
+     "in around 15 minutes",
+     "in approximately 15 minutes"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 234,
+  "ko": "그곳까지 얼마나 걸리는지는 출퇴근 시간의 교통 상황에 달려 있어요.",
+  "en": [
+   "How long it takes",
+   "to get there",
+   "depends on the traffic",
+   "during rush hour."
+  ],
+  "kc": [
+   "얼마나 걸리는지는",
+   "그곳까지",
+   "교통 상황에 달려 있어요",
+   "출퇴근 시간 동안의"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "How long it takes",
+    "how long it takes to ~",
+    "~하는 데 얼마나 걸리는지. 문장의 일부로 쓸 때는 does it take가 아니라 it takes",
+    0,
+    [
+     "The time it takes",
+     "How much time it takes"
+    ]
+   ],
+   [
+    "depends on",
+    "depend on ~",
+    "~에 달려 있다 / ~에 따라 달라지다",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 324,
+  "ko": "내일 비가 와도, 축구 경기는 계획대로 진행될 거예요.",
+  "en": [
+   "Even if it rains tomorrow,",
+   "the soccer game will proceed",
+   "as planned."
+  ],
+  "kc": [
+   "내일 비가 와도",
+   "축구 경기는 진행될 거예요",
+   "계획대로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Even if it rains",
+    "even if ~",
+    "비록 ~하더라도 / ~일지라도. 앞날의 일이어도 will rain이 아니라 rains로 쓴다",
+    1,
+    []
+   ],
+   [
+    "proceed as planned",
+    "proceed as planned",
+    "계획대로 진행되다",
+    0,
+    [
+     "go ahead as planned",
+     "go on as planned",
+     "proceed as scheduled",
+     "take place as planned"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 404,
+  "ko": "폭우에도 불구하고, 경기는 계속되었고, 사람들은 더 크게 함성을 질렀어요.",
+  "en": [
+   "In spite of the heavy rain,",
+   "the game went on,",
+   "and people shouted louder."
+  ],
+  "kc": [
+   "폭우에도 불구하고",
+   "경기는 계속되었고",
+   "사람들은 더 크게 함성을 질렀어요."
+  ],
+  "ov": {
+   "1": {
+    "1": "경기는 계속되었어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "In spite of",
+    "In spite of",
+    "~에도 불구하고",
+    1,
+    [
+     "Despite"
+    ]
+   ],
+   [
+    "went on",
+    "go on",
+    "계속하다, 계속되다",
+    1,
+    [
+     "continued",
+     "carried on"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 486,
+  "ko": "놀랍게도, 그는 며칠 만에 프로젝트를 끝냈어요.",
+  "en": [
+   "To my surprise,",
+   "he completed the project",
+   "within just a few days."
+  ],
+  "kc": [
+   "놀랍게도",
+   "그는 프로젝트를 끝냈어요",
+   "며칠 만에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To my surprise",
+    "To one's surprise",
+    "놀랍게도",
+    1,
+    [
+     "Surprisingly"
+    ]
+   ],
+   [
+    "within just a few days",
+    "within ~",
+    "~ 안에, ~ 이내에. just a few days는 '단 며칠'",
+    0,
+    [
+     "in just a few days",
+     "within a few days",
+     "in a few days",
+     "in only a few days"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 564,
+  "ko": "그 프로젝트를 하면서, 나는 프로그래밍과 관련된 유용한 기술을 배웠어요.",
+  "en": [
+   "While working on the project,",
+   "I learned useful skills",
+   "related to programming."
+  ],
+  "kc": [
+   "그 프로젝트를 하면서",
+   "나는 유용한 기술을 배웠어요",
+   "프로그래밍과 관련된"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "While working on",
+    "while -ing / work on",
+    "~하면서 / (과제나 프로젝트를) 하다, 작업하다",
+    0,
+    [
+     "While I was working on",
+     "While doing"
+    ]
+   ],
+   [
+    "related to",
+    "related to",
+    "~와 관련된",
+    1,
+    [
+     "connected to",
+     "relevant to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 648,
+  "ko": "어려운 일로 도움이 필요하면 언제든 저에게 의지해도 돼요.",
+  "en": [
+   "You can always rely on me",
+   "if you need help",
+   "with something difficult."
+  ],
+  "kc": [
+   "언제든 저에게 의지해도 돼요",
+   "도움이 필요하면",
+   "어려운 일로"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "rely on",
+    "rely on",
+    "~에 의지하다",
+    1,
+    [
+     "count on",
+     "depend on",
+     "lean on"
+    ]
+   ],
+   [
+    "something difficult",
+    "something + 형용사",
+    "something은 꾸미는 형용사가 뒤에 온다",
+    0,
+    [
+     "something hard",
+     "a difficult task"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 726,
+  "ko": "어떤 기술에 익숙해지고 싶다면, 반복해서 연습해야 해요.",
+  "en": [
+   "If you want to get used",
+   "to any skill,",
+   "you need to practice it",
+   "repeatedly."
+  ],
+  "kc": [
+   "익숙해지고 싶다면",
+   "어떤 기술에",
+   "그것을 연습해야 해요",
+   "반복해서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get used to",
+    "get used to ~",
+    "~에 익숙해지다. 이 to 뒤에는 명사나 -ing가 온다",
+    1,
+    [
+     "become used to",
+     "get accustomed to",
+     "become accustomed to",
+     "get good at"
+    ]
+   ],
+   [
+    "practice it repeatedly",
+    "repeatedly",
+    "반복해서",
+    0,
+    [
+     "practice it over and over",
+     "practice it again and again",
+     "keep practicing it"
+    ]
+   ]
+  ],
+  "note": "get used to는 낯선 환경이나 습관에 익숙해진다는 뜻이라 skill과는 잘 어울리지 않습니다. '기술에 능숙해지다'는 If you want to get good at any skill처럼 말합니다.",
+  "alt": [
+   "If you want to get good at any skill, you need to practice it repeatedly."
+  ]
+ },
+ {
+  "no": 10,
+  "t": 819,
+  "ko": "그녀가 들려준 이야기가 매우 흥미로워서, 나는 시간 가는 줄 몰랐어요.",
+  "en": [
+   "The story",
+   "she told me",
+   "was very interesting,",
+   "so I lost track of time."
+  ],
+  "kc": [
+   "이야기가",
+   "그녀가 나에게 들려준",
+   "매우 흥미로워서",
+   "나는 시간 가는 줄 몰랐어요."
+  ],
+  "ov": {
+   "2": {
+    "2": "매우 흥미로웠어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "she told me",
+    "명사 + 주어 + 동사",
+    "'~가 …한 (명사)'. The story 뒤에 that이 생략되었다",
+    0,
+    [
+     "that she told me",
+     "which she told me"
+    ]
+   ],
+   [
+    "lost track of time",
+    "lose track of time",
+    "시간 가는 줄 모르다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 910,
+  "ko": "오늘 피곤해 보이네요. 커피 한 잔 하면서 잠깐 쉬어요.",
+  "en": [
+   "You look tired today.",
+   "Let's have a cup of coffee",
+   "and take a break for a while."
+  ],
+  "kc": [
+   "오늘 피곤해 보이네요.",
+   "커피 한 잔 하면서",
+   "잠깐 쉬어요."
+  ],
+  "ov": {
+   "1": {
+    "1": "커피 한 잔 해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "look tired",
+    "look + 형용사",
+    "~해 보이다",
+    0,
+    [
+     "seem tired"
+    ]
+   ],
+   [
+    "take a break",
+    "take a break",
+    "(하던 일을 멈추고) 잠깐 쉬다",
+    0,
+    [
+     "have a break",
+     "take a rest",
+     "rest"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 992,
+  "ko": "괜찮으시다면, 다음 주 화요일에 사무실에 들르겠습니다.",
+  "en": [
+   "If you don't mind,",
+   "I'll stop by your office",
+   "next Tuesday."
+  ],
+  "kc": [
+   "괜찮으시다면",
+   "사무실에 들르겠습니다",
+   "다음 주 화요일에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "If you don't mind",
+    "if you don't mind",
+    "괜찮으시다면. 공손하게 양해를 구하는 말",
+    0,
+    [
+     "If it's okay with you",
+     "If that's okay with you",
+     "If it's all right with you",
+     "If it's okay"
+    ]
+   ],
+   [
+    "stop by",
+    "stop by",
+    "잠깐 들르다",
+    1,
+    [
+     "drop by",
+     "come by",
+     "swing by",
+     "visit"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1065,
+  "ko": "우리가 건물에 들어서자마자, 경보가 매우 크게 울렸어요.",
+  "en": [
+   "As soon as we entered the building,",
+   "the alarm went off",
+   "very loudly."
+  ],
+  "kc": [
+   "우리가 건물에 들어서자마자",
+   "경보가 울렸어요",
+   "매우 크게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As soon as",
+    "As soon as",
+    "~하자마자",
+    1,
+    [
+     "The moment",
+     "The minute"
+    ]
+   ],
+   [
+    "entered the building",
+    "enter",
+    "~에 들어가다. 장소에 들어갈 때는 뒤에 into를 붙이지 않는다",
+    0,
+    [
+     "went into the building",
+     "walked into the building"
+    ]
+   ],
+   [
+    "went off",
+    "go off",
+    "울리다, 작동하다",
+    1,
+    [
+     "sounded",
+     "rang"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1148,
+  "ko": "그의 빠른 판단과 결정이 그 도시에서 수천 명의 생명을 구했습니다.",
+  "en": [
+   "His quick judgment and decision",
+   "saved thousands of lives",
+   "in the city."
+  ],
+  "kc": [
+   "그의 빠른 판단과 결정이",
+   "수천 명의 생명을 구했습니다",
+   "그 도시에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "quick judgment",
+    "quick judgment",
+    "빠른 판단",
+    0,
+    [
+     "swift judgment",
+     "quick judgement"
+    ]
+   ],
+   [
+    "thousands of lives",
+    "thousands of ~",
+    "수천의 ~. 막연히 많은 수를 말할 때는 thousand에 -s를 붙인다",
+    0,
+    [
+     "thousands of people",
+     "thousands of people's lives"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1231,
+  "ko": "팀 전체 앞에서 처음으로 발표하려니 긴장돼요.",
+  "en": [
+   "I'm nervous",
+   "to give my first presentation",
+   "in front of the whole team."
+  ],
+  "kc": [
+   "긴장돼요",
+   "첫 발표를 하는 것이",
+   "팀 전체 앞에서."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "give my first presentation",
+    "give a presentation",
+    "발표하다",
+    1,
+    [
+     "do my first presentation",
+     "make my first presentation",
+     "deliver my first presentation"
+    ]
+   ],
+   [
+    "the whole team",
+    "the whole ~",
+    "~ 전체",
+    0,
+    [
+     "the entire team",
+     "all the team members"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1306,
+  "ko": "그는 너무 유창하게 말해서, 사람들은 종종 그를 원어민으로 착각해요.",
+  "en": [
+   "He speaks so fluently",
+   "that people often mistake him",
+   "for a native speaker."
+  ],
+  "kc": [
+   "그는 너무 유창하게 말해서",
+   "사람들은 종종 그를 착각해요",
+   "원어민으로"
+  ],
+  "ov": {
+   "0": {
+    "0": "그는 너무 유창하게 말해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "so fluently that",
+    "so ~ that",
+    "너무 ~해서 ~하다",
+    1,
+    [
+     "so fluently"
+    ]
+   ],
+   [
+    "mistake him for",
+    "mistake A for B",
+    "A를 B로 착각하다",
+    0,
+    [
+     "take him for"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1392,
+  "ko": "강을 따라 멋진 산책로가 있어서 우리는 주말에 자주 그곳에 가요.",
+  "en": [
+   "There's a nice walking trail",
+   "along the river,",
+   "so we often go there",
+   "on weekends."
+  ],
+  "kc": [
+   "멋진 산책로가 있어서",
+   "강을 따라",
+   "우리는 자주 그곳에 가요",
+   "주말에"
+  ],
+  "ov": {
+   "0": {
+    "0": "멋진 산책로가 있어요"
+   },
+   "1": {
+    "0": "멋진 산책로가 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "along the river",
+    "along",
+    "~을 따라, ~을 따라서",
+    1,
+    [
+     "alongside the river"
+    ]
+   ],
+   [
+    "on weekends",
+    "on weekends",
+    "주말에, 주말마다",
+    0,
+    [
+     "on the weekend",
+     "on the weekends",
+     "at weekends"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1488,
+  "ko": "균형 잡힌 식사는 신체에 필요한 에너지와 영양소를 제공합니다.",
+  "en": [
+   "Balanced meals provide",
+   "the energy and nutrients",
+   "your body requires."
+  ],
+  "kc": [
+   "균형 잡힌 식사는 제공합니다",
+   "에너지와 영양소를",
+   "신체에 필요한"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "provide the energy",
+    "provide",
+    "제공하다",
+    1,
+    [
+     "supply the energy"
+    ]
+   ],
+   [
+    "your body requires",
+    "require",
+    "필요로 하다, 요구하다. nutrients 뒤에 that이 생략되었다",
+    1,
+    [
+     "your body needs",
+     "that your body requires",
+     "that your body needs"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1568,
+  "ko": "손을 씻음으로써, 세균과 질병의 확산을 막을 수 있어요.",
+  "en": [
+   "By washing your hands,",
+   "you can prevent",
+   "the spread of germs and diseases."
+  ],
+  "kc": [
+   "손을 씻음으로써",
+   "막을 수 있어요",
+   "세균과 질병의 확산을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "By washing",
+    "by -ing",
+    "~함으로써",
+    0,
+    []
+   ],
+   [
+    "prevent the spread of",
+    "prevent",
+    "막다, 예방하다. the spread of ~는 '~의 확산'",
+    1,
+    [
+     "stop the spread of"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1648,
+  "ko": "담배와 약물을 피하는 것은 건강을 유지하는 데 필수적입니다.",
+  "en": [
+   "Avoiding tobacco and drugs",
+   "is essential",
+   "for maintaining good health."
+  ],
+  "kc": [
+   "담배와 약물을 피하는 것은",
+   "필수적입니다",
+   "건강을 유지하는 데"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "is essential for",
+    "be essential for ~",
+    "~에 필수적이다",
+    0,
+    [
+     "is crucial for",
+     "is vital for",
+     "is necessary for",
+     "is essential to"
+    ]
+   ],
+   [
+    "maintaining good health",
+    "maintain good health",
+    "건강을 유지하다",
+    0,
+    [
+     "staying healthy",
+     "keeping healthy",
+     "maintaining your health"
+    ]
+   ]
+  ]
+ }
+]

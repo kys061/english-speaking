@@ -1,0 +1,859 @@
+[
+ {
+  "no": 1,
+  "t": 68,
+  "ko": "일기예보에 따르면, 우리가 도착할 때쯤이면 날이 맑아질 거래요.",
+  "en": [
+   "According to the weather forecast,",
+   "it'll be sunny",
+   "by the time we get there."
+  ],
+  "kc": [
+   "일기예보에 따르면",
+   "날이 맑아질 거래요",
+   "우리가 도착할 때쯤이면"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "According to",
+    "according to",
+    "~에 따르면",
+    1,
+    []
+   ],
+   [
+    "by the time",
+    "by the time",
+    "~할 때쯤이면. 뒤에는 미래의 일이라도 현재형(get)을 쓴다",
+    1,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 149,
+  "ko": "갑자기 추워질 수 있으니까, 외출할 때는 꼭 따뜻하게 입으세요.",
+  "en": [
+   "It could get cold",
+   "all of a sudden,",
+   "so make sure to dress warmly",
+   "when you go out."
+  ],
+  "kc": [
+   "추워질 수 있으니까",
+   "갑자기",
+   "꼭 따뜻하게 입으세요",
+   "외출할 때는"
+  ],
+  "ov": {
+   "0": {
+    "0": "추워질 수 있어요"
+   },
+   "1": {
+    "0": "추워질 수 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "all of a sudden",
+    "all of a sudden",
+    "갑자기",
+    1,
+    [
+     "suddenly"
+    ]
+   ],
+   [
+    "make sure to",
+    "make sure to ~",
+    "꼭 ~하다 / 반드시 ~하도록 하다",
+    1,
+    [
+     "be sure to",
+     "make sure you"
+    ]
+   ],
+   [
+    "dress warmly",
+    "dress warmly",
+    "옷을 따뜻하게 입다",
+    0,
+    [
+     "bundle up",
+     "wear warm clothes",
+     "dress warm"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 242,
+  "ko": "그녀는 언제 어디서든 영어를 공부할 수 있도록 스마트폰을 사용해요.",
+  "en": [
+   "She uses her smartphone",
+   "so that she can study English",
+   "anytime and anywhere."
+  ],
+  "kc": [
+   "그녀는 스마트폰을 사용해요",
+   "영어를 공부할 수 있도록",
+   "언제 어디서든"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "so that she can",
+    "so that ~",
+    "~할 수 있도록, ~하기 위해",
+    1,
+    [
+     "so she can",
+     "to"
+    ]
+   ],
+   [
+    "anytime and anywhere",
+    "anytime and anywhere",
+    "언제 어디서든",
+    0,
+    [
+     "anytime, anywhere"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 328,
+  "ko": "요즘은 집중을 방해하는 게 정말 많아요, 특히 스마트폰에요.",
+  "en": [
+   "These days,",
+   "there are so many distractions,",
+   "especially on our phones."
+  ],
+  "kc": [
+   "요즘은",
+   "집중을 방해하는 게 정말 많아요",
+   "특히 스마트폰에요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "so many distractions",
+    "distraction",
+    "집중을 방해하는 것",
+    1,
+    [
+     "a lot of distractions"
+    ]
+   ],
+   [
+    "especially on",
+    "especially",
+    "특히",
+    1,
+    [
+     "particularly on"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 408,
+  "ko": "유튜브나 인스타그램에 자기도 모르게 몇 시간씩 허비하기 쉬워요.",
+  "en": [
+   "You can easily waste hours",
+   "on YouTube or Instagram",
+   "without even noticing."
+  ],
+  "kc": [
+   "몇 시간씩 허비하기 쉬워요",
+   "유튜브나 인스타그램에",
+   "자기도 모르게"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "waste hours on",
+    "waste + 시간 + on ~",
+    "~에 시간을 허비하다",
+    0,
+    [
+     "waste several hours on"
+    ]
+   ],
+   [
+    "without even noticing",
+    "without even noticing",
+    "알아차리지도 못한 채, 자기도 모르게",
+    1,
+    [
+     "without even realizing it",
+     "without noticing",
+     "without realizing it",
+     "without even knowing it"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 494,
+  "ko": "물가가 너무 빠르게 올라서 사람들이 생활에 어려움을 겪고 있어요.",
+  "en": [
+   "Prices are rising so fast",
+   "that people are having trouble",
+   "with their lives."
+  ],
+  "kc": [
+   "물가가 너무 빠르게 올라서",
+   "사람들이 어려움을 겪고 있어요",
+   "생활에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "so fast that",
+    "so ~ that",
+    "너무 ~해서 ~하다",
+    1,
+    [
+     "so quickly that",
+     "so rapidly that"
+    ]
+   ],
+   [
+    "having trouble with",
+    "have trouble with",
+    "~에 어려움을 겪다",
+    0,
+    [
+     "having difficulty with",
+     "struggling with",
+     "having a hard time with"
+    ]
+   ]
+  ],
+  "note": "have trouble with their lives는 '생활이 어렵다'보다 '삶 전반에 문제가 있다'는 말로 들립니다. people are struggling to make ends meet이라고 하면 됩니다.",
+  "alt": [
+   "Prices are rising so fast that people are struggling to make ends meet."
+  ]
+ },
+ {
+  "no": 7,
+  "t": 580,
+  "ko": "올해 달걀이나 빵 같은 일상 용품의 가격이 올랐어요.",
+  "en": [
+   "Prices of everyday items",
+   "such as eggs and bread",
+   "have gone up",
+   "this year."
+  ],
+  "kc": [
+   "일상 용품의 가격이",
+   "달걀이나 빵 같은",
+   "올랐어요",
+   "올해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "such as",
+    "such as + 명사",
+    "~와 같은, 예를 들면",
+    1,
+    [
+     "like"
+    ]
+   ],
+   [
+    "have gone up",
+    "go up",
+    "(가격이나 수치가) 오르다",
+    1,
+    [
+     "have risen",
+     "have increased",
+     "went up"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 674,
+  "ko": "도서관에서 책뿐만 아니라 보드게임도 빌려주니까 오늘 들러 봐요.",
+  "en": [
+   "The library lends out board games",
+   "as well as books,",
+   "so let's stop by today."
+  ],
+  "kc": [
+   "그 도서관에서는 보드게임을 빌려줘요",
+   "책뿐만 아니라",
+   "그러니 오늘 잠깐 들러 봐요."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "lends out",
+    "lend out",
+    "빌려주다, 대여해 주다",
+    1,
+    [
+     "lends",
+     "loans out"
+    ]
+   ],
+   [
+    "as well as",
+    "A as well as B",
+    "B뿐만 아니라 A도",
+    0,
+    [
+     "in addition to"
+    ]
+   ],
+   [
+    "stop by",
+    "stop by",
+    "잠깐 들르다",
+    1,
+    [
+     "drop by",
+     "swing by"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 766,
+  "ko": "힘들더라도 조금만 힘내요. 이번 학기도 머지않아 끝날 거예요.",
+  "en": [
+   "Even if it's hard,",
+   "cheer up a little bit.",
+   "This semester will be over",
+   "before too long."
+  ],
+  "kc": [
+   "힘들더라도",
+   "조금만 힘내요.",
+   "이번 학기도 끝날 거예요",
+   "머지않아"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Even if",
+    "even if",
+    "비록 ~하더라도",
+    1,
+    []
+   ],
+   [
+    "be over",
+    "be over",
+    "끝나다",
+    1,
+    [
+     "end",
+     "finish"
+    ]
+   ],
+   [
+    "before too long",
+    "before too long",
+    "머지않아",
+    1,
+    [
+     "before long",
+     "soon"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 865,
+  "ko": "그는 정말 열심히 공부했기 때문에 시험에서 좋은 점수를 받을 자격이 있어요.",
+  "en": [
+   "He deserves a good score",
+   "on the test",
+   "because he studied really hard."
+  ],
+  "kc": [
+   "그는 좋은 점수를 받을 자격이 있어요",
+   "시험에서",
+   "정말 열심히 공부했기 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "deserves a good score",
+    "deserve",
+    "~을 받을 만하다, ~할 자격이 있다",
+    1,
+    [
+     "deserves a good grade",
+     "deserves to get a good score"
+    ]
+   ],
+   [
+    "studied really hard",
+    "study hard",
+    "열심히 공부하다. hardly는 '거의 ~않다'라는 다른 뜻이다",
+    0,
+    [
+     "studied very hard",
+     "studied so hard"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 948,
+  "ko": "그녀는 사무실 주변에 퍼지는 소문에 신경 쓰지 말라고 말했어요.",
+  "en": [
+   "She told me",
+   "to pay no attention to the rumors",
+   "spreading around the office."
+  ],
+  "kc": [
+   "그녀는 말했어요",
+   "소문에 신경 쓰지 말라고",
+   "사무실 주변에 퍼지는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "pay no attention to",
+    "pay no attention",
+    "~에 신경 쓰지 않다",
+    1,
+    [
+     "ignore",
+     "take no notice of"
+    ]
+   ],
+   [
+    "spreading around",
+    "명사 + -ing",
+    "'~하는 (명사)'. spreading 이하가 앞의 rumors를 꾸민다",
+    0,
+    [
+     "going around",
+     "circulating around"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 1028,
+  "ko": "나는 사람들이 나에 대해 하는 말을, 칭찬이든 비난이든 신경 쓰지 않아요.",
+  "en": [
+   "I don't really care",
+   "what people say about me,",
+   "whether it's good or bad."
+  ],
+  "kc": [
+   "나는 신경 쓰지 않아요",
+   "사람들이 나에 대해 말하는 것을",
+   "칭찬이든 비난이든"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "don't really care",
+    "not really care",
+    "별로 신경 쓰지 않다",
+    0,
+    [
+     "don't care",
+     "don't really care about",
+     "don't care about"
+    ]
+   ],
+   [
+    "whether it's good or bad",
+    "whether A or B",
+    "A이든 B이든",
+    1,
+    [
+     "good or bad",
+     "whether good or bad"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 1110,
+  "ko": "그녀와 싸우지 않으려고 정말 노력하고 있지만, 그녀와 잘 지내는 것은 쉽지 않아요.",
+  "en": [
+   "I'm really trying",
+   "not to fight her,",
+   "but it's not easy",
+   "to get along with her."
+  ],
+  "kc": [
+   "나는 정말 노력하고 있지만",
+   "그녀와 싸우지 않으려고",
+   "쉽지 않아요",
+   "그녀와 잘 지내는 것은"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 정말 노력하고 있어요"
+   },
+   "1": {
+    "0": "나는 정말 노력하고 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "trying not to",
+    "try not to + 동사원형",
+    "~하지 않으려고 노력하다. not은 to 앞에 온다",
+    0,
+    [
+     "trying hard not to"
+    ]
+   ],
+   [
+    "get along with",
+    "get along with",
+    "~와 잘 지내다",
+    1,
+    [
+     "get on with",
+     "get along well with"
+    ]
+   ]
+  ],
+  "note": "fight her는 몸싸움을 하거나 맞서 겨룬다는 말로 들리기 쉽습니다. '그녀와 다투지 않다'는 not to fight with her라고 합니다.",
+  "alt": [
+   "I'm really trying not to fight with her, but it's not easy to get along with her."
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1205,
+  "ko": "아무리 노력해도, 인생에서 일어나는 일을 항상 통제할 수는 없습니다.",
+  "en": [
+   "No matter how hard you try,",
+   "you can't always control",
+   "what happens in life."
+  ],
+  "kc": [
+   "아무리 노력해도",
+   "항상 통제할 수는 없습니다",
+   "인생에서 일어나는 일을"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "No matter how hard",
+    "no matter how ~",
+    "아무리 ~해도",
+    1,
+    [
+     "However hard",
+     "No matter how much"
+    ]
+   ],
+   [
+    "can't always control",
+    "not always",
+    "항상 ~인 것은 아니다. 일부만 부정하는 말이다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1290,
+  "ko": "솔직히 말씀드리면, 다음 주문부터는 가격을 10% 올려야 할 것 같아요.",
+  "en": [
+   "To be honest,",
+   "we'll have to raise the price by 10%",
+   "on your next order."
+  ],
+  "kc": [
+   "솔직히 말씀드리면",
+   "가격을 10% 올려야 할 것 같아요",
+   "다음 주문부터는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "To be honest",
+    "to be honest",
+    "솔직히 말씀드리면",
+    1,
+    [
+     "Honestly",
+     "To be frank",
+     "Frankly",
+     "To be honest with you"
+    ]
+   ],
+   [
+    "raise the price by",
+    "raise",
+    "올리다, 인상하다. by는 '~만큼'이라는 뜻이다",
+    1,
+    [
+     "increase the price by",
+     "raise prices by",
+     "raise our prices by"
+    ]
+   ]
+  ],
+  "note": "on your next order는 '다음 주문 때'라는 뜻이라 그 주문에만 해당하는 말로 들립니다. '다음 주문부터는'은 starting with your next order라고 합니다.",
+  "alt": [
+   "To be honest, we'll have to raise the price by 10% starting with your next order.",
+   "To be honest, we'll have to raise the price by 10% starting from your next order."
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1375,
+  "ko": "가격이 높다고 느끼시는 건 이해하지만, 품질은 시장에서 최고입니다.",
+  "en": [
+   "I understand",
+   "that you feel the price is high,",
+   "but the quality is the best",
+   "on the market."
+  ],
+  "kc": [
+   "이해합니다",
+   "가격이 높다고 느끼시는 걸",
+   "하지만 품질은 최고입니다",
+   "시장에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I understand that",
+    "I understand that ~, but ...",
+    "~라는 점은 이해하지만 ... 상대의 생각을 먼저 인정하고 내 의견을 말할 때 쓴다",
+    0,
+    [
+     "I understand"
+    ]
+   ],
+   [
+    "on the market",
+    "on the market",
+    "시중에 나와 있는, 시장에서",
+    0,
+    [
+     "in the market"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1474,
+  "ko": "사실은 이 제안이 그다지 현실적이라고 생각하지 않아요.",
+  "en": [
+   "As a matter of fact,",
+   "I don't think",
+   "this proposal is very practical."
+  ],
+  "kc": [
+   "사실은",
+   "그렇게 생각하지 않아요",
+   "이 제안이 그다지 현실적이라고."
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "As a matter of fact",
+    "as a matter of fact",
+    "사실은",
+    1,
+    [
+     "Actually",
+     "In fact"
+    ]
+   ],
+   [
+    "I don't think",
+    "I don't think ~",
+    "~라고 생각하지 않는다, ~이 아닌 것 같다. 영어는 보통 뒤 문장이 아니라 think 쪽을 부정한다",
+    0,
+    [
+     "I don't believe"
+    ]
+   ],
+   [
+    "very practical",
+    "practical",
+    "실용적인, 현실적인",
+    1,
+    [
+     "very realistic",
+     "that practical",
+     "that realistic"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1554,
+  "ko": "기술적인 문제로 인해, 복원될 때까지 웹사이트를 일시적으로 이용할 수 없습니다.",
+  "en": [
+   "Due to technical issues,",
+   "the website will be temporarily unavailable",
+   "until it is restored."
+  ],
+  "kc": [
+   "기술적인 문제로 인해",
+   "웹사이트를 일시적으로 이용할 수 없습니다",
+   "복원될 때까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Due to",
+    "due to ~",
+    "~때문에",
+    1,
+    [
+     "Because of",
+     "Owing to"
+    ]
+   ],
+   [
+    "temporarily",
+    "temporarily",
+    "일시적으로",
+    1,
+    []
+   ],
+   [
+    "unavailable",
+    "unavailable",
+    "이용할 수 없는",
+    1,
+    [
+     "inaccessible",
+     "down",
+     "out of service"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1647,
+  "ko": "그들은 문제가 처음에 생각했던 것보다 더 복잡하다는 것을 깨달았어요.",
+  "en": [
+   "They realized",
+   "that the problem was more complicated",
+   "than they initially thought."
+  ],
+  "kc": [
+   "그들은 깨달았어요",
+   "문제가 더 복잡하다는 것을",
+   "처음에 생각했던 것보다"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "more complicated than",
+    "비교급 + than",
+    "~보다 더 ~한",
+    0,
+    [
+     "more complex than"
+    ]
+   ],
+   [
+    "initially thought",
+    "initially",
+    "처음에, 초반에",
+    1,
+    [
+     "first thought",
+     "originally thought",
+     "had initially thought",
+     "thought at first"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1730,
+  "ko": "그들의 회사 로고는 우리 회사와 매우 비슷해 보이는데, 그것은 심각한 문제입니다.",
+  "en": [
+   "Their company logo looks very similar",
+   "to ours,",
+   "which is a serious problem."
+  ],
+  "kc": [
+   "그들의 회사 로고는 매우 비슷해 보이는데",
+   "우리의 것과",
+   "그것은 심각한 문제입니다."
+  ],
+  "ov": {
+   "0": {
+    "0": "그들의 회사 로고는 매우 비슷해 보입니다"
+   },
+   "1": {
+    "0": "그들의 회사 로고는 매우 비슷해 보입니다"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "similar to",
+    "similar to",
+    "~와 비슷한",
+    1,
+    []
+   ],
+   [
+    "which is",
+    "쉼표 + which",
+    "앞 문장 전체를 받아 '그것은 ~'이라고 덧붙이는 말",
+    0,
+    [
+     "and that is",
+     "and it's"
+    ]
+   ]
+  ]
+ }
+]

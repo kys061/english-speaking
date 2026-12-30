@@ -1,0 +1,1206 @@
+[
+ {
+  "no": 1,
+  "t": 20,
+  "ko": "나는 오늘 오후에 점심을 같이 먹으려고 친구를 만났어요.",
+  "en": [
+   "I met my friend",
+   "to have lunch together",
+   "this afternoon."
+  ],
+  "kc": [
+   "나는 친구를 만났어요",
+   "점심을 같이 먹으려고",
+   "오늘 오후에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "have lunch together",
+    "have lunch",
+    "점심을 먹다. 식사에는 eat 대신 have를 자주 쓴다",
+    0,
+    [
+     "eat lunch together",
+     "grab lunch together",
+     "get lunch together"
+    ]
+   ],
+   [
+    "this afternoon",
+    "this afternoon",
+    "오늘 오후에. this가 붙은 때 앞에는 in이나 on을 쓰지 않는다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 2,
+  "t": 94,
+  "ko": "나는 오늘 아침에 평소보다 한 시간 일찍 일어났어요.",
+  "en": [
+   "I got up an hour earlier",
+   "than usual",
+   "this morning."
+  ],
+  "kc": [
+   "나는 한 시간 일찍 일어났어요",
+   "평소보다",
+   "오늘 아침에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "an hour earlier",
+    "an hour earlier",
+    "한 시간 더 일찍. 차이 나는 만큼을 비교급 바로 앞에 둔다",
+    0,
+    [
+     "one hour earlier"
+    ]
+   ],
+   [
+    "than usual",
+    "than usual",
+    "평소보다",
+    0,
+    [
+     "than normal"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 3,
+  "t": 168,
+  "ko": "나는 오늘 해야 할 일을 내일로 미루지 않으려고 노력해요.",
+  "en": [
+   "I try not to postpone",
+   "what I have to do today",
+   "until tomorrow."
+  ],
+  "kc": [
+   "나는 미루지 않으려고 노력해요",
+   "오늘 해야 할 일을",
+   "내일까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "try not to postpone",
+    "try not to ~",
+    "~하지 않으려고 노력하다. not을 to 앞에 둔다. postpone은 '미루다'",
+    0,
+    [
+     "try not to put off",
+     "try not to delay"
+    ]
+   ],
+   [
+    "what I have to do",
+    "what I have to do",
+    "내가 해야 할 일. what + 주어 + 동사는 '~하는 것'",
+    0,
+    [
+     "what I need to do",
+     "what I must do",
+     "what I should do",
+     "the things I have to do"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 4,
+  "t": 250,
+  "ko": "나는 건강을 유지하고 근력을 향상시키기 위해 일주일에 세 번 헬스장에 가요.",
+  "en": [
+   "I go to the gym",
+   "three times a week",
+   "to stay healthy",
+   "and improve my strength."
+  ],
+  "kc": [
+   "나는 헬스장에 가요",
+   "일주일에 세 번",
+   "건강을 유지하고",
+   "근력을 향상시키기 위해"
+  ],
+  "ov": {
+   "2": {
+    "2": "건강을 유지하기 위해"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "go to the gym",
+    "go to the gym",
+    "헬스장에 가다. 헬스장은 gym이라고 한다",
+    0,
+    [
+     "hit the gym",
+     "work out at the gym",
+     "go to the fitness center"
+    ]
+   ],
+   [
+    "three times a week",
+    "three times a week",
+    "일주일에 세 번. 횟수 뒤의 a week는 '일주일마다'",
+    0,
+    [
+     "three times per week"
+    ]
+   ],
+   [
+    "stay healthy",
+    "stay healthy",
+    "건강을 유지하다. stay + 형용사는 '~한 상태를 유지하다'",
+    0,
+    [
+     "keep healthy",
+     "remain healthy"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 5,
+  "t": 348,
+  "ko": "일기 예보에 따르면, 이번 주말에는 춥고 비가 올 것이라고 합니다.",
+  "en": [
+   "According to the weather forecast,",
+   "it will be cold and rainy",
+   "this weekend."
+  ],
+  "kc": [
+   "일기 예보에 따르면",
+   "춥고 비가 올 것이라고 합니다",
+   "이번 주말에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "According to",
+    "according to ~",
+    "~에 따르면. 정보가 어디서 나왔는지 밝힐 때 쓴다",
+    0,
+    []
+   ],
+   [
+    "weather forecast",
+    "weather forecast",
+    "일기 예보",
+    0,
+    [
+     "weather report",
+     "forecast"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 6,
+  "t": 436,
+  "ko": "내일 날씨에 따라, 그것을 할지 여부를 결정하겠습니다.",
+  "en": [
+   "Depending on the weather tomorrow,",
+   "I'll decide",
+   "whether to do it."
+  ],
+  "kc": [
+   "내일 날씨에 따라",
+   "결정하겠습니다",
+   "그것을 할지 여부를"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "Depending on",
+    "depending on ~",
+    "~에 따라, ~이 어떠냐에 따라. according to(~에 따르면)와 구분한다",
+    0,
+    [
+     "Based on"
+    ]
+   ],
+   [
+    "whether to do it",
+    "whether to ~",
+    "~할지 말지, ~할지 여부",
+    0,
+    [
+     "whether or not to do it",
+     "if I should do it",
+     "whether I should do it"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 7,
+  "t": 514,
+  "ko": "우리는 날씨가 좋지 않아 행사를 연기하기로 결정했어요.",
+  "en": [
+   "We have decided",
+   "to postpone the event",
+   "due to bad weather."
+  ],
+  "kc": [
+   "우리는 결정했어요",
+   "행사를 연기하기로",
+   "날씨가 좋지 않아"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "decided to postpone",
+    "decide to ~",
+    "~하기로 결정하다. decide 뒤에는 to + 동사원형",
+    0,
+    [
+     "decided to put off",
+     "decided to delay"
+    ]
+   ],
+   [
+    "due to",
+    "due to ~",
+    "~ 때문에. 뒤에 명사(구)가 온다",
+    0,
+    [
+     "because of",
+     "owing to"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 8,
+  "t": 587,
+  "ko": "너무 피곤해 보이는데, 바람을 쐬는 게 어때요?",
+  "en": [
+   "You look so tired,",
+   "why don't you",
+   "get some fresh air?"
+  ],
+  "kc": [
+   "당신 너무 피곤해 보이는데",
+   "어때요?",
+   "바람 좀 쐬고 오는 게"
+  ],
+  "ov": {
+   "0": {
+    "0": "너무 피곤해 보이네요"
+   },
+   "1": {
+    "0": "너무 피곤해 보이는데"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "why don't you",
+    "Why don't you ~?",
+    "~하는 게 어때요? 이유를 묻는 말이 아니라 권하는 말",
+    0,
+    [
+     "why not"
+    ]
+   ],
+   [
+    "get some fresh air",
+    "get some fresh air",
+    "바람을 쐬다, 맑은 공기를 마시다",
+    0,
+    [
+     "get a breath of fresh air",
+     "go get some fresh air",
+     "get some air"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 9,
+  "t": 663,
+  "ko": "밤 늦게까지 공부를 했기 때문에 일찍 일어날 수가 없었어요.",
+  "en": [
+   "I couldn't get up early",
+   "because I studied",
+   "until late at night."
+  ],
+  "kc": [
+   "일찍 일어날 수가 없었어요",
+   "공부를 했기 때문에",
+   "밤 늦게까지"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "get up early",
+    "get up early",
+    "일찍 일어나다",
+    0,
+    [
+     "wake up early"
+    ]
+   ],
+   [
+    "until late at night",
+    "until late at night",
+    "밤늦게까지",
+    0,
+    [
+     "late into the night",
+     "until late",
+     "till late at night"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 10,
+  "t": 742,
+  "ko": "그는 기분 전환을 위해 음악을 들으며 사무실로 운전하고 있습니다.",
+  "en": [
+   "He is driving to his office",
+   "while listening to music",
+   "to refresh himself."
+  ],
+  "kc": [
+   "그는 사무실로 운전하고 있습니다",
+   "음악을 들으며",
+   "기분 전환을 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "while listening to",
+    "while -ing",
+    "~하면서. 두 동작의 주어가 같을 때 while 뒤의 주어와 be동사를 줄인 꼴",
+    0,
+    [
+     "while he listens to",
+     "listening to"
+    ]
+   ],
+   [
+    "refresh himself",
+    "refresh oneself",
+    "기분 전환을 하다, 기운을 되찾다",
+    0,
+    [
+     "clear his head",
+     "lift his mood"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 11,
+  "t": 830,
+  "ko": "내일 회의 때문에 나는 무슨 일이 있어도 제시간에 일어나야 해요.",
+  "en": [
+   "I have to wake up on time",
+   "no matter what",
+   "because of tomorrow's meeting."
+  ],
+  "kc": [
+   "나는 제시간에 일어나야 해요",
+   "무슨 일이 있어도",
+   "내일 회의 때문에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "on time",
+    "on time",
+    "제시간에, 정해진 시각에 맞춰. in time은 '늦지 않게'",
+    0,
+    []
+   ],
+   [
+    "no matter what",
+    "no matter what",
+    "무슨 일이 있어도",
+    0,
+    [
+     "no matter what happens",
+     "whatever happens"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 12,
+  "t": 912,
+  "ko": "나는 그가 시험에 합격했다는 좋은 소식을 듣고 기뻤어요.",
+  "en": [
+   "I was happy",
+   "to hear the good news",
+   "that he passed the exam."
+  ],
+  "kc": [
+   "나는 기뻤어요",
+   "좋은 소식을 듣고",
+   "그가 시험에 합격했다는"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "happy to hear",
+    "be happy to ~",
+    "~해서 기쁘다. 감정을 나타내는 말 뒤의 to ~는 그 까닭",
+    0,
+    [
+     "glad to hear",
+     "pleased to hear",
+     "delighted to hear"
+    ]
+   ],
+   [
+    "passed the exam",
+    "pass the exam",
+    "시험에 합격하다. pass 바로 뒤에 시험을 쓴다",
+    0,
+    [
+     "passed the test"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 13,
+  "t": 988,
+  "ko": "이 소식을 들었을 때, 나는 마치 꿈이 이루어진 것 같이 느꼈어요.",
+  "en": [
+   "When I heard the news,",
+   "I felt",
+   "as if a dream had come true."
+  ],
+  "kc": [
+   "그 소식을 들었을 때",
+   "나는 느꼈어요",
+   "마치 꿈이 이루어진 것 같이"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "as if",
+    "as if ~",
+    "마치 ~인 것처럼. 뒤에 주어 + 동사가 온다",
+    0,
+    [
+     "as though",
+     "like"
+    ]
+   ],
+   [
+    "had come true",
+    "come true",
+    "(꿈·소원이) 이루어지다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 14,
+  "t": 1067,
+  "ko": "우리는 점심시간에 10분 정도 축구를 했어요.",
+  "en": [
+   "We played soccer",
+   "for about 10 minutes",
+   "during lunch time."
+  ],
+  "kc": [
+   "우리는 축구를 했어요",
+   "10분 정도",
+   "점심시간에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "for about 10 minutes",
+    "for + 시간",
+    "~ 동안. 얼마나 오래 했는지 말할 때 쓴다. about은 '대략'",
+    0,
+    [
+     "for around 10 minutes"
+    ]
+   ],
+   [
+    "during lunch time",
+    "during + 명사",
+    "~ 동안에, ~ 중에. 언제 했는지 말할 때 쓴다",
+    0,
+    [
+     "at lunchtime",
+     "during lunch",
+     "during lunchtime",
+     "during our lunch break",
+     "during the lunch break"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 15,
+  "t": 1142,
+  "ko": "디저트는 세트 메뉴에 포함되어 있나요, 아니면 별도로 주문해야 하나요?",
+  "en": [
+   "Is the dessert included",
+   "in the set menu,",
+   "or do I need to order it separately?"
+  ],
+  "kc": [
+   "디저트는 포함되어 있나요?",
+   "세트 메뉴에",
+   "아니면 별도로 주문해야 하나요?"
+  ],
+  "ov": {},
+  "q": 1,
+  "x": [
+   [
+    "included in",
+    "be included in ~",
+    "~에 포함되다",
+    0,
+    [
+     "part of"
+    ]
+   ],
+   [
+    "order it separately",
+    "order ~ separately",
+    "~을 따로(별도로) 주문하다",
+    0,
+    []
+   ]
+  ]
+ },
+ {
+  "no": 16,
+  "t": 1229,
+  "ko": "저기가 더 조용한 것 같은데, 창문 근처의 다른 테이블로 옮겨도 될까요?",
+  "en": [
+   "I think it's quieter over there,",
+   "so can I move it",
+   "to another table",
+   "near the window?"
+  ],
+  "kc": [
+   "저기가 더 조용한 것 같은데",
+   "옮길 수 있을까요?",
+   "다른 테이블로",
+   "창문 근처의"
+  ],
+  "ov": {
+   "0": {
+    "0": "저기가 더 조용한 것 같아요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "over there",
+    "over there",
+    "저기, 저쪽에",
+    0,
+    []
+   ],
+   [
+    "to another table",
+    "another + 단수 명사",
+    "또 다른 하나의 ~",
+    0,
+    [
+     "to a different table"
+    ]
+   ]
+  ],
+  "note": "자리를 옮기는 것은 사람이므로 it을 빼야 합니다. can I move it은 '그것(물건)을 옮겨도 될까요?'라는 뜻이니 so can I move to another table near the window?라고 합니다.",
+  "alt": [
+   "I think it's quieter over there, so can I move to another table near the window?"
+  ]
+ },
+ {
+  "no": 17,
+  "t": 1332,
+  "ko": "집에 가는 길에 식료품을 사는 것을 기억해야 해요.",
+  "en": [
+   "We need to remember",
+   "to buy groceries",
+   "on our way home."
+  ],
+  "kc": [
+   "기억해야 해요",
+   "식료품을 사는 것을",
+   "집에 가는 길에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "remember to buy",
+    "remember to ~",
+    "(앞으로) ~할 것을 기억하다, 잊지 않고 ~하다. remember -ing는 '(전에) ~한 것을 기억하다'",
+    0,
+    [
+     "remember to get"
+    ]
+   ],
+   [
+    "on our way home",
+    "on one's way home",
+    "집에 가는 길에",
+    0,
+    [
+     "on the way home"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 18,
+  "t": 1404,
+  "ko": "의사는 내가 건강해지려면 체중을 줄여야 한다고 말했어요.",
+  "en": [
+   "The doctor told me",
+   "that I should lose weight",
+   "if I wanted to be healthy."
+  ],
+  "kc": [
+   "의사는 나에게 말했어요",
+   "체중을 줄여야 한다고",
+   "내가 건강해지려면"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "told me that",
+    "tell + 사람 + that ~",
+    "~에게 …라고 말하다. say와 달리 듣는 사람이 바로 뒤에 온다",
+    0,
+    [
+     "told me",
+     "said that",
+     "said"
+    ]
+   ],
+   [
+    "lose weight",
+    "lose weight",
+    "체중을 줄이다, 살을 빼다. 반대는 gain weight",
+    0,
+    [
+     "lose some weight"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 19,
+  "t": 1486,
+  "ko": "의사는 나에게 빵과 단 것을 줄이고, 생선과 야채를 많이 먹으라고 말했어요.",
+  "en": [
+   "The doctor told me",
+   "to cut down on bread and sweets",
+   "and eat a lot of fish and vegetables."
+  ],
+  "kc": [
+   "의사는 나에게 말했어요",
+   "빵과 단 것을 줄이고",
+   "생선과 야채를 많이 먹으라고"
+  ],
+  "ov": {
+   "1": {
+    "1": "빵과 단 것을 줄이라고"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "told me to",
+    "tell + 사람 + to ~",
+    "~에게 …하라고 말하다",
+    0,
+    [
+     "advised me to"
+    ]
+   ],
+   [
+    "cut down on",
+    "cut down on ~",
+    "~의 양을 줄이다. 음식, 술, 지출 등에 두루 쓴다",
+    0,
+    [
+     "cut back on",
+     "reduce",
+     "eat less"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 20,
+  "t": 1576,
+  "ko": "그는 아픈 아이들을 돕기 위해 어른이 되었을 때 의사가 되고 싶어해요.",
+  "en": [
+   "He wants to be a doctor",
+   "when he grows up",
+   "to help sick children."
+  ],
+  "kc": [
+   "그는 의사가 되고 싶어해요",
+   "어른이 되었을 때",
+   "아픈 아이들을 돕기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "wants to be",
+    "want to be ~",
+    "~가 되고 싶다",
+    0,
+    [
+     "wants to become"
+    ]
+   ],
+   [
+    "when he grows up",
+    "when ~ grow up",
+    "커서, 어른이 되면. 앞으로의 일이라도 when 뒤에는 현재형을 쓴다",
+    0,
+    [
+     "when he becomes an adult"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 21,
+  "t": 1658,
+  "ko": "그는 최근 수십 년 동안 세계에서 가장 눈에 띄는 음악가 중 한 명입니다.",
+  "en": [
+   "He is one of the most outstanding musicians",
+   "in the world",
+   "in recent decades."
+  ],
+  "kc": [
+   "그는 가장 눈에 띄는 음악가 중 한 명입니다",
+   "세계에서",
+   "최근 수십 년 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "one of the most",
+    "one of the most ~",
+    "가장 ~한 … 중 하나. 뒤의 명사는 복수로 쓴다",
+    0,
+    []
+   ],
+   [
+    "in recent decades",
+    "in recent decades",
+    "최근 수십 년 동안. decade는 10년",
+    0,
+    [
+     "over the past few decades",
+     "in the last few decades"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 22,
+  "t": 1748,
+  "ko": "날이 갈수록 점점 추워지고, 낮이 짧아지고 있어요.",
+  "en": [
+   "It is getting colder",
+   "day by day,",
+   "and the days are getting shorter."
+  ],
+  "kc": [
+   "점점 추워지고 있고",
+   "날이 갈수록",
+   "낮이 짧아지고 있어요."
+  ],
+  "ov": {
+   "0": {
+    "0": "점점 추워지고 있어요"
+   },
+   "1": {
+    "0": "점점 추워지고 있어요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "is getting colder",
+    "be getting + 비교급",
+    "점점 더 ~해지고 있다",
+    0,
+    [
+     "is becoming colder",
+     "is growing colder",
+     "is getting colder and colder"
+    ]
+   ],
+   [
+    "day by day",
+    "day by day",
+    "날이 갈수록, 나날이",
+    0,
+    [
+     "by the day",
+     "every day",
+     "with each passing day"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 23,
+  "t": 1828,
+  "ko": "그녀는 미용실에서 머리를 자른 후 나이보다 젊어 보입니다.",
+  "en": [
+   "She looks younger",
+   "than her age",
+   "after getting her hair cut",
+   "at the salon."
+  ],
+  "kc": [
+   "그녀는 더 젊어 보인다",
+   "나이보다",
+   "머리를 자르고 나니",
+   "미용실에서"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "younger than her age",
+    "look younger than one's age",
+    "나이보다 젊어 보이다",
+    0,
+    [
+     "young for her age",
+     "younger than she is"
+    ]
+   ],
+   [
+    "getting her hair cut",
+    "get one's hair cut",
+    "(미용실 등에서) 머리를 자르다. get + 목적어 + 과거분사는 남에게 맡겨서 한다는 뜻",
+    0,
+    [
+     "having her hair cut",
+     "getting a haircut",
+     "she got her hair cut",
+     "she got a haircut"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 24,
+  "t": 1922,
+  "ko": "그는 말하기 실력을 향상시키기 위해 매일 저녁 영어를 공부합니다.",
+  "en": [
+   "He studies English",
+   "every evening",
+   "to improve his speaking skills."
+  ],
+  "kc": [
+   "그는 영어를 공부합니다",
+   "매일 저녁",
+   "말하기 능력을 향상시키기 위해"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "every evening",
+    "every evening",
+    "매일 저녁. every 앞에는 in이나 on을 쓰지 않는다",
+    0,
+    [
+     "each evening"
+    ]
+   ],
+   [
+    "improve his speaking skills",
+    "improve one's skills",
+    "실력을 늘리다",
+    0,
+    [
+     "improve his speaking ability",
+     "enhance his speaking skills"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 25,
+  "t": 2000,
+  "ko": "그가 하는 말은 너무 복잡해서 이해하기 어려워요.",
+  "en": [
+   "What he says is",
+   "too complicated",
+   "to understand."
+  ],
+  "kc": [
+   "그가 하는 말은",
+   "너무 복잡해서",
+   "이해하기 어려워요."
+  ],
+  "ov": {
+   "1": {
+    "1": "너무 복잡해요"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "What he says",
+    "what + 주어 + 동사",
+    "~가 …하는 것. what he says는 '그가 하는 말'",
+    0,
+    [
+     "What he is saying"
+    ]
+   ],
+   [
+    "too complicated to understand",
+    "too ~ to …",
+    "너무 ~해서 …할 수 없다(…하기 어렵다)",
+    0,
+    [
+     "too complex to understand",
+     "so complicated that it's hard to understand"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 26,
+  "t": 2072,
+  "ko": "나는 영어 배우는 것을 즐기는데, 영어가 더 많은 사람들과 의사소통하는 데 도움이 되기 때문입니다.",
+  "en": [
+   "I enjoy learning English",
+   "because it helps me communicate",
+   "with more people."
+  ],
+  "kc": [
+   "나는 영어를 배우는 것을 즐기는데",
+   "영어가 의사소통하는 데 도움이 되기 때문입니다",
+   "더 많은 사람들과"
+  ],
+  "ov": {
+   "0": {
+    "0": "나는 영어를 배우는 것을 즐깁니다"
+   }
+  },
+  "q": 0,
+  "x": [
+   [
+    "enjoy learning",
+    "enjoy -ing",
+    "~하는 것을 즐기다. enjoy 뒤에는 to ~를 쓰지 않는다",
+    0,
+    []
+   ],
+   [
+    "helps me communicate",
+    "help + 사람 + 동사원형",
+    "~가 …하는 데 도움이 되다. 동사 앞에 to를 넣어도 된다",
+    0,
+    [
+     "helps me to communicate"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 27,
+  "t": 2164,
+  "ko": "그들이 내가 정성껏 준비한 초대를 거절한 것에 실망했어요.",
+  "en": [
+   "I'm disappointed",
+   "they declined the invitation",
+   "I prepared carefully."
+  ],
+  "kc": [
+   "실망했어요",
+   "그들이 초대를 거절한 것에",
+   "내가 정성껏 준비한"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "I'm disappointed",
+    "be disappointed (that) ~",
+    "~해서 실망하다. 실망을 느끼는 사람이 주어이면 -ed형",
+    0,
+    [
+     "I'm disappointed that",
+     "I was disappointed",
+     "I was disappointed that"
+    ]
+   ],
+   [
+    "declined the invitation",
+    "decline an invitation",
+    "초대를 거절하다. decline은 정중한 느낌의 '거절하다'",
+    0,
+    [
+     "turned down the invitation",
+     "refused the invitation",
+     "rejected the invitation"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 28,
+  "t": 2242,
+  "ko": "성공하기 위해서는 목표에 집중해야 합니다.",
+  "en": [
+   "In order to succeed,",
+   "you have to stay focused",
+   "on your goals."
+  ],
+  "kc": [
+   "성공하기 위해서는",
+   "집중해야 합니다",
+   "목표에"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "In order to",
+    "in order to ~",
+    "~하기 위해서. 뒤에 동사원형. 목적을 to ~보다 뚜렷이 드러낸다",
+    0,
+    [
+     "To"
+    ]
+   ],
+   [
+    "stay focused on",
+    "stay focused on ~",
+    "~에 계속 집중하다",
+    0,
+    [
+     "remain focused on",
+     "focus on",
+     "concentrate on"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 29,
+  "t": 2320,
+  "ko": "그녀는 가능한 한 빨리 영어 실력을 향상시키기를 원해요.",
+  "en": [
+   "She wants",
+   "to improve her English",
+   "as soon as possible."
+  ],
+  "kc": [
+   "그녀는 원해요",
+   "영어 실력을 향상시키기를",
+   "가능한 한 빨리"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "improve her English",
+    "improve one's English",
+    "영어 실력을 늘리다. '실력'에 해당하는 말이 없어도 된다",
+    0,
+    [
+     "improve her English skills",
+     "get better at English"
+    ]
+   ],
+   [
+    "as soon as possible",
+    "as soon as possible",
+    "가능한 한 빨리. 줄여서 ASAP",
+    0,
+    [
+     "as quickly as possible",
+     "as soon as she can",
+     "as fast as possible"
+    ]
+   ]
+  ]
+ },
+ {
+  "no": 30,
+  "t": 2392,
+  "ko": "나는 지난 한 주 동안 많은 일로 인해 지쳤어요.",
+  "en": [
+   "I've been exhausted",
+   "from a lot of work",
+   "over the past week."
+  ],
+  "kc": [
+   "나는 지쳤어요",
+   "많은 일로 인해",
+   "지난 한 주 동안"
+  ],
+  "ov": {},
+  "q": 0,
+  "x": [
+   [
+    "been exhausted from",
+    "be exhausted from ~",
+    "~로 몹시 지치다. tired보다 센 말",
+    0,
+    [
+     "been worn out from",
+     "been exhausted by",
+     "been exhausted because of"
+    ]
+   ],
+   [
+    "over the past week",
+    "over the past week",
+    "지난 한 주 동안. 그때부터 지금까지를 말하므로 현재완료와 잘 어울린다",
+    0,
+    [
+     "over the last week",
+     "for the past week",
+     "during the past week",
+     "for the last week"
+    ]
+   ]
+  ]
+ }
+]
